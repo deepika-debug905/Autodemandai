@@ -1,14 +1,79 @@
-![AutoDemand AI poster showing monthly vehicle demand from 2021 through the June 2026 forecast](docs/media/autodemand-poster.png)
+[![AutoDemand AI — Vehicle sales, demand and inventory in India, 2021–2025](docs/media/autodemand-poster.png)](https://autodemand-vehicle-dashboard.vercel.app/)
 
 # AutoDemand AI
 
-A six-page Streamlit application for exploring Indian vehicle sales, forecasting monthly demand, and investigating stock levels by vehicle and state. The project follows 25,000 synthetic orders from raw transactions through a MySQL reporting schema to the dashboard. All figures describe this simulated dataset.
+**[Open the live demo](https://autodemand-vehicle-dashboard.vercel.app/) · [Watch the recorded walkthrough](docs/media/autodemand-walkthrough.mp4)**
 
-The original AutoDemand AI project is maintained in [deepika-debug905/AutoDemand-AI](https://github.com/deepika-debug905/AutoDemand-AI). This handoff includes a recorded walkthrough, poster, setup guide and dashboard checks.
+AutoDemand AI is a six-page Streamlit dashboard for exploring which vehicles sell, how many units to plan for, and where stock may run short. It follows **25,000 synthetic Indian vehicle orders** from January 2021 through December 2025, with forecasts through June 2026.
 
-**[Open the live dashboard](https://autodemand-vehicle-dashboard.vercel.app/) · [Watch the dashboard walkthrough](docs/media/autodemand-walkthrough.mp4)** · [Run locally](#run-locally) · [Explore the dashboard](#explore-the-dashboard) · [Rebuild the pipeline](#rebuild-the-pipeline) · [Hosting](#hosting)
+[Problem statement](#problem-statement) · [Solution](#solution) · [Architecture](#architecture) · [Application screenshots](#application-screenshots) · [Run locally](#run-locally) · [Model results](#forecasting-methodology) · [Rebuild the pipeline](#rebuild-the-pipeline)
 
-The MP4 records the redesigned dashboard at 1440 × 950. It switches the monthly chart from units to revenue, visits all six pages, and shows the forecast and inventory detail. Open the file or download it to play locally.
+## Problem statement
+
+A vehicle dealer has to make three decisions from records kept at different levels of detail. Sales are recorded per order, purchasing plans use monthly unit demand, and replenishment depends on the stock of a particular model in a particular state. A national revenue ranking alone cannot tell a buyer how many vehicles to order for Odisha.
+
+The distinction matters in this dataset. Two-wheelers account for **67.22% of units** and four-wheelers account for **84.69% of revenue**. A planner prioritizing showroom volume and a manager tracking revenue would draw different conclusions from the same orders. The project lets them choose the appropriate measure, inspect the underlying history, and check stock for a specific location. [Vehicle-type results](outputs/reports/sql/vehicle_type_comparison.csv)
+
+## Solution
+
+| Planning question | How to investigate it | What the app returns |
+|---|---|---|
+| Which markets drive sales? | Filter by period, region or state. Switch the overview trend between units and revenue, then open **Sales Analysis**. | Monthly trends, year-over-year revenue growth and geographic comparisons for the selection |
+| Which vehicles make up that demand? | Open **Vehicle Analysis** and compare category totals with the model rankings. | Units, revenue and average prices that reveal differences in the product mix |
+| How much demand should we plan for? | In **Demand Forecasting**, inspect the overall backtest and select a specific vehicle. | Errors for three candidate methods and a six-month unit forecast for the selected series |
+| Where should a buyer investigate a shortage? | In **Inventory Analytics**, filter by state and stock status, then inspect an individual vehicle. | Stock on hand, safety stock, reorder point and suggested order quantity for that model–state pair |
+
+**A worked example.** Start in **Inventory Analytics**, select **Odisha** and **Out of Stock**, and find **Royal Enfield Meteor 350**. The December snapshot shows zero units on hand, a reorder point of three and a suggested order of four. The reorder point tells the buyer when to act. The suggested order accounts for both delivery lead time and the next review period. [Inventory calculations](#inventory-methodology)
+
+## Architecture
+
+The project has a batch pipeline that prepares datasets and a Streamlit application that reads them. The public landing page embeds the hosted app. The dashboard can also run locally from the files in this repository.
+
+```mermaid
+flowchart TD
+    A["Synthetic orders and vehicle catalog"] --> B["Validate, clean and derive sales fields"]
+    B --> C["Clean sales CSV"]
+    C --> D["Monthly aggregation and forecast backtests"]
+    C --> E["Daily demand and simulated stock"]
+    C --> F["Optional MySQL reporting database"]
+    E --> F
+    F --> G["SQL analysis exports"]
+    D --> H["Monthly history, evaluation and forecast CSVs"]
+    E --> I["Vehicle-by-state inventory snapshot"]
+    C --> J["Streamlit dashboard"]
+    H --> J
+    I --> J
+    J --> K["Public demo on the Vercel landing page"]
+```
+
+| Component | Responsibility | Implementation |
+|---|---|---|
+| Data preparation | Generate the catalog and order history, validate IDs, check prices and quantities, and recompute discounted revenue. | [Generator](src/data_generation.py) · [Cleaning](src/data_cleaning.py) · [Data dictionary](data/data_dictionary.md) |
+| Forecasting | Aggregate units by month, evaluate three candidates on the last 12 months, refit the winner and export predictions. The app also evaluates the selected vehicle on demand. | [Training pipeline](src/forecasting.py) · [Forecast page](app/forecast_page.py) |
+| Inventory | Estimate daily demand for each vehicle–state pair, apply the replenishment rules, and export a dated snapshot. | [Inventory pipeline](src/inventory_analysis.py) · [Snapshot](data/processed/inventory_snapshot_2025_12_31.csv) |
+| SQL reporting | Store orders and stock positions in separate tables linked to shared vehicle and state tables. Export named SQL queries for analysis. | [Table definitions](database/create_tables.sql) · [Reporting queries](database/sales_analysis.sql) |
+| Application and hosting | Cache the prepared files, route six dashboard views, and apply each page’s filters. The public URL loads a static landing page with the Streamlit app embedded. | [Data loaders](app/common.py) · [Page routing](app/main.py) · [Landing page](landing/index.html) |
+
+**Database credentials are needed only for the MySQL parts of the pipeline.** The public demo and the local quick start read the bundled CSVs. Forecasting reads the full sales history, while the inventory page uses the snapshot dated 31 December 2025.
+
+## Application screenshots
+
+Select any screenshot to open the full 1440 × 950 capture. The recording shows the page transitions and the switch from units to revenue. [Recorded walkthrough](docs/media/autodemand-walkthrough.mp4)
+
+| Market overview | Sales analysis |
+|---|---|
+| [![Market overview with revenue, units, orders and monthly performance](screenshots/dashboard.png)](screenshots/dashboard.png) | [![Sales analysis showing monthly units, revenue and yearly comparisons](screenshots/sales_analysis.png)](screenshots/sales_analysis.png) |
+| Read the four headline metrics, then follow the monthly trend. | Compare changes in sales volume with changes in revenue. |
+
+| Vehicle analysis | Demand forecasting |
+|---|---|
+| [![Vehicle analysis comparing two-wheeler and four-wheeler categories](screenshots/vehicle_analysis.png)](screenshots/vehicle_analysis.png) | [![Demand forecasting showing the winning model, backtest errors and six-month outlook](screenshots/forecasting.png)](screenshots/forecasting.png) |
+| Compare the vehicle categories and brands behind the totals. | Inspect the holdout errors before using the six-month projection. |
+
+| Inventory analytics | Business insights |
+|---|---|
+| [![Inventory analytics with stock status counts and reorder suggestions](screenshots/inventory.png)](screenshots/inventory.png) | [![Business insights showing the top-selling vehicles, high-revenue brands and demand trends](screenshots/insights.png)](screenshots/insights.png) |
+| Identify model–state positions with low or depleted stock. | Review the vehicle rankings alongside revenue and demand trends. |
 
 ## Run locally
 
