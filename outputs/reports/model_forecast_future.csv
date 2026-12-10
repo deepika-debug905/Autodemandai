@@ -1,0 +1,31 @@
+Vehicle_ID,Vehicle_Name,Period,Month_Start,Predicted_Units,Model
+VEH0020,Honda Activa 6G,2026-01,2026-01-01,21,Random Forest
+VEH0020,Honda Activa 6G,2026-02,2026-02-01,20,Random Forest
+VEH0020,Honda Activa 6G,2026-03,2026-03-01,28,Random Forest
+VEH0020,Honda Activa 6G,2026-04,2026-04-01,21,Random Forest
+VEH0020,Honda Activa 6G,2026-05,2026-05-01,17,Random Forest
+VEH0020,Honda Activa 6G,2026-06,2026-06-01,14,Random Forest
+VEH0025,Suzuki Access 125,2026-01,2026-01-01,20,Linear Regression
+VEH0025,Suzuki Access 125,2026-02,2026-02-01,20,Linear Regression
+VEH0025,Suzuki Access 125,2026-03,2026-03-01,21,Linear Regression
+VEH0025,Suzuki Access 125,2026-04,2026-04-01,21,Linear Regression
+VEH0025,Suzuki Access 125,2026-05,2026-05-01,19,Linear Regression
+VEH0025,Suzuki Access 125,2026-06,2026-06-01,15,Linear Regression
+VEH0023,TVS Jupiter,2026-01,2026-01-01,18,Seasonal Naive
+VEH0023,TVS Jupiter,2026-02,2026-02-01,19,Seasonal Naive
+VEH0023,TVS Jupiter,2026-03,2026-03-01,22,Seasonal Naive
+VEH0023,TVS Jupiter,2026-04,2026-04-01,20,Seasonal Naive
+VEH0023,TVS Jupiter,2026-05,2026-05-01,14,Seasonal Naive
+VEH0023,TVS Jupiter,2026-06,2026-06-01,20,Seasonal Naive
+VEH0001,Hero Splendor Plus,2026-01,2026-01-01,23,Linear Regression
+VEH0001,Hero Splendor Plus,2026-02,2026-02-01,17,Linear Regression
+VEH0001,Hero Splendor Plus,2026-03,2026-03-01,23,Linear Regression
+VEH0001,Hero Splendor Plus,2026-04,2026-04-01,20,Linear Regression
+VEH0001,Hero Splendor Plus,2026-05,2026-05-01,21,Linear Regression
+VEH0001,Hero Splendor Plus,2026-06,2026-06-01,17,Linear Regression
+VEH0002,Hero HF Deluxe,2026-01,2026-01-01,8,Seasonal Naive
+VEH0002,Hero HF Deluxe,2026-02,2026-02-01,13,Seasonal Naive
+VEH0002,Hero HF Deluxe,2026-03,2026-03-01,10,Seasonal Naive
+VEH0002,Hero HF Deluxe,2026-04,2026-04-01,14,Seasonal Naive
+VEH0002,Hero HF Deluxe,2026-05,2026-05-01,17,Seasonal Naive
+VEH0002,Hero HF Deluxe,2026-06,2026-06-01,13,Seasonal Naive

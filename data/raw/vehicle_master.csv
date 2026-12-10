@@ -1,0 +1,66 @@
+Vehicle_ID,Brand,Model,Vehicle_Type,Vehicle_Category,Fuel_Type,Base_Price_INR,Popularity_Weight,Vehicle_Name
+VEH0001,Hero,Splendor Plus,Two-Wheeler,Motorcycle,Petrol,75000,10,Hero Splendor Plus
+VEH0002,Hero,HF Deluxe,Two-Wheeler,Motorcycle,Petrol,70000,8,Hero HF Deluxe
+VEH0003,Hero,Passion Pro,Two-Wheeler,Motorcycle,Petrol,80000,6,Hero Passion Pro
+VEH0004,Hero,Xtreme 160R,Two-Wheeler,Motorcycle,Petrol,125000,7,Hero Xtreme 160R
+VEH0005,Honda,Shine,Two-Wheeler,Motorcycle,Petrol,85000,8,Honda Shine
+VEH0006,Honda,SP 125,Two-Wheeler,Motorcycle,Petrol,85000,6,Honda SP 125
+VEH0007,Honda,Unicorn,Two-Wheeler,Motorcycle,Petrol,110000,5,Honda Unicorn
+VEH0008,TVS,Raider,Two-Wheeler,Motorcycle,Petrol,95000,7,TVS Raider
+VEH0009,TVS,Apache RTR 160 4V,Two-Wheeler,Motorcycle,Petrol,130000,8,TVS Apache RTR 160 4V
+VEH0010,Bajaj,CT100,Two-Wheeler,Motorcycle,Petrol,55000,6,Bajaj CT100
+VEH0011,Bajaj,Pulsar NS200,Two-Wheeler,Motorcycle,Petrol,140000,6,Bajaj Pulsar NS200
+VEH0012,Bajaj,Pulsar RS200,Two-Wheeler,Motorcycle,Petrol,160000,4,Bajaj Pulsar RS200
+VEH0013,Bajaj,Platina,Two-Wheeler,Motorcycle,Petrol,65000,5,Bajaj Platina
+VEH0014,Royal Enfield,Classic 350,Two-Wheeler,Motorcycle,Petrol,180000,8,Royal Enfield Classic 350
+VEH0015,Royal Enfield,Meteor 350,Two-Wheeler,Motorcycle,Petrol,170000,6,Royal Enfield Meteor 350
+VEH0016,Royal Enfield,Hunter 350,Two-Wheeler,Motorcycle,Petrol,150000,7,Royal Enfield Hunter 350
+VEH0017,Royal Enfield,Himalayan 450,Two-Wheeler,Motorcycle,Petrol,230000,5,Royal Enfield Himalayan 450
+VEH0018,Suzuki,Gixxer,Two-Wheeler,Motorcycle,Petrol,120000,4,Suzuki Gixxer
+VEH0019,Hero,Destini 125,Two-Wheeler,Scooter,Petrol,75000,5,Hero Destini 125
+VEH0020,Honda,Activa 6G,Two-Wheeler,Scooter,Petrol,80000,10,Honda Activa 6G
+VEH0021,Honda,Dio,Two-Wheeler,Scooter,Petrol,75000,4,Honda Dio
+VEH0022,Honda,Aviator,Two-Wheeler,Scooter,Petrol,95000,4,Honda Aviator
+VEH0023,TVS,Jupiter,Two-Wheeler,Scooter,Petrol,80000,7,TVS Jupiter
+VEH0024,TVS,NTorq 125,Two-Wheeler,Scooter,Petrol,90000,6,TVS NTorq 125
+VEH0025,Suzuki,Access 125,Two-Wheeler,Scooter,Petrol,82000,8,Suzuki Access 125
+VEH0026,Suzuki,Burgman Street,Two-Wheeler,Scooter,Petrol,115000,4,Suzuki Burgman Street
+VEH0027,Revolt,RV400,Two-Wheeler,Electric Motorcycle,Electric,120000,5,Revolt RV400
+VEH0028,Oben,Rorr,Two-Wheeler,Electric Motorcycle,Electric,130000,4,Oben Rorr
+VEH0029,Ather,450X,Two-Wheeler,Electric Scooter,Electric,160000,6,Ather 450X
+VEH0030,Ather,450S,Two-Wheeler,Electric Scooter,Electric,130000,4,Ather 450S
+VEH0031,Ola Electric,S1 Pro,Two-Wheeler,Electric Scooter,Electric,140000,7,Ola Electric S1 Pro
+VEH0032,Ola Electric,S1 Air,Two-Wheeler,Electric Scooter,Electric,110000,5,Ola Electric S1 Air
+VEH0033,TVS,iQube,Two-Wheeler,Electric Scooter,Electric,105000,6,TVS iQube
+VEH0034,Hero,Vida V1,Two-Wheeler,Electric Scooter,Electric,120000,6,Hero Vida V1
+VEH0035,Maruti Suzuki,Swift,Four-Wheeler,Hatchback,Petrol,900000,10,Maruti Suzuki Swift
+VEH0036,Maruti Suzuki,Wagon R,Four-Wheeler,Hatchback,CNG,600000,7,Maruti Suzuki Wagon R
+VEH0037,Maruti Suzuki,Baleno,Four-Wheeler,Hatchback,Petrol,950000,8,Maruti Suzuki Baleno
+VEH0038,Maruti Suzuki,Alto K10,Four-Wheeler,Hatchback,Petrol,450000,5,Maruti Suzuki Alto K10
+VEH0039,Hyundai,i20,Four-Wheeler,Hatchback,Petrol,1000000,8,Hyundai i20
+VEH0040,Hyundai,Grand i10 Nios,Four-Wheeler,Hatchback,Petrol,700000,6,Hyundai Grand i10 Nios
+VEH0041,Tata Motors,Tiago,Four-Wheeler,Hatchback,Petrol,750000,7,Tata Motors Tiago
+VEH0042,Tata Motors,Altroz,Four-Wheeler,Hatchback,Petrol,850000,6,Tata Motors Altroz
+VEH0043,Toyota,Glanza,Four-Wheeler,Hatchback,Petrol,950000,5,Toyota Glanza
+VEH0044,Hyundai,Verna,Four-Wheeler,Sedan,Petrol,1300000,7,Hyundai Verna
+VEH0045,Honda,City,Four-Wheeler,Sedan,Petrol,1400000,8,Honda City
+VEH0046,Tata Motors,Tigor,Four-Wheeler,Sedan,Petrol,800000,4,Tata Motors Tigor
+VEH0047,Maruti Suzuki,Dzire,Four-Wheeler,Sedan,Petrol,850000,5,Maruti Suzuki Dzire
+VEH0048,Maruti Suzuki,Brezza,Four-Wheeler,SUV,Petrol,950000,7,Maruti Suzuki Brezza
+VEH0049,Hyundai,Creta,Four-Wheeler,SUV,Diesel,1500000,9,Hyundai Creta
+VEH0050,Hyundai,Venue,Four-Wheeler,SUV,Petrol,1000000,7,Hyundai Venue
+VEH0051,Hyundai,Exter,Four-Wheeler,SUV,Petrol,650000,5,Hyundai Exter
+VEH0052,Tata Motors,Nexon,Four-Wheeler,SUV,Petrol,1100000,8,Tata Motors Nexon
+VEH0053,Tata Motors,Punch,Four-Wheeler,SUV,Petrol,750000,6,Tata Motors Punch
+VEH0054,Tata Motors,Harrier,Four-Wheeler,SUV,Diesel,1600000,6,Tata Motors Harrier
+VEH0055,Tata Motors,Safari,Four-Wheeler,SUV,Diesel,1800000,5,Tata Motors Safari
+VEH0056,Mahindra,XUV700,Four-Wheeler,SUV,Diesel,1900000,7,Mahindra XUV700
+VEH0057,Mahindra,XUV300,Four-Wheeler,SUV,Diesel,1100000,5,Mahindra XUV300
+VEH0058,Mahindra,Scorpio-N,Four-Wheeler,SUV,Diesel,1400000,7,Mahindra Scorpio-N
+VEH0059,Mahindra,Thar,Four-Wheeler,SUV,Petrol,1600000,6,Mahindra Thar
+VEH0060,Toyota,Fortuner,Four-Wheeler,SUV,Diesel,3800000,4,Toyota Fortuner
+VEH0061,Tata Motors,Nexon EV,Four-Wheeler,Electric Car,Electric,1600000,6,Tata Motors Nexon EV
+VEH0062,Tata Motors,Tiago EV,Four-Wheeler,Electric Car,Electric,1100000,4,Tata Motors Tiago EV
+VEH0063,Mahindra,XUV400 EV,Four-Wheeler,Electric Car,Electric,1500000,5,Mahindra XUV400 EV
+VEH0064,Hyundai,Kona Electric,Four-Wheeler,Electric Car,Electric,2400000,4,Hyundai Kona Electric
+VEH0065,Maruti Suzuki,e Vitara,Four-Wheeler,Electric Car,Electric,1800000,5,Maruti Suzuki e Vitara

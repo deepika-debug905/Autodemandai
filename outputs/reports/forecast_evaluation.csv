@@ -1,0 +1,4 @@
+Model,MAE,RMSE,MAPE,Zero_Actual_Months,Nonzero_Actual_Months
+Seasonal Naive,109.0,124.1692,15.0178,0,12
+Linear Regression,70.1667,91.9656,8.9564,0,12
+Random Forest,118.4167,134.129,16.1531,0,12

@@ -1,0 +1,6 @@
+Vehicle_ID,Vehicle_Name,Best_Model,MAE,RMSE,MAPE,Zero_Actual_Months,Nonzero_Actual_Months,Forecast_6M_Total
+VEH0002,Hero HF Deluxe,Seasonal Naive,3.4167,4.3108,26.4704,0,12,75
+VEH0025,Suzuki Access 125,Linear Regression,4.3333,5.1801,25.1326,0,12,116
+VEH0020,Honda Activa 6G,Random Forest,5.1667,6.3377,26.2261,0,12,121
+VEH0001,Hero Splendor Plus,Linear Regression,6.25,7.3087,32.776,0,12,121
+VEH0023,TVS Jupiter,Seasonal Naive,6.75,9.596,28.188,0,12,113

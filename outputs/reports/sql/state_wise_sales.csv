@@ -1,0 +1,16 @@
+state_name,region,vehicles_sold,revenue_inr,orders
+Maharashtra,West,3249,1801446357.00,2468
+Karnataka,South,2857,1651415171.00,2198
+Uttar Pradesh,North,2994,1328345510.00,2227
+Gujarat,West,2595,1307085550.00,1951
+Tamil Nadu,South,2469,1264354815.00,1898
+Haryana,North,1796,1009984037.00,1385
+Telangana,South,1947,1007590066.00,1480
+Rajasthan,West,2003,962932737.00,1516
+Madhya Pradesh,Central,2184,944477913.00,1650
+West Bengal,East,1982,918969629.00,1489
+Delhi,North,1553,882594382.00,1179
+Andhra Pradesh,South,1829,871263907.00,1382
+Bihar,East,2378,815649609.00,1717
+Kerala,South,1521,676301256.00,1138
+Odisha,East,1777,628775648.00,1322

@@ -1,0 +1,7 @@
+fuel_type,vehicle_type,vehicles_sold,revenue_inr,orders,avg_unit_price
+Petrol,Two-Wheeler,18312,1940777558.00,12663,108157.70
+Petrol,Four-Wheeler,6662,6557662269.00,5889,1007562.22
+Electric,Two-Wheeler,3962,520354988.00,2787,134668.42
+Diesel,Four-Wheeler,2846,5117668066.00,2477,1838712.43
+Electric,Four-Wheeler,991,1713799993.00,873,1778608.02
+CNG,Four-Wheeler,361,220923713.00,311,623846.30

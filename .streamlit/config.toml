@@ -1,0 +1,19 @@
+[server]
+enableStaticServing = true
+
+[theme]
+base = "light"
+primaryColor = "#36765e"
+backgroundColor = "#f3f5ee"
+secondaryBackgroundColor = "#e9eee5"
+textColor = "#182923"
+borderColor = "#d7dfd3"
+chartCategoricalColors = ["#226b58", "#cf722e", "#4c6991", "#8472a4", "#678439", "#a05266"]
+baseRadius = "medium"
+
+[theme.sidebar]
+primaryColor = "#c3f878"
+backgroundColor = "#152823"
+secondaryBackgroundColor = "#233a32"
+textColor = "#edf5ef"
+borderColor = "#41574c"

@@ -1,0 +1,7 @@
+Period,Month_Start,Predicted_Units,Model
+2026-01,2026-01-01,749,Linear Regression
+2026-02,2026-02-01,663,Linear Regression
+2026-03,2026-03-01,740,Linear Regression
+2026-04,2026-04-01,699,Linear Regression
+2026-05,2026-05-01,670,Linear Regression
+2026-06,2026-06-01,583,Linear Regression

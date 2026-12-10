@@ -1,0 +1,31 @@
+brand,model,vehicle_name,vehicle_type,vehicle_category,vehicles_sold,revenue_inr,orders
+Honda,Activa 6G,Honda Activa 6G,Two-Wheeler,Scooter,1387,112718207.00,992
+Suzuki,Access 125,Suzuki Access 125,Two-Wheeler,Scooter,1141,94980765.00,804
+TVS,Jupiter,TVS Jupiter,Two-Wheeler,Scooter,1018,82891455.00,673
+Hero,Splendor Plus,Hero Splendor Plus,Two-Wheeler,Motorcycle,990,75987821.00,692
+Hero,HF Deluxe,Hero HF Deluxe,Two-Wheeler,Motorcycle,837,59690628.00,580
+TVS,NTorq 125,TVS NTorq 125,Two-Wheeler,Scooter,826,75729499.00,571
+Royal Enfield,Classic 350,Royal Enfield Classic 350,Two-Wheeler,Motorcycle,802,147333344.00,560
+TVS,Apache RTR 160 4V,TVS Apache RTR 160 4V,Two-Wheeler,Motorcycle,795,105128455.00,561
+Honda,Shine,Honda Shine,Two-Wheeler,Motorcycle,764,65909050.00,520
+Hero,Destini 125,Hero Destini 125,Two-Wheeler,Scooter,717,54640113.00,507
+Royal Enfield,Hunter 350,Royal Enfield Hunter 350,Two-Wheeler,Motorcycle,678,103816628.00,472
+Hero,Xtreme 160R,Hero Xtreme 160R,Two-Wheeler,Motorcycle,672,85723526.00,464
+Ola Electric,S1 Pro,Ola Electric S1 Pro,Two-Wheeler,Electric Scooter,657,94600342.00,443
+Honda,Aviator,Honda Aviator,Two-Wheeler,Scooter,650,62844149.00,430
+Bajaj,Pulsar NS200,Bajaj Pulsar NS200,Two-Wheeler,Motorcycle,622,89092172.00,423
+TVS,Raider,TVS Raider,Two-Wheeler,Motorcycle,619,60214498.00,438
+Hero,Passion Pro,Hero Passion Pro,Two-Wheeler,Motorcycle,616,50465445.00,430
+Bajaj,CT100,Bajaj CT100,Two-Wheeler,Motorcycle,597,33435524.00,412
+Hyundai,Creta,Hyundai Creta,Four-Wheeler,SUV,587,900682171.00,509
+Honda,Dio,Honda Dio,Two-Wheeler,Scooter,567,43195293.00,406
+Honda,SP 125,Honda SP 125,Two-Wheeler,Motorcycle,559,48297930.00,392
+Suzuki,Burgman Street,Suzuki Burgman Street,Two-Wheeler,Scooter,555,64885741.00,384
+Hero,Vida V1,Hero Vida V1,Two-Wheeler,Electric Scooter,549,67932860.00,377
+Royal Enfield,Meteor 350,Royal Enfield Meteor 350,Two-Wheeler,Motorcycle,543,93865259.00,384
+TVS,iQube,TVS iQube,Two-Wheeler,Electric Scooter,538,58627281.00,359
+Bajaj,Platina,Bajaj Platina,Two-Wheeler,Motorcycle,535,35437020.00,363
+Royal Enfield,Himalayan 450,Royal Enfield Himalayan 450,Two-Wheeler,Motorcycle,524,122773313.00,354
+Revolt,RV400,Revolt RV400,Two-Wheeler,Electric Motorcycle,515,63703563.00,362
+Ather,450X,Ather 450X,Two-Wheeler,Electric Scooter,506,83523169.00,366
+Maruti Suzuki,Swift,Maruti Suzuki Swift,Four-Wheeler,Hatchback,504,460534245.00,439

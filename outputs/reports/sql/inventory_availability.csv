@@ -1,0 +1,101 @@
+vehicle_name,state_name,snapshot_date,stock_available,reorder_point,safety_stock,suggested_reorder_qty,status
+Tata Motors Tiago,Delhi,2025-12-31,0,2,1,2,Out of Stock
+Royal Enfield Meteor 350,Odisha,2025-12-31,0,3,2,4,Out of Stock
+Revolt RV400,Tamil Nadu,2025-12-31,0,2,1,2,Out of Stock
+Bajaj CT100,West Bengal,2025-12-31,0,2,1,2,Out of Stock
+Tata Motors Tiago EV,Delhi,2025-12-31,0,2,1,2,Out of Stock
+Mahindra XUV700,Gujarat,2025-12-31,0,3,2,4,Out of Stock
+Maruti Suzuki Brezza,West Bengal,2025-12-31,0,0,0,0,No Recent Demand
+Tata Motors Altroz,West Bengal,2025-12-31,0,2,1,2,Out of Stock
+Maruti Suzuki Dzire,Bihar,2025-12-31,0,2,1,2,Out of Stock
+Royal Enfield Hunter 350,Rajasthan,2025-12-31,0,2,1,2,Out of Stock
+Hyundai Kona Electric,West Bengal,2025-12-31,0,0,0,0,No Recent Demand
+Toyota Fortuner,Madhya Pradesh,2025-12-31,0,0,0,0,No Recent Demand
+Hyundai Exter,Odisha,2025-12-31,0,0,0,0,No Recent Demand
+Hyundai Exter,Bihar,2025-12-31,0,2,1,2,Out of Stock
+Oben Rorr,Rajasthan,2025-12-31,0,2,1,2,Out of Stock
+Hyundai Exter,Telangana,2025-12-31,0,2,1,2,Out of Stock
+Tata Motors Tigor,Kerala,2025-12-31,0,3,2,3,Out of Stock
+Royal Enfield Hunter 350,Andhra Pradesh,2025-12-31,0,2,1,2,Out of Stock
+Honda Dio,Uttar Pradesh,2025-12-31,0,0,0,0,No Recent Demand
+Hyundai Verna,Rajasthan,2025-12-31,0,2,1,2,Out of Stock
+Bajaj CT100,Kerala,2025-12-31,0,2,1,2,Out of Stock
+Tata Motors Tiago,Andhra Pradesh,2025-12-31,0,2,1,2,Out of Stock
+Mahindra Thar,Bihar,2025-12-31,0,0,0,0,No Recent Demand
+Toyota Glanza,Uttar Pradesh,2025-12-31,0,2,1,2,Out of Stock
+Maruti Suzuki Dzire,Rajasthan,2025-12-31,0,0,0,0,No Recent Demand
+Hyundai Verna,Kerala,2025-12-31,0,0,0,0,No Recent Demand
+Hyundai Exter,Kerala,2025-12-31,0,0,0,0,No Recent Demand
+Honda Unicorn,Telangana,2025-12-31,0,0,0,0,No Recent Demand
+Toyota Glanza,Madhya Pradesh,2025-12-31,0,3,2,4,Out of Stock
+TVS Jupiter,Haryana,2025-12-31,0,2,1,2,Out of Stock
+Mahindra XUV300,Telangana,2025-12-31,0,0,0,0,No Recent Demand
+Hyundai Exter,Haryana,2025-12-31,0,2,1,2,Out of Stock
+Mahindra Thar,Tamil Nadu,2025-12-31,0,3,2,3,Out of Stock
+Tata Motors Harrier,Andhra Pradesh,2025-12-31,0,0,0,0,No Recent Demand
+Royal Enfield Classic 350,Delhi,2025-12-31,0,0,0,0,No Recent Demand
+Hero Passion Pro,Madhya Pradesh,2025-12-31,1,3,2,2,Reorder Suggested
+Maruti Suzuki Wagon R,Karnataka,2025-12-31,1,2,1,1,Reorder Suggested
+TVS Apache RTR 160 4V,Haryana,2025-12-31,1,3,2,3,Reorder Suggested
+Maruti Suzuki Swift,Rajasthan,2025-12-31,1,2,1,1,Reorder Suggested
+Honda Unicorn,Delhi,2025-12-31,1,0,0,0,No Recent Demand
+Bajaj CT100,Madhya Pradesh,2025-12-31,1,2,1,1,Reorder Suggested
+Hyundai Grand i10 Nios,Karnataka,2025-12-31,1,2,1,1,Reorder Suggested
+Mahindra Scorpio-N,Haryana,2025-12-31,1,3,2,3,Reorder Suggested
+Bajaj Platina,Odisha,2025-12-31,1,3,2,3,Reorder Suggested
+Hero Destini 125,Tamil Nadu,2025-12-31,1,4,3,5,Reorder Suggested
+Maruti Suzuki Brezza,Rajasthan,2025-12-31,1,2,1,1,Reorder Suggested
+Suzuki Access 125,Delhi,2025-12-31,1,0,0,0,No Recent Demand
+Maruti Suzuki e Vitara,Delhi,2025-12-31,1,3,2,2,Reorder Suggested
+Royal Enfield Hunter 350,Madhya Pradesh,2025-12-31,1,2,1,1,Reorder Suggested
+Hero Passion Pro,Haryana,2025-12-31,1,3,2,2,Reorder Suggested
+Tata Motors Tiago,Odisha,2025-12-31,1,2,1,1,Reorder Suggested
+TVS Jupiter,Gujarat,2025-12-31,1,4,3,5,Reorder Suggested
+Toyota Glanza,Delhi,2025-12-31,1,0,0,0,No Recent Demand
+Bajaj CT100,Tamil Nadu,2025-12-31,1,3,2,3,Reorder Suggested
+Hyundai Kona Electric,Madhya Pradesh,2025-12-31,1,2,1,1,Reorder Suggested
+Honda Shine,Gujarat,2025-12-31,1,3,2,3,Reorder Suggested
+Hyundai Exter,West Bengal,2025-12-31,1,0,0,0,No Recent Demand
+Maruti Suzuki Brezza,Delhi,2025-12-31,1,0,0,0,No Recent Demand
+Tata Motors Safari,Madhya Pradesh,2025-12-31,1,0,0,0,No Recent Demand
+Suzuki Gixxer,West Bengal,2025-12-31,1,2,1,1,Reorder Suggested
+Tata Motors Tigor,Haryana,2025-12-31,1,0,0,0,No Recent Demand
+Mahindra XUV300,Odisha,2025-12-31,1,0,0,0,No Recent Demand
+Mahindra Thar,Delhi,2025-12-31,1,2,1,1,Reorder Suggested
+Honda Shine,Haryana,2025-12-31,1,2,1,1,Reorder Suggested
+Maruti Suzuki Baleno,Gujarat,2025-12-31,1,3,2,3,Reorder Suggested
+Royal Enfield Hunter 350,Maharashtra,2025-12-31,1,3,2,2,Reorder Suggested
+Hero Passion Pro,Telangana,2025-12-31,1,5,3,6,Reorder Suggested
+Tata Motors Safari,Haryana,2025-12-31,1,0,0,0,No Recent Demand
+Bajaj Platina,Bihar,2025-12-31,1,2,1,1,Reorder Suggested
+Royal Enfield Meteor 350,Haryana,2025-12-31,1,2,1,1,Reorder Suggested
+Hyundai i20,Gujarat,2025-12-31,1,3,2,3,Reorder Suggested
+Hyundai Grand i10 Nios,Maharashtra,2025-12-31,1,2,1,1,Reorder Suggested
+Revolt RV400,Telangana,2025-12-31,1,3,2,3,Reorder Suggested
+Mahindra Scorpio-N,Kerala,2025-12-31,1,3,2,2,Reorder Suggested
+Hero Destini 125,Andhra Pradesh,2025-12-31,1,3,2,3,Reorder Suggested
+Maruti Suzuki Baleno,Bihar,2025-12-31,1,2,1,1,Reorder Suggested
+Tata Motors Tiago,Bihar,2025-12-31,1,0,0,0,No Recent Demand
+Tata Motors Tiago EV,Kerala,2025-12-31,1,3,2,2,Reorder Suggested
+Revolt RV400,Andhra Pradesh,2025-12-31,1,2,1,1,Reorder Suggested
+Suzuki Burgman Street,Uttar Pradesh,2025-12-31,1,5,3,6,Reorder Suggested
+Hero Xtreme 160R,Rajasthan,2025-12-31,1,0,0,0,No Recent Demand
+Honda Activa 6G,Rajasthan,2025-12-31,1,3,2,3,Reorder Suggested
+Royal Enfield Meteor 350,Telangana,2025-12-31,1,3,2,2,Reorder Suggested
+Mahindra XUV300,Bihar,2025-12-31,1,0,0,0,No Recent Demand
+Tata Motors Punch,Kerala,2025-12-31,1,2,1,1,Reorder Suggested
+Maruti Suzuki Alto K10,Andhra Pradesh,2025-12-31,1,2,1,1,Reorder Suggested
+Royal Enfield Meteor 350,Karnataka,2025-12-31,1,3,2,3,Reorder Suggested
+TVS NTorq 125,Uttar Pradesh,2025-12-31,1,3,2,2,Reorder Suggested
+Tata Motors Tiago,Gujarat,2025-12-31,1,2,1,1,Reorder Suggested
+Suzuki Gixxer,Tamil Nadu,2025-12-31,1,0,0,0,No Recent Demand
+Bajaj Pulsar RS200,Kerala,2025-12-31,1,0,0,0,No Recent Demand
+Hero Vida V1,Rajasthan,2025-12-31,1,3,2,3,Reorder Suggested
+TVS NTorq 125,Telangana,2025-12-31,1,3,2,2,Reorder Suggested
+TVS Raider,Uttar Pradesh,2025-12-31,1,2,1,1,Reorder Suggested
+Maruti Suzuki Dzire,Gujarat,2025-12-31,1,2,1,1,Reorder Suggested
+Hyundai Exter,Tamil Nadu,2025-12-31,1,0,0,0,No Recent Demand
+Hyundai Exter,Rajasthan,2025-12-31,1,3,2,3,Reorder Suggested
+Honda Activa 6G,Madhya Pradesh,2025-12-31,1,3,2,4,Reorder Suggested
+Tata Motors Tiago EV,Uttar Pradesh,2025-12-31,1,2,1,1,Reorder Suggested
+Suzuki Burgman Street,Telangana,2025-12-31,2,2,1,0,Reorder Suggested

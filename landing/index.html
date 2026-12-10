@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#152823">
+  <meta name="description" content="Explore Indian vehicle sales, demand forecasts and inventory across 65 models in an interactive, synthetic market dataset.">
+  <title>AutoDemand AI · Vehicle Analytics</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; color: #1b3329; background: #f3f5ee; font-family: system-ui, sans-serif; }
+    main { height: 100vh; height: 100dvh; display: flex; flex-direction: column; }
+    header { flex: none; display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 52px; padding: .45rem clamp(1rem, 3vw, 2.5rem); color: #eff7e9; background: #152823; border-bottom: 2px solid #a6d86d; }
+    h1 { font-size: 1.15rem; letter-spacing: -.045em; margin: 0; }
+    h1 span { color: #bdf379; }
+    details { position: relative; }
+    summary { cursor: pointer; padding: .55rem .4rem; color: #e3efd9; font-size: .85rem; }
+    summary:focus-visible { outline: 2px solid #bdf379; outline-offset: 2px; }
+    details p { position: absolute; right: 0; top: 100%; width: min(21rem, 86vw); margin: .55rem 0 0; padding: 1rem 1.15rem; z-index: 2; color: #1b3329; background: #fff; border: 1px solid #c8d6c5; border-radius: .65rem; box-shadow: 0 6px 18px #15282322; font-size: .9rem; line-height: 1.55; }
+    iframe { display: block; border: 0; flex: 1; min-height: 0; width: 100%; background: #f3f5ee; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>AutoDemand <span>AI</span></h1>
+      <details>
+        <summary>About the data</summary>
+        <p>This dashboard covers 25,000 synthetic Indian vehicle orders from 2021 to 2025. Explore sales across 65 models and 15 states, compare six months of forecast demand, and review simulated inventory as of December 2025.</p>
+      </details>
+    </header>
+    <iframe title="Interactive vehicle sales and demand dashboard" src="https://autodemand-ai-vehicle-analytics.streamlit.app/?embed=true" allowfullscreen></iframe>
+  </main>
+</body>
+</html>

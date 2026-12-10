@@ -1,0 +1,976 @@
+Snapshot_Date,Vehicle_ID,Vehicle_Name,Vehicle_Type,Vehicle_Category,Brand,Model,Fuel_Type,Region,State,Units_Sold_Last_180_Days,Avg_Daily_Demand,Std_Daily_Demand,Lead_Time_Demand,Safety_Stock,Reorder_Point,Order_Up_To_Level,Stock_Available,Needs_Reorder,Suggested_Reorder_Qty,Status
+2025-12-31,VEH0001,Hero Splendor Plus,Two-Wheeler,Motorcycle,Hero,Splendor Plus,Petrol,East,West Bengal,7,0.0387,0.2435,0.54,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0002,Hero HF Deluxe,Two-Wheeler,Motorcycle,Hero,HF Deluxe,Petrol,North,Haryana,5,0.0276,0.1947,0.39,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0002,Hero HF Deluxe,Two-Wheeler,Motorcycle,Hero,HF Deluxe,Petrol,East,Odisha,5,0.0276,0.1947,0.39,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0003,Hero Passion Pro,Two-Wheeler,Motorcycle,Hero,Passion Pro,Petrol,South,Andhra Pradesh,7,0.0387,0.2652,0.54,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0003,Hero Passion Pro,Two-Wheeler,Motorcycle,Hero,Passion Pro,Petrol,West,Maharashtra,6,0.0331,0.2076,0.46,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0003,Hero Passion Pro,Two-Wheeler,Motorcycle,Hero,Passion Pro,Petrol,West,Rajasthan,7,0.0387,0.2853,0.54,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0003,Hero Passion Pro,Two-Wheeler,Motorcycle,Hero,Passion Pro,Petrol,North,Uttar Pradesh,6,0.0331,0.2327,0.46,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0005,Honda Shine,Two-Wheeler,Motorcycle,Honda,Shine,Petrol,South,Kerala,5,0.0276,0.1947,0.39,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0005,Honda Shine,Two-Wheeler,Motorcycle,Honda,Shine,Petrol,West,Maharashtra,7,0.0387,0.2853,0.54,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0005,Honda Shine,Two-Wheeler,Motorcycle,Honda,Shine,Petrol,East,Odisha,6,0.0331,0.179,0.46,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0005,Honda Shine,Two-Wheeler,Motorcycle,Honda,Shine,Petrol,West,Rajasthan,6,0.0331,0.3136,0.46,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0005,Honda Shine,Two-Wheeler,Motorcycle,Honda,Shine,Petrol,South,Tamil Nadu,5,0.0276,0.1947,0.39,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0005,Honda Shine,Two-Wheeler,Motorcycle,Honda,Shine,Petrol,East,West Bengal,5,0.0276,0.1639,0.39,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0006,Honda SP 125,Two-Wheeler,Motorcycle,Honda,SP 125,Petrol,South,Karnataka,7,0.0387,0.2853,0.54,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0006,Honda SP 125,Two-Wheeler,Motorcycle,Honda,SP 125,Petrol,East,Odisha,5,0.0276,0.1947,0.39,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0007,Honda Unicorn,Two-Wheeler,Motorcycle,Honda,Unicorn,Petrol,West,Maharashtra,5,0.0276,0.2213,0.39,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0007,Honda Unicorn,Two-Wheeler,Motorcycle,Honda,Unicorn,Petrol,East,Odisha,7,0.0387,0.2196,0.54,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0007,Honda Unicorn,Two-Wheeler,Motorcycle,Honda,Unicorn,Petrol,North,Uttar Pradesh,8,0.0442,0.294,0.62,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0008,TVS Raider,Two-Wheeler,Motorcycle,TVS,Raider,Petrol,East,Bihar,9,0.0497,0.3024,0.7,2,3,5,5,False,0,Healthy
+2025-12-31,VEH0009,TVS Apache RTR 160 4V,Two-Wheeler,Motorcycle,TVS,Apache RTR 160 4V,Petrol,West,Maharashtra,7,0.0387,0.1928,0.54,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0009,TVS Apache RTR 160 4V,Two-Wheeler,Motorcycle,TVS,Apache RTR 160 4V,Petrol,South,Telangana,5,0.0276,0.2213,0.39,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0010,Bajaj CT100,Two-Wheeler,Motorcycle,Bajaj,CT100,Petrol,South,Karnataka,9,0.0497,0.2633,0.7,2,3,5,5,False,0,Healthy
+2025-12-31,VEH0010,Bajaj CT100,Two-Wheeler,Motorcycle,Bajaj,CT100,Petrol,West,Maharashtra,6,0.0331,0.2553,0.46,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0010,Bajaj CT100,Two-Wheeler,Motorcycle,Bajaj,CT100,Petrol,North,Uttar Pradesh,7,0.0387,0.2196,0.54,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0011,Bajaj Pulsar NS200,Two-Wheeler,Motorcycle,Bajaj,Pulsar NS200,Petrol,South,Andhra Pradesh,6,0.0331,0.2076,0.46,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0011,Bajaj Pulsar NS200,Two-Wheeler,Motorcycle,Bajaj,Pulsar NS200,Petrol,East,Bihar,5,0.0276,0.1947,0.39,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0011,Bajaj Pulsar NS200,Two-Wheeler,Motorcycle,Bajaj,Pulsar NS200,Petrol,South,Kerala,6,0.0331,0.2327,0.46,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0011,Bajaj Pulsar NS200,Two-Wheeler,Motorcycle,Bajaj,Pulsar NS200,Petrol,East,Odisha,5,0.0276,0.1947,0.39,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0011,Bajaj Pulsar NS200,Two-Wheeler,Motorcycle,Bajaj,Pulsar NS200,Petrol,East,West Bengal,5,0.0276,0.1947,0.39,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0012,Bajaj Pulsar RS200,Two-Wheeler,Motorcycle,Bajaj,Pulsar RS200,Petrol,East,Bihar,5,0.0276,0.2213,0.39,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0012,Bajaj Pulsar RS200,Two-Wheeler,Motorcycle,Bajaj,Pulsar RS200,Petrol,West,Maharashtra,5,0.0276,0.2666,0.39,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0012,Bajaj Pulsar RS200,Two-Wheeler,Motorcycle,Bajaj,Pulsar RS200,Petrol,South,Telangana,3,0.0166,0.2224,0.23,2,3,3,5,False,0,Healthy
+2025-12-31,VEH0013,Bajaj Platina,Two-Wheeler,Motorcycle,Bajaj,Platina,Petrol,North,Haryana,6,0.0331,0.3136,0.46,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0014,Royal Enfield Classic 350,Two-Wheeler,Motorcycle,Royal Enfield,Classic 350,Petrol,West,Maharashtra,7,0.0387,0.1928,0.54,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0014,Royal Enfield Classic 350,Two-Wheeler,Motorcycle,Royal Enfield,Classic 350,Petrol,North,Uttar Pradesh,5,0.0276,0.1947,0.39,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0015,Royal Enfield Meteor 350,Two-Wheeler,Motorcycle,Royal Enfield,Meteor 350,Petrol,South,Andhra Pradesh,4,0.0221,0.1807,0.31,2,3,3,5,False,0,Healthy
+2025-12-31,VEH0015,Royal Enfield Meteor 350,Two-Wheeler,Motorcycle,Royal Enfield,Meteor 350,Petrol,Central,Madhya Pradesh,7,0.0387,0.2435,0.54,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0015,Royal Enfield Meteor 350,Two-Wheeler,Motorcycle,Royal Enfield,Meteor 350,Petrol,West,Maharashtra,5,0.0276,0.2213,0.39,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0015,Royal Enfield Meteor 350,Two-Wheeler,Motorcycle,Royal Enfield,Meteor 350,Petrol,East,West Bengal,3,0.0166,0.1654,0.23,2,3,3,5,False,0,Healthy
+2025-12-31,VEH0016,Royal Enfield Hunter 350,Two-Wheeler,Motorcycle,Royal Enfield,Hunter 350,Petrol,North,Haryana,6,0.0331,0.2327,0.46,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0016,Royal Enfield Hunter 350,Two-Wheeler,Motorcycle,Royal Enfield,Hunter 350,Petrol,South,Tamil Nadu,8,0.0442,0.2309,0.62,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0016,Royal Enfield Hunter 350,Two-Wheeler,Motorcycle,Royal Enfield,Hunter 350,Petrol,North,Uttar Pradesh,8,0.0442,0.2537,0.62,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0016,Royal Enfield Hunter 350,Two-Wheeler,Motorcycle,Royal Enfield,Hunter 350,Petrol,East,West Bengal,7,0.0387,0.2652,0.54,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0018,Suzuki Gixxer,Two-Wheeler,Motorcycle,Suzuki,Gixxer,Petrol,East,Odisha,3,0.0166,0.1654,0.23,2,3,3,5,False,0,Healthy
+2025-12-31,VEH0019,Hero Destini 125,Two-Wheeler,Scooter,Hero,Destini 125,Petrol,North,Delhi,6,0.0331,0.2761,0.46,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0019,Hero Destini 125,Two-Wheeler,Scooter,Hero,Destini 125,Petrol,West,Rajasthan,7,0.0387,0.2435,0.54,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0020,Honda Activa 6G,Two-Wheeler,Scooter,Honda,Activa 6G,Petrol,North,Haryana,8,0.0442,0.2309,0.62,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0020,Honda Activa 6G,Two-Wheeler,Scooter,Honda,Activa 6G,Petrol,South,Kerala,8,0.0442,0.2055,0.62,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0022,Honda Aviator,Two-Wheeler,Scooter,Honda,Aviator,Petrol,South,Kerala,6,0.0331,0.3136,0.46,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0022,Honda Aviator,Two-Wheeler,Scooter,Honda,Aviator,Petrol,West,Rajasthan,5,0.0276,0.1639,0.39,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0022,Honda Aviator,Two-Wheeler,Scooter,Honda,Aviator,Petrol,East,West Bengal,5,0.0276,0.2666,0.39,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0023,TVS Jupiter,Two-Wheeler,Scooter,TVS,Jupiter,Petrol,South,Andhra Pradesh,8,0.0442,0.2537,0.62,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0023,TVS Jupiter,Two-Wheeler,Scooter,TVS,Jupiter,Petrol,Central,Madhya Pradesh,4,0.0221,0.1807,0.31,2,3,3,5,False,0,Healthy
+2025-12-31,VEH0023,TVS Jupiter,Two-Wheeler,Scooter,TVS,Jupiter,Petrol,East,West Bengal,6,0.0331,0.2076,0.46,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0024,TVS NTorq 125,Two-Wheeler,Scooter,TVS,NTorq 125,Petrol,South,Andhra Pradesh,6,0.0331,0.3136,0.46,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0024,TVS NTorq 125,Two-Wheeler,Scooter,TVS,NTorq 125,Petrol,East,West Bengal,5,0.0276,0.2666,0.39,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0025,Suzuki Access 125,Two-Wheeler,Scooter,Suzuki,Access 125,Petrol,Central,Madhya Pradesh,5,0.0276,0.245,0.39,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0025,Suzuki Access 125,Two-Wheeler,Scooter,Suzuki,Access 125,Petrol,West,Maharashtra,9,0.0497,0.2415,0.7,2,3,5,5,False,0,Healthy
+2025-12-31,VEH0026,Suzuki Burgman Street,Two-Wheeler,Scooter,Suzuki,Burgman Street,Petrol,East,Bihar,7,0.0387,0.2853,0.54,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0026,Suzuki Burgman Street,Two-Wheeler,Scooter,Suzuki,Burgman Street,Petrol,West,Gujarat,5,0.0276,0.1947,0.39,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0027,Revolt RV400,Two-Wheeler,Electric Motorcycle,Revolt,RV400,Electric,East,Bihar,7,0.0387,0.2196,0.54,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0027,Revolt RV400,Two-Wheeler,Electric Motorcycle,Revolt,RV400,Electric,West,Gujarat,7,0.0387,0.2652,0.54,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0027,Revolt RV400,Two-Wheeler,Electric Motorcycle,Revolt,RV400,Electric,West,Rajasthan,5,0.0276,0.2213,0.39,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0028,Oben Rorr,Two-Wheeler,Electric Motorcycle,Oben,Rorr,Electric,South,Andhra Pradesh,6,0.0331,0.2327,0.46,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0028,Oben Rorr,Two-Wheeler,Electric Motorcycle,Oben,Rorr,Electric,West,Gujarat,7,0.0387,0.2652,0.54,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0028,Oben Rorr,Two-Wheeler,Electric Motorcycle,Oben,Rorr,Electric,East,Odisha,6,0.0331,0.2076,0.46,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0028,Oben Rorr,Two-Wheeler,Electric Motorcycle,Oben,Rorr,Electric,North,Uttar Pradesh,6,0.0331,0.2553,0.46,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0029,Ather 450X,Two-Wheeler,Electric Scooter,Ather,450X,Electric,South,Andhra Pradesh,7,0.0387,0.3217,0.54,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0029,Ather 450X,Two-Wheeler,Electric Scooter,Ather,450X,Electric,East,Bihar,7,0.0387,0.2435,0.54,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0030,Ather 450S,Two-Wheeler,Electric Scooter,Ather,450S,Electric,West,Gujarat,7,0.0387,0.2196,0.54,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0030,Ather 450S,Two-Wheeler,Electric Scooter,Ather,450S,Electric,West,Maharashtra,5,0.0276,0.1947,0.39,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0030,Ather 450S,Two-Wheeler,Electric Scooter,Ather,450S,Electric,East,Odisha,5,0.0276,0.1947,0.39,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0030,Ather 450S,Two-Wheeler,Electric Scooter,Ather,450S,Electric,West,Rajasthan,5,0.0276,0.1947,0.39,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0030,Ather 450S,Two-Wheeler,Electric Scooter,Ather,450S,Electric,South,Tamil Nadu,5,0.0276,0.245,0.39,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0031,Ola Electric S1 Pro,Two-Wheeler,Electric Scooter,Ola Electric,S1 Pro,Electric,North,Haryana,5,0.0276,0.1639,0.39,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0031,Ola Electric S1 Pro,Two-Wheeler,Electric Scooter,Ola Electric,S1 Pro,Electric,East,Odisha,8,0.0442,0.3122,0.62,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0032,Ola Electric S1 Air,Two-Wheeler,Electric Scooter,Ola Electric,S1 Air,Electric,West,Gujarat,9,0.0497,0.2633,0.7,2,3,5,5,False,0,Healthy
+2025-12-31,VEH0032,Ola Electric S1 Air,Two-Wheeler,Electric Scooter,Ola Electric,S1 Air,Electric,North,Haryana,5,0.0276,0.1947,0.39,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0032,Ola Electric S1 Air,Two-Wheeler,Electric Scooter,Ola Electric,S1 Air,Electric,West,Maharashtra,9,0.0497,0.2835,0.7,2,3,5,5,False,0,Healthy
+2025-12-31,VEH0032,Ola Electric S1 Air,Two-Wheeler,Electric Scooter,Ola Electric,S1 Air,Electric,East,Odisha,6,0.0331,0.3136,0.46,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0032,Ola Electric S1 Air,Two-Wheeler,Electric Scooter,Ola Electric,S1 Air,Electric,South,Telangana,6,0.0331,0.3136,0.46,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0033,TVS iQube,Two-Wheeler,Electric Scooter,TVS,iQube,Electric,East,Odisha,11,0.0608,0.3182,0.85,2,3,5,5,False,0,Healthy
+2025-12-31,VEH0033,TVS iQube,Two-Wheeler,Electric Scooter,TVS,iQube,Electric,West,Rajasthan,6,0.0331,0.2327,0.46,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0035,Maruti Suzuki Swift,Four-Wheeler,Hatchback,Maruti Suzuki,Swift,Petrol,South,Telangana,8,0.0442,0.2537,0.62,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0036,Maruti Suzuki Wagon R,Four-Wheeler,Hatchback,Maruti Suzuki,Wagon R,CNG,North,Delhi,3,0.0166,0.2224,0.23,2,3,3,5,False,0,Healthy
+2025-12-31,VEH0037,Maruti Suzuki Baleno,Four-Wheeler,Hatchback,Maruti Suzuki,Baleno,Petrol,North,Haryana,5,0.0276,0.1639,0.39,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0039,Hyundai i20,Four-Wheeler,Hatchback,Hyundai,i20,Petrol,East,Bihar,6,0.0331,0.2327,0.46,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0039,Hyundai i20,Four-Wheeler,Hatchback,Hyundai,i20,Petrol,South,Karnataka,6,0.0331,0.179,0.46,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0039,Hyundai i20,Four-Wheeler,Hatchback,Hyundai,i20,Petrol,Central,Madhya Pradesh,5,0.0276,0.1947,0.39,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0039,Hyundai i20,Four-Wheeler,Hatchback,Hyundai,i20,Petrol,East,West Bengal,5,0.0276,0.2666,0.39,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0040,Hyundai Grand i10 Nios,Four-Wheeler,Hatchback,Hyundai,Grand i10 Nios,Petrol,North,Uttar Pradesh,4,0.0221,0.1807,0.31,2,3,3,5,False,0,Healthy
+2025-12-31,VEH0041,Tata Motors Tiago,Four-Wheeler,Hatchback,Tata Motors,Tiago,Petrol,North,Haryana,5,0.0276,0.1947,0.39,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0041,Tata Motors Tiago,Four-Wheeler,Hatchback,Tata Motors,Tiago,Petrol,South,Karnataka,4,0.0221,0.234,0.31,2,3,3,5,False,0,Healthy
+2025-12-31,VEH0042,Tata Motors Altroz,Four-Wheeler,Hatchback,Tata Motors,Altroz,Petrol,West,Maharashtra,4,0.0221,0.1807,0.31,2,3,3,5,False,0,Healthy
+2025-12-31,VEH0044,Hyundai Verna,Four-Wheeler,Sedan,Hyundai,Verna,Petrol,South,Andhra Pradesh,7,0.0387,0.2196,0.54,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0044,Hyundai Verna,Four-Wheeler,Sedan,Hyundai,Verna,Petrol,South,Telangana,6,0.0331,0.2327,0.46,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0045,Honda City,Four-Wheeler,Sedan,Honda,City,Petrol,East,Bihar,7,0.0387,0.2435,0.54,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0047,Maruti Suzuki Dzire,Four-Wheeler,Sedan,Maruti Suzuki,Dzire,Petrol,South,Karnataka,6,0.0331,0.2076,0.46,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0048,Maruti Suzuki Brezza,Four-Wheeler,SUV,Maruti Suzuki,Brezza,Petrol,South,Andhra Pradesh,4,0.0221,0.1807,0.31,2,3,3,5,False,0,Healthy
+2025-12-31,VEH0048,Maruti Suzuki Brezza,Four-Wheeler,SUV,Maruti Suzuki,Brezza,Petrol,South,Karnataka,6,0.0331,0.2076,0.46,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0048,Maruti Suzuki Brezza,Four-Wheeler,SUV,Maruti Suzuki,Brezza,Petrol,South,Telangana,6,0.0331,0.2076,0.46,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0049,Hyundai Creta,Four-Wheeler,SUV,Hyundai,Creta,Diesel,South,Kerala,3,0.0166,0.1654,0.23,2,3,3,5,False,0,Healthy
+2025-12-31,VEH0049,Hyundai Creta,Four-Wheeler,SUV,Hyundai,Creta,Diesel,Central,Madhya Pradesh,6,0.0331,0.2076,0.46,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0049,Hyundai Creta,Four-Wheeler,SUV,Hyundai,Creta,Diesel,West,Maharashtra,7,0.0387,0.1928,0.54,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0049,Hyundai Creta,Four-Wheeler,SUV,Hyundai,Creta,Diesel,West,Rajasthan,5,0.0276,0.1639,0.39,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0049,Hyundai Creta,Four-Wheeler,SUV,Hyundai,Creta,Diesel,South,Tamil Nadu,8,0.0442,0.294,0.62,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0050,Hyundai Venue,Four-Wheeler,SUV,Hyundai,Venue,Petrol,West,Gujarat,7,0.0387,0.1928,0.54,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0050,Hyundai Venue,Four-Wheeler,SUV,Hyundai,Venue,Petrol,North,Haryana,7,0.0387,0.2435,0.54,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0052,Tata Motors Nexon,Four-Wheeler,SUV,Tata Motors,Nexon,Petrol,South,Karnataka,7,0.0387,0.2196,0.54,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0052,Tata Motors Nexon,Four-Wheeler,SUV,Tata Motors,Nexon,Petrol,South,Tamil Nadu,6,0.0331,0.179,0.46,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0053,Tata Motors Punch,Four-Wheeler,SUV,Tata Motors,Punch,Petrol,South,Karnataka,8,0.0442,0.2537,0.62,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0053,Tata Motors Punch,Four-Wheeler,SUV,Tata Motors,Punch,Petrol,South,Telangana,10,0.0552,0.2515,0.77,2,3,5,5,False,0,Healthy
+2025-12-31,VEH0054,Tata Motors Harrier,Four-Wheeler,SUV,Tata Motors,Harrier,Diesel,West,Gujarat,6,0.0331,0.2327,0.46,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0054,Tata Motors Harrier,Four-Wheeler,SUV,Tata Motors,Harrier,Diesel,South,Kerala,6,0.0331,0.2553,0.46,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0054,Tata Motors Harrier,Four-Wheeler,SUV,Tata Motors,Harrier,Diesel,South,Telangana,6,0.0331,0.2553,0.46,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0056,Mahindra XUV700,Four-Wheeler,SUV,Mahindra,XUV700,Diesel,North,Uttar Pradesh,5,0.0276,0.1947,0.39,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0057,Mahindra XUV300,Four-Wheeler,SUV,Mahindra,XUV300,Diesel,West,Gujarat,6,0.0331,0.179,0.46,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0057,Mahindra XUV300,Four-Wheeler,SUV,Mahindra,XUV300,Diesel,South,Karnataka,9,0.0497,0.2415,0.7,2,3,5,5,False,0,Healthy
+2025-12-31,VEH0057,Mahindra XUV300,Four-Wheeler,SUV,Mahindra,XUV300,Diesel,North,Uttar Pradesh,5,0.0276,0.1639,0.39,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0059,Mahindra Thar,Four-Wheeler,SUV,Mahindra,Thar,Petrol,West,Rajasthan,6,0.0331,0.179,0.46,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0061,Tata Motors Nexon EV,Four-Wheeler,Electric Car,Tata Motors,Nexon EV,Electric,West,Gujarat,8,0.0442,0.2309,0.62,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0061,Tata Motors Nexon EV,Four-Wheeler,Electric Car,Tata Motors,Nexon EV,Electric,West,Rajasthan,6,0.0331,0.2327,0.46,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0062,Tata Motors Tiago EV,Four-Wheeler,Electric Car,Tata Motors,Tiago EV,Electric,South,Karnataka,6,0.0331,0.2076,0.46,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0063,Mahindra XUV400 EV,Four-Wheeler,Electric Car,Mahindra,XUV400 EV,Electric,South,Karnataka,6,0.0331,0.2076,0.46,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0063,Mahindra XUV400 EV,Four-Wheeler,Electric Car,Mahindra,XUV400 EV,Electric,South,Tamil Nadu,5,0.0276,0.1639,0.39,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0063,Mahindra XUV400 EV,Four-Wheeler,Electric Car,Mahindra,XUV400 EV,Electric,North,Uttar Pradesh,4,0.0221,0.1807,0.31,2,3,3,5,False,0,Healthy
+2025-12-31,VEH0065,Maruti Suzuki e Vitara,Four-Wheeler,Electric Car,Maruti Suzuki,e Vitara,Electric,West,Gujarat,7,0.0387,0.2652,0.54,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0065,Maruti Suzuki e Vitara,Four-Wheeler,Electric Car,Maruti Suzuki,e Vitara,Electric,North,Uttar Pradesh,7,0.0387,0.1928,0.54,2,3,4,5,False,0,Healthy
+2025-12-31,VEH0001,Hero Splendor Plus,Two-Wheeler,Motorcycle,Hero,Splendor Plus,Petrol,South,Kerala,5,0.0276,0.1947,0.39,2,3,4,6,False,0,Healthy
+2025-12-31,VEH0001,Hero Splendor Plus,Two-Wheeler,Motorcycle,Hero,Splendor Plus,Petrol,East,Odisha,5,0.0276,0.1639,0.39,2,3,4,6,False,0,Healthy
+2025-12-31,VEH0003,Hero Passion Pro,Two-Wheeler,Motorcycle,Hero,Passion Pro,Petrol,East,Bihar,7,0.0387,0.2853,0.54,2,3,4,6,False,0,Healthy
+2025-12-31,VEH0003,Hero Passion Pro,Two-Wheeler,Motorcycle,Hero,Passion Pro,Petrol,North,Delhi,6,0.0331,0.2761,0.46,2,3,4,6,False,0,Healthy
+2025-12-31,VEH0003,Hero Passion Pro,Two-Wheeler,Motorcycle,Hero,Passion Pro,Petrol,West,Gujarat,9,0.0497,0.2633,0.7,2,3,5,6,False,0,Healthy
+2025-12-31,VEH0005,Honda Shine,Two-Wheeler,Motorcycle,Honda,Shine,Petrol,East,Bihar,8,0.0442,0.294,0.62,2,3,4,6,False,0,Healthy
+2025-12-31,VEH0005,Honda Shine,Two-Wheeler,Motorcycle,Honda,Shine,Petrol,North,Uttar Pradesh,6,0.0331,0.2327,0.46,2,3,4,6,False,0,Healthy
+2025-12-31,VEH0006,Honda SP 125,Two-Wheeler,Motorcycle,Honda,SP 125,Petrol,South,Kerala,7,0.0387,0.3217,0.54,2,3,4,6,False,0,Healthy
+2025-12-31,VEH0006,Honda SP 125,Two-Wheeler,Motorcycle,Honda,SP 125,Petrol,South,Telangana,9,0.0497,0.2835,0.7,2,3,5,6,False,0,Healthy
+2025-12-31,VEH0007,Honda Unicorn,Two-Wheeler,Motorcycle,Honda,Unicorn,Petrol,South,Andhra Pradesh,5,0.0276,0.245,0.39,2,3,4,6,False,0,Healthy
+2025-12-31,VEH0008,TVS Raider,Two-Wheeler,Motorcycle,TVS,Raider,Petrol,East,West Bengal,9,0.0497,0.3024,0.7,2,3,5,6,False,0,Healthy
+2025-12-31,VEH0009,TVS Apache RTR 160 4V,Two-Wheeler,Motorcycle,TVS,Apache RTR 160 4V,Petrol,West,Gujarat,7,0.0387,0.2196,0.54,2,3,4,6,False,0,Healthy
+2025-12-31,VEH0009,TVS Apache RTR 160 4V,Two-Wheeler,Motorcycle,TVS,Apache RTR 160 4V,Petrol,South,Karnataka,5,0.0276,0.1947,0.39,2,3,4,6,False,0,Healthy
+2025-12-31,VEH0009,TVS Apache RTR 160 4V,Two-Wheeler,Motorcycle,TVS,Apache RTR 160 4V,Petrol,Central,Madhya Pradesh,6,0.0331,0.179,0.46,2,3,4,6,False,0,Healthy
+2025-12-31,VEH0011,Bajaj Pulsar NS200,Two-Wheeler,Motorcycle,Bajaj,Pulsar NS200,Petrol,North,Haryana,5,0.0276,0.3052,0.39,2,3,4,6,False,0,Healthy
+2025-12-31,VEH0011,Bajaj Pulsar NS200,Two-Wheeler,Motorcycle,Bajaj,Pulsar NS200,Petrol,South,Karnataka,7,0.0387,0.3217,0.54,2,3,4,6,False,0,Healthy
+2025-12-31,VEH0011,Bajaj Pulsar NS200,Two-Wheeler,Motorcycle,Bajaj,Pulsar NS200,Petrol,Central,Madhya Pradesh,7,0.0387,0.2652,0.54,2,3,4,6,False,0,Healthy
+2025-12-31,VEH0014,Royal Enfield Classic 350,Two-Wheeler,Motorcycle,Royal Enfield,Classic 350,Petrol,South,Andhra Pradesh,10,0.0552,0.2921,0.77,2,3,5,6,False,0,Healthy
+2025-12-31,VEH0015,Royal Enfield Meteor 350,Two-Wheeler,Motorcycle,Royal Enfield,Meteor 350,Petrol,West,Gujarat,5,0.0276,0.1947,0.39,2,3,4,6,False,0,Healthy
+2025-12-31,VEH0015,Royal Enfield Meteor 350,Two-Wheeler,Motorcycle,Royal Enfield,Meteor 350,Petrol,North,Uttar Pradesh,8,0.0442,0.2309,0.62,2,3,4,6,False,0,Healthy
+2025-12-31,VEH0016,Royal Enfield Hunter 350,Two-Wheeler,Motorcycle,Royal Enfield,Hunter 350,Petrol,East,Bihar,9,0.0497,0.2633,0.7,2,3,5,6,False,0,Healthy
+2025-12-31,VEH0017,Royal Enfield Himalayan 450,Two-Wheeler,Motorcycle,Royal Enfield,Himalayan 450,Petrol,East,Bihar,5,0.0276,0.2213,0.39,2,3,4,6,False,0,Healthy
+2025-12-31,VEH0018,Suzuki Gixxer,Two-Wheeler,Motorcycle,Suzuki,Gixxer,Petrol,East,Bihar,6,0.0331,0.2327,0.46,2,3,4,6,False,0,Healthy
+2025-12-31,VEH0018,Suzuki Gixxer,Two-Wheeler,Motorcycle,Suzuki,Gixxer,Petrol,Central,Madhya Pradesh,6,0.0331,0.2553,0.46,2,3,4,6,False,0,Healthy
+2025-12-31,VEH0020,Honda Activa 6G,Two-Wheeler,Scooter,Honda,Activa 6G,Petrol,South,Andhra Pradesh,6,0.0331,0.2076,0.46,2,3,4,6,False,0,Healthy
+2025-12-31,VEH0020,Honda Activa 6G,Two-Wheeler,Scooter,Honda,Activa 6G,Petrol,South,Karnataka,10,0.0552,0.2726,0.77,2,3,5,6,False,0,Healthy
+2025-12-31,VEH0021,Honda Dio,Two-Wheeler,Scooter,Honda,Dio,Petrol,Central,Madhya Pradesh,7,0.0387,0.2435,0.54,2,3,4,6,False,0,Healthy
+2025-12-31,VEH0022,Honda Aviator,Two-Wheeler,Scooter,Honda,Aviator,Petrol,South,Andhra Pradesh,8,0.0442,0.3122,0.62,2,3,4,6,False,0,Healthy
+2025-12-31,VEH0022,Honda Aviator,Two-Wheeler,Scooter,Honda,Aviator,Petrol,East,Odisha,10,0.0552,0.3105,0.77,2,3,5,6,False,0,Healthy
+2025-12-31,VEH0024,TVS NTorq 125,Two-Wheeler,Scooter,TVS,NTorq 125,Petrol,West,Maharashtra,6,0.0331,0.179,0.46,2,3,4,6,False,0,Healthy
+2025-12-31,VEH0025,Suzuki Access 125,Two-Wheeler,Scooter,Suzuki,Access 125,Petrol,West,Gujarat,12,0.0663,0.3083,0.93,2,3,5,6,False,0,Healthy
+2025-12-31,VEH0025,Suzuki Access 125,Two-Wheeler,Scooter,Suzuki,Access 125,Petrol,South,Kerala,5,0.0276,0.1947,0.39,2,3,4,6,False,0,Healthy
+2025-12-31,VEH0025,Suzuki Access 125,Two-Wheeler,Scooter,Suzuki,Access 125,Petrol,East,West Bengal,8,0.0442,0.2309,0.62,2,3,4,6,False,0,Healthy
+2025-12-31,VEH0027,Revolt RV400,Two-Wheeler,Electric Motorcycle,Revolt,RV400,Electric,South,Karnataka,7,0.0387,0.2435,0.54,2,3,4,6,False,0,Healthy
+2025-12-31,VEH0027,Revolt RV400,Two-Wheeler,Electric Motorcycle,Revolt,RV400,Electric,West,Maharashtra,5,0.0276,0.3052,0.39,2,3,4,6,False,0,Healthy
+2025-12-31,VEH0030,Ather 450S,Two-Wheeler,Electric Scooter,Ather,450S,Electric,East,West Bengal,7,0.0387,0.2652,0.54,2,3,4,6,False,0,Healthy
+2025-12-31,VEH0031,Ola Electric S1 Pro,Two-Wheeler,Electric Scooter,Ola Electric,S1 Pro,Electric,South,Andhra Pradesh,7,0.0387,0.2853,0.54,2,3,4,6,False,0,Healthy
+2025-12-31,VEH0032,Ola Electric S1 Air,Two-Wheeler,Electric Scooter,Ola Electric,S1 Air,Electric,West,Rajasthan,8,0.0442,0.2537,0.62,2,3,4,6,False,0,Healthy
+2025-12-31,VEH0032,Ola Electric S1 Air,Two-Wheeler,Electric Scooter,Ola Electric,S1 Air,Electric,South,Tamil Nadu,5,0.0276,0.2213,0.39,2,3,4,6,False,0,Healthy
+2025-12-31,VEH0034,Hero Vida V1,Two-Wheeler,Electric Scooter,Hero,Vida V1,Electric,North,Delhi,7,0.0387,0.2196,0.54,2,3,4,6,False,0,Healthy
+2025-12-31,VEH0034,Hero Vida V1,Two-Wheeler,Electric Scooter,Hero,Vida V1,Electric,South,Karnataka,9,0.0497,0.2835,0.7,2,3,5,6,False,0,Healthy
+2025-12-31,VEH0036,Maruti Suzuki Wagon R,Four-Wheeler,Hatchback,Maruti Suzuki,Wagon R,CNG,South,Kerala,6,0.0331,0.179,0.46,2,3,4,6,False,0,Healthy
+2025-12-31,VEH0037,Maruti Suzuki Baleno,Four-Wheeler,Hatchback,Maruti Suzuki,Baleno,Petrol,West,Maharashtra,10,0.0552,0.2515,0.77,2,3,5,6,False,0,Healthy
+2025-12-31,VEH0037,Maruti Suzuki Baleno,Four-Wheeler,Hatchback,Maruti Suzuki,Baleno,Petrol,South,Tamil Nadu,7,0.0387,0.2435,0.54,2,3,4,6,False,0,Healthy
+2025-12-31,VEH0040,Hyundai Grand i10 Nios,Four-Wheeler,Hatchback,Hyundai,Grand i10 Nios,Petrol,West,Gujarat,5,0.0276,0.1947,0.39,2,3,4,6,False,0,Healthy
+2025-12-31,VEH0048,Maruti Suzuki Brezza,Four-Wheeler,SUV,Maruti Suzuki,Brezza,Petrol,North,Haryana,7,0.0387,0.1928,0.54,2,3,4,6,False,0,Healthy
+2025-12-31,VEH0048,Maruti Suzuki Brezza,Four-Wheeler,SUV,Maruti Suzuki,Brezza,Petrol,West,Maharashtra,11,0.0608,0.261,0.85,2,3,5,6,False,0,Healthy
+2025-12-31,VEH0049,Hyundai Creta,Four-Wheeler,SUV,Hyundai,Creta,Diesel,South,Karnataka,9,0.0497,0.2835,0.7,2,3,5,6,False,0,Healthy
+2025-12-31,VEH0050,Hyundai Venue,Four-Wheeler,SUV,Hyundai,Venue,Petrol,West,Maharashtra,6,0.0331,0.2076,0.46,2,3,4,6,False,0,Healthy
+2025-12-31,VEH0050,Hyundai Venue,Four-Wheeler,SUV,Hyundai,Venue,Petrol,South,Telangana,5,0.0276,0.1639,0.39,2,3,4,6,False,0,Healthy
+2025-12-31,VEH0051,Hyundai Exter,Four-Wheeler,SUV,Hyundai,Exter,Petrol,West,Maharashtra,5,0.0276,0.1639,0.39,2,3,4,6,False,0,Healthy
+2025-12-31,VEH0051,Hyundai Exter,Four-Wheeler,SUV,Hyundai,Exter,Petrol,North,Uttar Pradesh,8,0.0442,0.2537,0.62,2,3,4,6,False,0,Healthy
+2025-12-31,VEH0052,Tata Motors Nexon,Four-Wheeler,SUV,Tata Motors,Nexon,Petrol,South,Kerala,7,0.0387,0.2196,0.54,2,3,4,6,False,0,Healthy
+2025-12-31,VEH0053,Tata Motors Punch,Four-Wheeler,SUV,Tata Motors,Punch,Petrol,West,Maharashtra,6,0.0331,0.2076,0.46,2,3,4,6,False,0,Healthy
+2025-12-31,VEH0055,Tata Motors Safari,Four-Wheeler,SUV,Tata Motors,Safari,Diesel,West,Gujarat,8,0.0442,0.2309,0.62,2,3,4,6,False,0,Healthy
+2025-12-31,VEH0056,Mahindra XUV700,Four-Wheeler,SUV,Mahindra,XUV700,Diesel,East,Bihar,6,0.0331,0.2076,0.46,2,3,4,6,False,0,Healthy
+2025-12-31,VEH0056,Mahindra XUV700,Four-Wheeler,SUV,Mahindra,XUV700,Diesel,Central,Madhya Pradesh,9,0.0497,0.3202,0.7,2,3,5,6,False,0,Healthy
+2025-12-31,VEH0056,Mahindra XUV700,Four-Wheeler,SUV,Mahindra,XUV700,Diesel,West,Maharashtra,9,0.0497,0.2415,0.7,2,3,5,6,False,0,Healthy
+2025-12-31,VEH0056,Mahindra XUV700,Four-Wheeler,SUV,Mahindra,XUV700,Diesel,South,Tamil Nadu,8,0.0442,0.2055,0.62,2,3,4,6,False,0,Healthy
+2025-12-31,VEH0057,Mahindra XUV300,Four-Wheeler,SUV,Mahindra,XUV300,Diesel,East,West Bengal,5,0.0276,0.1639,0.39,2,3,4,6,False,0,Healthy
+2025-12-31,VEH0058,Mahindra Scorpio-N,Four-Wheeler,SUV,Mahindra,Scorpio-N,Diesel,South,Telangana,6,0.0331,0.179,0.46,2,3,4,6,False,0,Healthy
+2025-12-31,VEH0059,Mahindra Thar,Four-Wheeler,SUV,Mahindra,Thar,Petrol,South,Karnataka,7,0.0387,0.2652,0.54,2,3,4,6,False,0,Healthy
+2025-12-31,VEH0059,Mahindra Thar,Four-Wheeler,SUV,Mahindra,Thar,Petrol,West,Maharashtra,10,0.0552,0.2726,0.77,2,3,5,6,False,0,Healthy
+2025-12-31,VEH0059,Mahindra Thar,Four-Wheeler,SUV,Mahindra,Thar,Petrol,East,West Bengal,5,0.0276,0.1947,0.39,2,3,4,6,False,0,Healthy
+2025-12-31,VEH0061,Tata Motors Nexon EV,Four-Wheeler,Electric Car,Tata Motors,Nexon EV,Electric,South,Karnataka,6,0.0331,0.179,0.46,2,3,4,6,False,0,Healthy
+2025-12-31,VEH0061,Tata Motors Nexon EV,Four-Wheeler,Electric Car,Tata Motors,Nexon EV,Electric,West,Maharashtra,9,0.0497,0.2174,0.7,2,3,5,6,False,0,Healthy
+2025-12-31,VEH0061,Tata Motors Nexon EV,Four-Wheeler,Electric Car,Tata Motors,Nexon EV,Electric,North,Uttar Pradesh,7,0.0387,0.2196,0.54,2,3,4,6,False,0,Healthy
+2025-12-31,VEH0063,Mahindra XUV400 EV,Four-Wheeler,Electric Car,Mahindra,XUV400 EV,Electric,South,Kerala,5,0.0276,0.1639,0.39,2,3,4,6,False,0,Healthy
+2025-12-31,VEH0065,Maruti Suzuki e Vitara,Four-Wheeler,Electric Car,Maruti Suzuki,e Vitara,Electric,South,Karnataka,10,0.0552,0.3105,0.77,2,3,5,6,False,0,Healthy
+2025-12-31,VEH0065,Maruti Suzuki e Vitara,Four-Wheeler,Electric Car,Maruti Suzuki,e Vitara,Electric,West,Maharashtra,8,0.0442,0.2055,0.62,2,3,4,6,False,0,Healthy
+2025-12-31,VEH0065,Maruti Suzuki e Vitara,Four-Wheeler,Electric Car,Maruti Suzuki,e Vitara,Electric,West,Rajasthan,5,0.0276,0.1639,0.39,2,3,4,6,False,0,Healthy
+2025-12-31,VEH0001,Hero Splendor Plus,Two-Wheeler,Motorcycle,Hero,Splendor Plus,Petrol,South,Andhra Pradesh,9,0.0497,0.2415,0.7,2,3,5,7,False,0,Healthy
+2025-12-31,VEH0001,Hero Splendor Plus,Two-Wheeler,Motorcycle,Hero,Splendor Plus,Petrol,West,Maharashtra,12,0.0663,0.3257,0.93,3,4,6,7,False,0,Healthy
+2025-12-31,VEH0001,Hero Splendor Plus,Two-Wheeler,Motorcycle,Hero,Splendor Plus,Petrol,South,Telangana,12,0.0663,0.4152,0.93,3,4,6,7,False,0,Healthy
+2025-12-31,VEH0009,TVS Apache RTR 160 4V,Two-Wheeler,Motorcycle,TVS,Apache RTR 160 4V,Petrol,East,Bihar,9,0.0497,0.3024,0.7,2,3,5,7,False,0,Healthy
+2025-12-31,VEH0011,Bajaj Pulsar NS200,Two-Wheeler,Motorcycle,Bajaj,Pulsar NS200,Petrol,West,Maharashtra,10,0.0552,0.3105,0.77,2,3,5,7,False,0,Healthy
+2025-12-31,VEH0019,Hero Destini 125,Two-Wheeler,Scooter,Hero,Destini 125,Petrol,South,Karnataka,11,0.0608,0.3513,0.85,3,4,6,7,False,0,Healthy
+2025-12-31,VEH0019,Hero Destini 125,Two-Wheeler,Scooter,Hero,Destini 125,Petrol,North,Uttar Pradesh,9,0.0497,0.383,0.7,3,4,6,7,False,0,Healthy
+2025-12-31,VEH0020,Honda Activa 6G,Two-Wheeler,Scooter,Honda,Activa 6G,Petrol,North,Delhi,9,0.0497,0.353,0.7,3,4,6,7,False,0,Healthy
+2025-12-31,VEH0021,Honda Dio,Two-Wheeler,Scooter,Honda,Dio,Petrol,South,Karnataka,7,0.0387,0.3384,0.54,3,4,5,7,False,0,Healthy
+2025-12-31,VEH0022,Honda Aviator,Two-Wheeler,Scooter,Honda,Aviator,Petrol,North,Uttar Pradesh,10,0.0552,0.3105,0.77,2,3,5,7,False,0,Healthy
+2025-12-31,VEH0023,TVS Jupiter,Two-Wheeler,Scooter,TVS,Jupiter,Petrol,South,Tamil Nadu,10,0.0552,0.4034,0.77,3,4,6,7,False,0,Healthy
+2025-12-31,VEH0024,TVS NTorq 125,Two-Wheeler,Scooter,TVS,NTorq 125,Petrol,North,Haryana,11,0.0608,0.3513,0.85,3,4,6,7,False,0,Healthy
+2025-12-31,VEH0024,TVS NTorq 125,Two-Wheeler,Scooter,TVS,NTorq 125,Petrol,Central,Madhya Pradesh,11,0.0608,0.3513,0.85,3,4,6,7,False,0,Healthy
+2025-12-31,VEH0024,TVS NTorq 125,Two-Wheeler,Scooter,TVS,NTorq 125,Petrol,East,Odisha,9,0.0497,0.3024,0.7,2,3,5,7,False,0,Healthy
+2025-12-31,VEH0025,Suzuki Access 125,Two-Wheeler,Scooter,Suzuki,Access 125,Petrol,South,Telangana,9,0.0497,0.3202,0.7,2,3,5,7,False,0,Healthy
+2025-12-31,VEH0029,Ather 450X,Two-Wheeler,Electric Scooter,Ather,450X,Electric,North,Delhi,9,0.0497,0.337,0.7,3,4,6,7,False,0,Healthy
+2025-12-31,VEH0029,Ather 450X,Two-Wheeler,Electric Scooter,Ather,450X,Electric,North,Uttar Pradesh,13,0.0718,0.3159,1.01,2,4,6,7,False,0,Healthy
+2025-12-31,VEH0030,Ather 450S,Two-Wheeler,Electric Scooter,Ather,450S,Electric,Central,Madhya Pradesh,7,0.0387,0.3384,0.54,3,4,5,7,False,0,Healthy
+2025-12-31,VEH0030,Ather 450S,Two-Wheeler,Electric Scooter,Ather,450S,Electric,North,Uttar Pradesh,8,0.0442,0.3458,0.62,3,4,5,7,False,0,Healthy
+2025-12-31,VEH0031,Ola Electric S1 Pro,Two-Wheeler,Electric Scooter,Ola Electric,S1 Pro,Electric,Central,Madhya Pradesh,12,0.0663,0.3083,0.93,2,3,5,7,False,0,Healthy
+2025-12-31,VEH0032,Ola Electric S1 Air,Two-Wheeler,Electric Scooter,Ola Electric,S1 Air,Electric,Central,Madhya Pradesh,9,0.0497,0.2835,0.7,2,3,5,7,False,0,Healthy
+2025-12-31,VEH0033,TVS iQube,Two-Wheeler,Electric Scooter,TVS,iQube,Electric,South,Andhra Pradesh,9,0.0497,0.2415,0.7,2,3,5,7,False,0,Healthy
+2025-12-31,VEH0033,TVS iQube,Two-Wheeler,Electric Scooter,TVS,iQube,Electric,East,Bihar,12,0.0663,0.3257,0.93,3,4,6,7,False,0,Healthy
+2025-12-31,VEH0033,TVS iQube,Two-Wheeler,Electric Scooter,TVS,iQube,Electric,West,Maharashtra,12,0.0663,0.3423,0.93,3,4,6,7,False,0,Healthy
+2025-12-31,VEH0034,Hero Vida V1,Two-Wheeler,Electric Scooter,Hero,Vida V1,Electric,South,Kerala,9,0.0497,0.353,0.7,3,4,6,7,False,0,Healthy
+2025-12-31,VEH0034,Hero Vida V1,Two-Wheeler,Electric Scooter,Hero,Vida V1,Electric,South,Telangana,9,0.0497,0.3024,0.7,2,3,5,7,False,0,Healthy
+2025-12-31,VEH0034,Hero Vida V1,Two-Wheeler,Electric Scooter,Hero,Vida V1,Electric,North,Uttar Pradesh,9,0.0497,0.2415,0.7,2,3,5,7,False,0,Healthy
+2025-12-31,VEH0035,Maruti Suzuki Swift,Four-Wheeler,Hatchback,Maruti Suzuki,Swift,Petrol,South,Karnataka,9,0.0497,0.3202,0.7,2,3,5,7,False,0,Healthy
+2025-12-31,VEH0035,Maruti Suzuki Swift,Four-Wheeler,Hatchback,Maruti Suzuki,Swift,Petrol,East,West Bengal,9,0.0497,0.3024,0.7,2,3,5,7,False,0,Healthy
+2025-12-31,VEH0053,Tata Motors Punch,Four-Wheeler,SUV,Tata Motors,Punch,Petrol,North,Haryana,9,0.0497,0.2415,0.7,2,3,5,7,False,0,Healthy
+2025-12-31,VEH0056,Mahindra XUV700,Four-Wheeler,SUV,Mahindra,XUV700,Diesel,South,Karnataka,9,0.0497,0.2415,0.7,2,3,5,7,False,0,Healthy
+2025-12-31,VEH0001,Hero Splendor Plus,Two-Wheeler,Motorcycle,Hero,Splendor Plus,Petrol,West,Gujarat,9,0.0497,0.3024,0.7,2,3,5,8,False,0,Healthy
+2025-12-31,VEH0001,Hero Splendor Plus,Two-Wheeler,Motorcycle,Hero,Splendor Plus,Petrol,West,Rajasthan,12,0.0663,0.3423,0.93,3,4,6,8,False,0,Healthy
+2025-12-31,VEH0001,Hero Splendor Plus,Two-Wheeler,Motorcycle,Hero,Splendor Plus,Petrol,South,Tamil Nadu,9,0.0497,0.3202,0.7,2,3,5,8,False,0,Healthy
+2025-12-31,VEH0001,Hero Splendor Plus,Two-Wheeler,Motorcycle,Hero,Splendor Plus,Petrol,North,Uttar Pradesh,15,0.0829,0.3623,1.16,3,5,7,8,False,0,Healthy
+2025-12-31,VEH0004,Hero Xtreme 160R,Two-Wheeler,Motorcycle,Hero,Xtreme 160R,Petrol,East,Bihar,9,0.0497,0.383,0.7,3,4,6,8,False,0,Healthy
+2025-12-31,VEH0004,Hero Xtreme 160R,Two-Wheeler,Motorcycle,Hero,Xtreme 160R,Petrol,Central,Madhya Pradesh,9,0.0497,0.3024,0.7,2,3,5,8,False,0,Healthy
+2025-12-31,VEH0005,Honda Shine,Two-Wheeler,Motorcycle,Honda,Shine,Petrol,South,Telangana,12,0.0663,0.4152,0.93,3,4,6,8,False,0,Healthy
+2025-12-31,VEH0008,TVS Raider,Two-Wheeler,Motorcycle,TVS,Raider,Petrol,South,Andhra Pradesh,10,0.0552,0.375,0.77,3,4,6,8,False,0,Healthy
+2025-12-31,VEH0011,Bajaj Pulsar NS200,Two-Wheeler,Motorcycle,Bajaj,Pulsar NS200,Petrol,West,Gujarat,9,0.0497,0.2633,0.7,2,3,5,8,False,0,Healthy
+2025-12-31,VEH0011,Bajaj Pulsar NS200,Two-Wheeler,Motorcycle,Bajaj,Pulsar NS200,Petrol,South,Tamil Nadu,9,0.0497,0.3683,0.7,3,4,6,8,False,0,Healthy
+2025-12-31,VEH0014,Royal Enfield Classic 350,Two-Wheeler,Motorcycle,Royal Enfield,Classic 350,Petrol,East,Bihar,10,0.0552,0.375,0.77,3,4,6,8,False,0,Healthy
+2025-12-31,VEH0014,Royal Enfield Classic 350,Two-Wheeler,Motorcycle,Royal Enfield,Classic 350,Petrol,South,Kerala,11,0.0608,0.2814,0.85,2,3,5,8,False,0,Healthy
+2025-12-31,VEH0020,Honda Activa 6G,Two-Wheeler,Scooter,Honda,Activa 6G,Petrol,West,Maharashtra,16,0.0884,0.3833,1.24,3,5,7,8,False,0,Healthy
+2025-12-31,VEH0020,Honda Activa 6G,Two-Wheeler,Scooter,Honda,Activa 6G,Petrol,East,Odisha,11,0.0608,0.3666,0.85,3,4,6,8,False,0,Healthy
+2025-12-31,VEH0023,TVS Jupiter,Two-Wheeler,Scooter,TVS,Jupiter,Petrol,East,Odisha,9,0.0497,0.2835,0.7,2,3,5,8,False,0,Healthy
+2025-12-31,VEH0023,TVS Jupiter,Two-Wheeler,Scooter,TVS,Jupiter,Petrol,North,Uttar Pradesh,12,0.0663,0.3877,0.93,3,4,6,8,False,0,Healthy
+2025-12-31,VEH0024,TVS NTorq 125,Two-Wheeler,Scooter,TVS,NTorq 125,Petrol,East,Bihar,10,0.0552,0.3599,0.77,3,4,6,8,False,0,Healthy
+2025-12-31,VEH0024,TVS NTorq 125,Two-Wheeler,Scooter,TVS,NTorq 125,Petrol,West,Rajasthan,10,0.0552,0.4785,0.77,3,4,6,8,False,0,Healthy
+2025-12-31,VEH0025,Suzuki Access 125,Two-Wheeler,Scooter,Suzuki,Access 125,Petrol,East,Bihar,11,0.0608,0.4226,0.85,3,4,6,8,False,0,Healthy
+2025-12-31,VEH0025,Suzuki Access 125,Two-Wheeler,Scooter,Suzuki,Access 125,Petrol,South,Karnataka,11,0.0608,0.4094,0.85,3,4,6,8,False,0,Healthy
+2025-12-31,VEH0025,Suzuki Access 125,Two-Wheeler,Scooter,Suzuki,Access 125,Petrol,West,Rajasthan,13,0.0718,0.4464,1.01,3,5,7,8,False,0,Healthy
+2025-12-31,VEH0025,Suzuki Access 125,Two-Wheeler,Scooter,Suzuki,Access 125,Petrol,South,Tamil Nadu,10,0.0552,0.3105,0.77,2,3,5,8,False,0,Healthy
+2025-12-31,VEH0027,Revolt RV400,Two-Wheeler,Electric Motorcycle,Revolt,RV400,Electric,North,Uttar Pradesh,11,0.0608,0.3814,0.85,3,4,6,8,False,0,Healthy
+2025-12-31,VEH0029,Ather 450X,Two-Wheeler,Electric Scooter,Ather,450X,Electric,South,Tamil Nadu,8,0.0442,0.3295,0.62,3,4,5,8,False,0,Healthy
+2025-12-31,VEH0031,Ola Electric S1 Pro,Two-Wheeler,Electric Scooter,Ola Electric,S1 Pro,Electric,West,Gujarat,15,0.0829,0.4687,1.16,3,5,7,8,False,0,Healthy
+2025-12-31,VEH0031,Ola Electric S1 Pro,Two-Wheeler,Electric Scooter,Ola Electric,S1 Pro,Electric,East,West Bengal,12,0.0663,0.3581,0.93,3,4,6,8,False,0,Healthy
+2025-12-31,VEH0033,TVS iQube,Two-Wheeler,Electric Scooter,TVS,iQube,Electric,South,Telangana,14,0.0773,0.4133,1.08,3,5,7,8,False,0,Healthy
+2025-12-31,VEH0034,Hero Vida V1,Two-Wheeler,Electric Scooter,Hero,Vida V1,Electric,West,Gujarat,11,0.0608,0.4226,0.85,3,4,6,8,False,0,Healthy
+2025-12-31,VEH0045,Honda City,Four-Wheeler,Sedan,Honda,City,Petrol,South,Karnataka,9,0.0497,0.2633,0.7,2,3,5,8,False,0,Healthy
+2025-12-31,VEH0049,Hyundai Creta,Four-Wheeler,SUV,Hyundai,Creta,Diesel,North,Uttar Pradesh,11,0.0608,0.2814,0.85,2,3,5,8,False,0,Healthy
+2025-12-31,VEH0050,Hyundai Venue,Four-Wheeler,SUV,Hyundai,Venue,Petrol,North,Uttar Pradesh,14,0.0773,0.3233,1.08,2,4,6,8,False,0,Healthy
+2025-12-31,VEH0058,Mahindra Scorpio-N,Four-Wheeler,SUV,Mahindra,Scorpio-N,Diesel,West,Gujarat,9,0.0497,0.2174,0.7,2,3,5,8,False,0,Healthy
+2025-12-31,VEH0001,Hero Splendor Plus,Two-Wheeler,Motorcycle,Hero,Splendor Plus,Petrol,South,Karnataka,13,0.0718,0.4076,1.01,3,5,7,9,False,0,Healthy
+2025-12-31,VEH0001,Hero Splendor Plus,Two-Wheeler,Motorcycle,Hero,Splendor Plus,Petrol,Central,Madhya Pradesh,14,0.0773,0.4133,1.08,3,5,7,9,False,0,Healthy
+2025-12-31,VEH0002,Hero HF Deluxe,Two-Wheeler,Motorcycle,Hero,HF Deluxe,Petrol,Central,Madhya Pradesh,11,0.0608,0.4094,0.85,3,4,6,9,False,0,Healthy
+2025-12-31,VEH0004,Hero Xtreme 160R,Two-Wheeler,Motorcycle,Hero,Xtreme 160R,Petrol,South,Karnataka,10,0.0552,0.3442,0.77,3,4,6,9,False,0,Healthy
+2025-12-31,VEH0004,Hero Xtreme 160R,Two-Wheeler,Motorcycle,Hero,Xtreme 160R,Petrol,West,Maharashtra,13,0.0718,0.3492,1.01,3,5,7,9,False,0,Healthy
+2025-12-31,VEH0010,Bajaj CT100,Two-Wheeler,Motorcycle,Bajaj,CT100,Petrol,West,Rajasthan,11,0.0608,0.448,0.85,3,4,6,9,False,0,Healthy
+2025-12-31,VEH0012,Bajaj Pulsar RS200,Two-Wheeler,Motorcycle,Bajaj,Pulsar RS200,Petrol,West,Gujarat,9,0.0497,0.4369,0.7,3,4,6,9,False,0,Healthy
+2025-12-31,VEH0012,Bajaj Pulsar RS200,Two-Wheeler,Motorcycle,Bajaj,Pulsar RS200,Petrol,North,Uttar Pradesh,12,0.0663,0.3877,0.93,3,4,6,9,False,0,Healthy
+2025-12-31,VEH0016,Royal Enfield Hunter 350,Two-Wheeler,Motorcycle,Royal Enfield,Hunter 350,Petrol,West,Gujarat,15,0.0829,0.4189,1.16,3,5,7,9,False,0,Healthy
+2025-12-31,VEH0017,Royal Enfield Himalayan 450,Two-Wheeler,Motorcycle,Royal Enfield,Himalayan 450,Petrol,West,Maharashtra,10,0.0552,0.3599,0.77,3,4,6,9,False,0,Healthy
+2025-12-31,VEH0023,TVS Jupiter,Two-Wheeler,Scooter,TVS,Jupiter,Petrol,East,Bihar,12,0.0663,0.441,0.93,3,4,6,9,False,0,Healthy
+2025-12-31,VEH0023,TVS Jupiter,Two-Wheeler,Scooter,TVS,Jupiter,Petrol,North,Delhi,11,0.0608,0.4355,0.85,3,4,6,9,False,0,Healthy
+2025-12-31,VEH0023,TVS Jupiter,Two-Wheeler,Scooter,TVS,Jupiter,Petrol,South,Karnataka,11,0.0608,0.3513,0.85,3,4,6,9,False,0,Healthy
+2025-12-31,VEH0025,Suzuki Access 125,Two-Wheeler,Scooter,Suzuki,Access 125,Petrol,South,Andhra Pradesh,11,0.0608,0.3352,0.85,3,4,6,9,False,0,Healthy
+2025-12-31,VEH0025,Suzuki Access 125,Two-Wheeler,Scooter,Suzuki,Access 125,Petrol,North,Uttar Pradesh,12,0.0663,0.3257,0.93,3,4,6,9,False,0,Healthy
+2025-12-31,VEH0028,Oben Rorr,Two-Wheeler,Electric Motorcycle,Oben,Rorr,Electric,East,Bihar,10,0.0552,0.3442,0.77,3,4,6,9,False,0,Healthy
+2025-12-31,VEH0029,Ather 450X,Two-Wheeler,Electric Scooter,Ather,450X,Electric,West,Rajasthan,14,0.0773,0.3856,1.08,3,5,7,9,False,0,Healthy
+2025-12-31,VEH0033,TVS iQube,Two-Wheeler,Electric Scooter,TVS,iQube,Electric,North,Uttar Pradesh,10,0.0552,0.3599,0.77,3,4,6,9,False,0,Healthy
+2025-12-31,VEH0034,Hero Vida V1,Two-Wheeler,Electric Scooter,Hero,Vida V1,Electric,Central,Madhya Pradesh,11,0.0608,0.4094,0.85,3,4,6,9,False,0,Healthy
+2025-12-31,VEH0034,Hero Vida V1,Two-Wheeler,Electric Scooter,Hero,Vida V1,Electric,East,West Bengal,13,0.0718,0.3646,1.01,3,5,7,9,False,0,Healthy
+2025-12-31,VEH0001,Hero Splendor Plus,Two-Wheeler,Motorcycle,Hero,Splendor Plus,Petrol,East,Bihar,13,0.0718,0.4338,1.01,3,5,7,10,False,0,Healthy
+2025-12-31,VEH0002,Hero HF Deluxe,Two-Wheeler,Motorcycle,Hero,HF Deluxe,Petrol,South,Tamil Nadu,14,0.0773,0.4637,1.08,3,5,7,10,False,0,Healthy
+2025-12-31,VEH0006,Honda SP 125,Two-Wheeler,Motorcycle,Honda,SP 125,Petrol,North,Uttar Pradesh,14,0.0773,0.5091,1.08,4,6,8,10,False,0,Healthy
+2025-12-31,VEH0019,Hero Destini 125,Two-Wheeler,Scooter,Hero,Destini 125,Petrol,Central,Madhya Pradesh,11,0.0608,0.3513,0.85,3,4,6,10,False,0,Healthy
+2025-12-31,VEH0022,Honda Aviator,Two-Wheeler,Scooter,Honda,Aviator,Petrol,South,Telangana,14,0.0773,0.4637,1.08,3,5,7,10,False,0,Healthy
+2025-12-31,VEH0027,Revolt RV400,Two-Wheeler,Electric Motorcycle,Revolt,RV400,Electric,East,West Bengal,13,0.0718,0.4705,1.01,3,5,7,10,False,0,Healthy
+2025-12-31,VEH0029,Ather 450X,Two-Wheeler,Electric Scooter,Ather,450X,Electric,West,Maharashtra,14,0.0773,0.4133,1.08,3,5,7,10,False,0,Healthy
+2025-12-31,VEH0031,Ola Electric S1 Pro,Two-Wheeler,Electric Scooter,Ola Electric,S1 Pro,Electric,West,Maharashtra,19,0.105,0.5412,1.47,4,6,9,10,False,0,Healthy
+2025-12-31,VEH0031,Ola Electric S1 Pro,Two-Wheeler,Electric Scooter,Ola Electric,S1 Pro,Electric,South,Tamil Nadu,16,0.0884,0.5181,1.24,4,6,8,10,False,0,Healthy
+2025-12-31,VEH0033,TVS iQube,Two-Wheeler,Electric Scooter,TVS,iQube,Electric,Central,Madhya Pradesh,19,0.105,0.427,1.47,3,5,8,10,False,0,Healthy
+2025-12-31,VEH0020,Honda Activa 6G,Two-Wheeler,Scooter,Honda,Activa 6G,Petrol,East,Bihar,16,0.0884,0.4735,1.24,3,5,7,11,False,0,Healthy
+2025-12-31,VEH0023,TVS Jupiter,Two-Wheeler,Scooter,TVS,Jupiter,Petrol,South,Kerala,14,0.0773,0.4392,1.08,3,5,7,11,False,0,Healthy
+2025-12-31,VEH0033,TVS iQube,Two-Wheeler,Electric Scooter,TVS,iQube,Electric,West,Gujarat,14,0.0773,0.4869,1.08,4,6,8,11,False,0,Healthy
+2025-12-31,VEH0020,Honda Activa 6G,Two-Wheeler,Scooter,Honda,Activa 6G,Petrol,South,Telangana,17,0.0939,0.4666,1.31,3,5,8,12,False,0,Healthy
+2025-12-31,VEH0020,Honda Activa 6G,Two-Wheeler,Scooter,Honda,Activa 6G,Petrol,North,Uttar Pradesh,22,0.1215,0.5628,1.7,4,6,10,12,False,0,Healthy
+2025-12-31,VEH0034,Hero Vida V1,Two-Wheeler,Electric Scooter,Hero,Vida V1,Electric,West,Maharashtra,25,0.1381,0.6287,1.93,4,6,11,12,False,0,Healthy
+2025-12-31,VEH0002,Hero HF Deluxe,Two-Wheeler,Motorcycle,Hero,HF Deluxe,Petrol,South,Andhra Pradesh,1,0.0055,0.0741,0.08,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0002,Hero HF Deluxe,Two-Wheeler,Motorcycle,Hero,HF Deluxe,Petrol,South,Karnataka,3,0.0166,0.1277,0.23,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0002,Hero HF Deluxe,Two-Wheeler,Motorcycle,Hero,HF Deluxe,Petrol,South,Kerala,4,0.0221,0.147,0.31,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0002,Hero HF Deluxe,Two-Wheeler,Motorcycle,Hero,HF Deluxe,Petrol,South,Telangana,2,0.011,0.1482,0.15,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0002,Hero HF Deluxe,Two-Wheeler,Motorcycle,Hero,HF Deluxe,Petrol,North,Uttar Pradesh,2,0.011,0.1045,0.15,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0003,Hero Passion Pro,Two-Wheeler,Motorcycle,Hero,Passion Pro,Petrol,South,Kerala,3,0.0166,0.1277,0.23,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0003,Hero Passion Pro,Two-Wheeler,Motorcycle,Hero,Passion Pro,Petrol,East,Odisha,4,0.0221,0.147,0.31,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0004,Hero Xtreme 160R,Two-Wheeler,Motorcycle,Hero,Xtreme 160R,Petrol,South,Tamil Nadu,1,0.0055,0.0741,0.08,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0005,Honda Shine,Two-Wheeler,Motorcycle,Honda,Shine,Petrol,South,Andhra Pradesh,4,0.0221,0.147,0.31,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0005,Honda Shine,Two-Wheeler,Motorcycle,Honda,Shine,Petrol,North,Delhi,1,0.0055,0.0741,0.08,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0006,Honda SP 125,Two-Wheeler,Motorcycle,Honda,SP 125,Petrol,North,Delhi,1,0.0055,0.0741,0.08,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0006,Honda SP 125,Two-Wheeler,Motorcycle,Honda,SP 125,Petrol,West,Rajasthan,1,0.0055,0.0741,0.08,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0007,Honda Unicorn,Two-Wheeler,Motorcycle,Honda,Unicorn,Petrol,East,Bihar,2,0.011,0.1045,0.15,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0007,Honda Unicorn,Two-Wheeler,Motorcycle,Honda,Unicorn,Petrol,West,Gujarat,2,0.011,0.1482,0.15,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0007,Honda Unicorn,Two-Wheeler,Motorcycle,Honda,Unicorn,Petrol,North,Haryana,2,0.011,0.1482,0.15,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0007,Honda Unicorn,Two-Wheeler,Motorcycle,Honda,Unicorn,Petrol,South,Karnataka,1,0.0055,0.0741,0.08,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0007,Honda Unicorn,Two-Wheeler,Motorcycle,Honda,Unicorn,Petrol,Central,Madhya Pradesh,2,0.011,0.1045,0.15,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0008,TVS Raider,Two-Wheeler,Motorcycle,TVS,Raider,Petrol,Central,Madhya Pradesh,1,0.0055,0.0741,0.08,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0008,TVS Raider,Two-Wheeler,Motorcycle,TVS,Raider,Petrol,South,Tamil Nadu,2,0.011,0.1045,0.15,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0009,TVS Apache RTR 160 4V,Two-Wheeler,Motorcycle,TVS,Apache RTR 160 4V,Petrol,North,Delhi,3,0.0166,0.1277,0.23,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0009,TVS Apache RTR 160 4V,Two-Wheeler,Motorcycle,TVS,Apache RTR 160 4V,Petrol,West,Rajasthan,3,0.0166,0.1277,0.23,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0012,Bajaj Pulsar RS200,Two-Wheeler,Motorcycle,Bajaj,Pulsar RS200,Petrol,North,Haryana,1,0.0055,0.0741,0.08,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0012,Bajaj Pulsar RS200,Two-Wheeler,Motorcycle,Bajaj,Pulsar RS200,Petrol,South,Karnataka,2,0.011,0.1045,0.15,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0012,Bajaj Pulsar RS200,Two-Wheeler,Motorcycle,Bajaj,Pulsar RS200,Petrol,East,West Bengal,3,0.0166,0.1277,0.23,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0013,Bajaj Platina,Two-Wheeler,Motorcycle,Bajaj,Platina,Petrol,South,Karnataka,2,0.011,0.1045,0.15,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0013,Bajaj Platina,Two-Wheeler,Motorcycle,Bajaj,Platina,Petrol,Central,Madhya Pradesh,2,0.011,0.1045,0.15,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0013,Bajaj Platina,Two-Wheeler,Motorcycle,Bajaj,Platina,Petrol,West,Rajasthan,4,0.0221,0.147,0.31,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0013,Bajaj Platina,Two-Wheeler,Motorcycle,Bajaj,Platina,Petrol,South,Tamil Nadu,2,0.011,0.1482,0.15,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0013,Bajaj Platina,Two-Wheeler,Motorcycle,Bajaj,Platina,Petrol,South,Telangana,3,0.0166,0.1277,0.23,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0014,Royal Enfield Classic 350,Two-Wheeler,Motorcycle,Royal Enfield,Classic 350,Petrol,West,Gujarat,4,0.0221,0.147,0.31,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0014,Royal Enfield Classic 350,Two-Wheeler,Motorcycle,Royal Enfield,Classic 350,Petrol,South,Tamil Nadu,4,0.0221,0.147,0.31,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0014,Royal Enfield Classic 350,Two-Wheeler,Motorcycle,Royal Enfield,Classic 350,Petrol,South,Telangana,4,0.0221,0.147,0.31,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0015,Royal Enfield Meteor 350,Two-Wheeler,Motorcycle,Royal Enfield,Meteor 350,Petrol,West,Rajasthan,2,0.011,0.1045,0.15,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0016,Royal Enfield Hunter 350,Two-Wheeler,Motorcycle,Royal Enfield,Hunter 350,Petrol,North,Delhi,4,0.0221,0.147,0.31,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0016,Royal Enfield Hunter 350,Two-Wheeler,Motorcycle,Royal Enfield,Hunter 350,Petrol,South,Kerala,2,0.011,0.1045,0.15,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0017,Royal Enfield Himalayan 450,Two-Wheeler,Motorcycle,Royal Enfield,Himalayan 450,Petrol,South,Andhra Pradesh,1,0.0055,0.0741,0.08,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0017,Royal Enfield Himalayan 450,Two-Wheeler,Motorcycle,Royal Enfield,Himalayan 450,Petrol,East,Odisha,1,0.0055,0.0741,0.08,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0018,Suzuki Gixxer,Two-Wheeler,Motorcycle,Suzuki,Gixxer,Petrol,South,Andhra Pradesh,2,0.011,0.1045,0.15,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0018,Suzuki Gixxer,Two-Wheeler,Motorcycle,Suzuki,Gixxer,Petrol,West,Rajasthan,3,0.0166,0.1277,0.23,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0020,Honda Activa 6G,Two-Wheeler,Scooter,Honda,Activa 6G,Petrol,South,Tamil Nadu,4,0.0221,0.147,0.31,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0021,Honda Dio,Two-Wheeler,Scooter,Honda,Dio,Petrol,North,Delhi,3,0.0166,0.1277,0.23,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0021,Honda Dio,Two-Wheeler,Scooter,Honda,Dio,Petrol,West,Gujarat,2,0.011,0.1045,0.15,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0021,Honda Dio,Two-Wheeler,Scooter,Honda,Dio,Petrol,West,Rajasthan,2,0.011,0.1482,0.15,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0022,Honda Aviator,Two-Wheeler,Scooter,Honda,Aviator,Petrol,North,Delhi,1,0.0055,0.0741,0.08,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0022,Honda Aviator,Two-Wheeler,Scooter,Honda,Aviator,Petrol,West,Gujarat,3,0.0166,0.1277,0.23,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0022,Honda Aviator,Two-Wheeler,Scooter,Honda,Aviator,Petrol,North,Haryana,1,0.0055,0.0741,0.08,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0022,Honda Aviator,Two-Wheeler,Scooter,Honda,Aviator,Petrol,West,Maharashtra,3,0.0166,0.1277,0.23,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0023,TVS Jupiter,Two-Wheeler,Scooter,TVS,Jupiter,Petrol,South,Telangana,3,0.0166,0.1277,0.23,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0024,TVS NTorq 125,Two-Wheeler,Scooter,TVS,NTorq 125,Petrol,South,Karnataka,2,0.011,0.1045,0.15,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0026,Suzuki Burgman Street,Two-Wheeler,Scooter,Suzuki,Burgman Street,Petrol,North,Delhi,1,0.0055,0.0741,0.08,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0027,Revolt RV400,Two-Wheeler,Electric Motorcycle,Revolt,RV400,Electric,North,Delhi,1,0.0055,0.0741,0.08,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0028,Oben Rorr,Two-Wheeler,Electric Motorcycle,Oben,Rorr,Electric,South,Karnataka,3,0.0166,0.1277,0.23,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0028,Oben Rorr,Two-Wheeler,Electric Motorcycle,Oben,Rorr,Electric,East,West Bengal,1,0.0055,0.0741,0.08,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0029,Ather 450X,Two-Wheeler,Electric Scooter,Ather,450X,Electric,Central,Madhya Pradesh,2,0.011,0.1045,0.15,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0030,Ather 450S,Two-Wheeler,Electric Scooter,Ather,450S,Electric,South,Andhra Pradesh,2,0.011,0.1045,0.15,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0030,Ather 450S,Two-Wheeler,Electric Scooter,Ather,450S,Electric,East,Bihar,1,0.0055,0.0741,0.08,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0030,Ather 450S,Two-Wheeler,Electric Scooter,Ather,450S,Electric,North,Delhi,3,0.0166,0.1277,0.23,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0030,Ather 450S,Two-Wheeler,Electric Scooter,Ather,450S,Electric,South,Karnataka,3,0.0166,0.1277,0.23,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0030,Ather 450S,Two-Wheeler,Electric Scooter,Ather,450S,Electric,South,Telangana,4,0.0221,0.147,0.31,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0031,Ola Electric S1 Pro,Two-Wheeler,Electric Scooter,Ola Electric,S1 Pro,Electric,North,Delhi,4,0.0221,0.147,0.31,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0031,Ola Electric S1 Pro,Two-Wheeler,Electric Scooter,Ola Electric,S1 Pro,Electric,West,Rajasthan,4,0.0221,0.147,0.31,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0032,Ola Electric S1 Air,Two-Wheeler,Electric Scooter,Ola Electric,S1 Air,Electric,South,Kerala,2,0.011,0.1045,0.15,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0034,Hero Vida V1,Two-Wheeler,Electric Scooter,Hero,Vida V1,Electric,North,Haryana,3,0.0166,0.1277,0.23,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0034,Hero Vida V1,Two-Wheeler,Electric Scooter,Hero,Vida V1,Electric,South,Tamil Nadu,4,0.0221,0.147,0.31,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0035,Maruti Suzuki Swift,Four-Wheeler,Hatchback,Maruti Suzuki,Swift,Petrol,South,Andhra Pradesh,2,0.011,0.1045,0.15,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0035,Maruti Suzuki Swift,Four-Wheeler,Hatchback,Maruti Suzuki,Swift,Petrol,East,Odisha,1,0.0055,0.0741,0.08,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0035,Maruti Suzuki Swift,Four-Wheeler,Hatchback,Maruti Suzuki,Swift,Petrol,North,Uttar Pradesh,3,0.0166,0.1277,0.23,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0036,Maruti Suzuki Wagon R,Four-Wheeler,Hatchback,Maruti Suzuki,Wagon R,CNG,South,Andhra Pradesh,2,0.011,0.1045,0.15,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0036,Maruti Suzuki Wagon R,Four-Wheeler,Hatchback,Maruti Suzuki,Wagon R,CNG,North,Haryana,1,0.0055,0.0741,0.08,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0036,Maruti Suzuki Wagon R,Four-Wheeler,Hatchback,Maruti Suzuki,Wagon R,CNG,Central,Madhya Pradesh,1,0.0055,0.0741,0.08,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0036,Maruti Suzuki Wagon R,Four-Wheeler,Hatchback,Maruti Suzuki,Wagon R,CNG,West,Maharashtra,1,0.0055,0.0741,0.08,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0036,Maruti Suzuki Wagon R,Four-Wheeler,Hatchback,Maruti Suzuki,Wagon R,CNG,East,Odisha,1,0.0055,0.0741,0.08,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0036,Maruti Suzuki Wagon R,Four-Wheeler,Hatchback,Maruti Suzuki,Wagon R,CNG,West,Rajasthan,2,0.011,0.1045,0.15,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0036,Maruti Suzuki Wagon R,Four-Wheeler,Hatchback,Maruti Suzuki,Wagon R,CNG,South,Tamil Nadu,4,0.0221,0.147,0.31,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0036,Maruti Suzuki Wagon R,Four-Wheeler,Hatchback,Maruti Suzuki,Wagon R,CNG,South,Telangana,3,0.0166,0.1277,0.23,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0036,Maruti Suzuki Wagon R,Four-Wheeler,Hatchback,Maruti Suzuki,Wagon R,CNG,North,Uttar Pradesh,2,0.011,0.1045,0.15,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0037,Maruti Suzuki Baleno,Four-Wheeler,Hatchback,Maruti Suzuki,Baleno,Petrol,North,Delhi,2,0.011,0.1045,0.15,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0037,Maruti Suzuki Baleno,Four-Wheeler,Hatchback,Maruti Suzuki,Baleno,Petrol,South,Karnataka,4,0.0221,0.147,0.31,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0037,Maruti Suzuki Baleno,Four-Wheeler,Hatchback,Maruti Suzuki,Baleno,Petrol,West,Rajasthan,4,0.0221,0.147,0.31,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0038,Maruti Suzuki Alto K10,Four-Wheeler,Hatchback,Maruti Suzuki,Alto K10,Petrol,North,Delhi,2,0.011,0.1045,0.15,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0038,Maruti Suzuki Alto K10,Four-Wheeler,Hatchback,Maruti Suzuki,Alto K10,Petrol,West,Gujarat,3,0.0166,0.1277,0.23,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0038,Maruti Suzuki Alto K10,Four-Wheeler,Hatchback,Maruti Suzuki,Alto K10,Petrol,South,Karnataka,4,0.0221,0.147,0.31,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0038,Maruti Suzuki Alto K10,Four-Wheeler,Hatchback,Maruti Suzuki,Alto K10,Petrol,West,Maharashtra,2,0.011,0.1045,0.15,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0038,Maruti Suzuki Alto K10,Four-Wheeler,Hatchback,Maruti Suzuki,Alto K10,Petrol,East,Odisha,2,0.011,0.1045,0.15,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0038,Maruti Suzuki Alto K10,Four-Wheeler,Hatchback,Maruti Suzuki,Alto K10,Petrol,West,Rajasthan,3,0.0166,0.1277,0.23,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0038,Maruti Suzuki Alto K10,Four-Wheeler,Hatchback,Maruti Suzuki,Alto K10,Petrol,South,Tamil Nadu,4,0.0221,0.147,0.31,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0038,Maruti Suzuki Alto K10,Four-Wheeler,Hatchback,Maruti Suzuki,Alto K10,Petrol,South,Telangana,2,0.011,0.1045,0.15,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0039,Hyundai i20,Four-Wheeler,Hatchback,Hyundai,i20,Petrol,South,Andhra Pradesh,2,0.011,0.1045,0.15,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0039,Hyundai i20,Four-Wheeler,Hatchback,Hyundai,i20,Petrol,North,Haryana,1,0.0055,0.0741,0.08,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0039,Hyundai i20,Four-Wheeler,Hatchback,Hyundai,i20,Petrol,East,Odisha,2,0.011,0.1045,0.15,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0040,Hyundai Grand i10 Nios,Four-Wheeler,Hatchback,Hyundai,Grand i10 Nios,Petrol,South,Andhra Pradesh,1,0.0055,0.0741,0.08,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0040,Hyundai Grand i10 Nios,Four-Wheeler,Hatchback,Hyundai,Grand i10 Nios,Petrol,North,Haryana,1,0.0055,0.0741,0.08,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0040,Hyundai Grand i10 Nios,Four-Wheeler,Hatchback,Hyundai,Grand i10 Nios,Petrol,South,Kerala,2,0.011,0.1045,0.15,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0040,Hyundai Grand i10 Nios,Four-Wheeler,Hatchback,Hyundai,Grand i10 Nios,Petrol,Central,Madhya Pradesh,2,0.011,0.1045,0.15,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0040,Hyundai Grand i10 Nios,Four-Wheeler,Hatchback,Hyundai,Grand i10 Nios,Petrol,West,Rajasthan,3,0.0166,0.1277,0.23,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0040,Hyundai Grand i10 Nios,Four-Wheeler,Hatchback,Hyundai,Grand i10 Nios,Petrol,South,Tamil Nadu,4,0.0221,0.147,0.31,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0040,Hyundai Grand i10 Nios,Four-Wheeler,Hatchback,Hyundai,Grand i10 Nios,Petrol,South,Telangana,2,0.011,0.1045,0.15,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0041,Tata Motors Tiago,Four-Wheeler,Hatchback,Tata Motors,Tiago,Petrol,Central,Madhya Pradesh,4,0.0221,0.147,0.31,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0041,Tata Motors Tiago,Four-Wheeler,Hatchback,Tata Motors,Tiago,Petrol,West,Maharashtra,2,0.011,0.1045,0.15,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0041,Tata Motors Tiago,Four-Wheeler,Hatchback,Tata Motors,Tiago,Petrol,West,Rajasthan,4,0.0221,0.147,0.31,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0041,Tata Motors Tiago,Four-Wheeler,Hatchback,Tata Motors,Tiago,Petrol,South,Tamil Nadu,4,0.0221,0.147,0.31,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0041,Tata Motors Tiago,Four-Wheeler,Hatchback,Tata Motors,Tiago,Petrol,South,Telangana,3,0.0166,0.1277,0.23,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0042,Tata Motors Altroz,Four-Wheeler,Hatchback,Tata Motors,Altroz,Petrol,West,Gujarat,3,0.0166,0.1277,0.23,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0042,Tata Motors Altroz,Four-Wheeler,Hatchback,Tata Motors,Altroz,Petrol,South,Karnataka,4,0.0221,0.147,0.31,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0042,Tata Motors Altroz,Four-Wheeler,Hatchback,Tata Motors,Altroz,Petrol,South,Telangana,1,0.0055,0.0741,0.08,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0042,Tata Motors Altroz,Four-Wheeler,Hatchback,Tata Motors,Altroz,Petrol,North,Uttar Pradesh,2,0.011,0.1045,0.15,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0043,Toyota Glanza,Four-Wheeler,Hatchback,Toyota,Glanza,Petrol,South,Andhra Pradesh,4,0.0221,0.147,0.31,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0043,Toyota Glanza,Four-Wheeler,Hatchback,Toyota,Glanza,Petrol,West,Gujarat,2,0.011,0.1045,0.15,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0043,Toyota Glanza,Four-Wheeler,Hatchback,Toyota,Glanza,Petrol,South,Karnataka,2,0.011,0.1045,0.15,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0043,Toyota Glanza,Four-Wheeler,Hatchback,Toyota,Glanza,Petrol,South,Kerala,1,0.0055,0.0741,0.08,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0043,Toyota Glanza,Four-Wheeler,Hatchback,Toyota,Glanza,Petrol,South,Tamil Nadu,3,0.0166,0.1277,0.23,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0043,Toyota Glanza,Four-Wheeler,Hatchback,Toyota,Glanza,Petrol,South,Telangana,3,0.0166,0.1277,0.23,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0044,Hyundai Verna,Four-Wheeler,Sedan,Hyundai,Verna,Petrol,North,Haryana,2,0.011,0.1045,0.15,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0044,Hyundai Verna,Four-Wheeler,Sedan,Hyundai,Verna,Petrol,East,Odisha,1,0.0055,0.0741,0.08,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0044,Hyundai Verna,Four-Wheeler,Sedan,Hyundai,Verna,Petrol,North,Uttar Pradesh,4,0.0221,0.147,0.31,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0045,Honda City,Four-Wheeler,Sedan,Honda,City,Petrol,North,Delhi,2,0.011,0.1045,0.15,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0045,Honda City,Four-Wheeler,Sedan,Honda,City,Petrol,West,Rajasthan,2,0.011,0.1045,0.15,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0045,Honda City,Four-Wheeler,Sedan,Honda,City,Petrol,South,Tamil Nadu,4,0.0221,0.147,0.31,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0045,Honda City,Four-Wheeler,Sedan,Honda,City,Petrol,South,Telangana,4,0.0221,0.147,0.31,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0046,Tata Motors Tigor,Four-Wheeler,Sedan,Tata Motors,Tigor,Petrol,South,Andhra Pradesh,2,0.011,0.1045,0.15,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0046,Tata Motors Tigor,Four-Wheeler,Sedan,Tata Motors,Tigor,Petrol,East,Bihar,1,0.0055,0.0741,0.08,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0046,Tata Motors Tigor,Four-Wheeler,Sedan,Tata Motors,Tigor,Petrol,Central,Madhya Pradesh,1,0.0055,0.0741,0.08,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0046,Tata Motors Tigor,Four-Wheeler,Sedan,Tata Motors,Tigor,Petrol,South,Telangana,1,0.0055,0.0741,0.08,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0046,Tata Motors Tigor,Four-Wheeler,Sedan,Tata Motors,Tigor,Petrol,East,West Bengal,1,0.0055,0.0741,0.08,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0047,Maruti Suzuki Dzire,Four-Wheeler,Sedan,Maruti Suzuki,Dzire,Petrol,South,Andhra Pradesh,1,0.0055,0.0741,0.08,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0047,Maruti Suzuki Dzire,Four-Wheeler,Sedan,Maruti Suzuki,Dzire,Petrol,North,Haryana,1,0.0055,0.0741,0.08,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0047,Maruti Suzuki Dzire,Four-Wheeler,Sedan,Maruti Suzuki,Dzire,Petrol,South,Kerala,2,0.011,0.1045,0.15,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0047,Maruti Suzuki Dzire,Four-Wheeler,Sedan,Maruti Suzuki,Dzire,Petrol,South,Telangana,1,0.0055,0.0741,0.08,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0047,Maruti Suzuki Dzire,Four-Wheeler,Sedan,Maruti Suzuki,Dzire,Petrol,North,Uttar Pradesh,3,0.0166,0.1277,0.23,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0048,Maruti Suzuki Brezza,Four-Wheeler,SUV,Maruti Suzuki,Brezza,Petrol,West,Gujarat,3,0.0166,0.1277,0.23,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0048,Maruti Suzuki Brezza,Four-Wheeler,SUV,Maruti Suzuki,Brezza,Petrol,South,Tamil Nadu,3,0.0166,0.1277,0.23,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0049,Hyundai Creta,Four-Wheeler,SUV,Hyundai,Creta,Diesel,South,Andhra Pradesh,2,0.011,0.1045,0.15,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0049,Hyundai Creta,Four-Wheeler,SUV,Hyundai,Creta,Diesel,North,Haryana,4,0.0221,0.147,0.31,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0049,Hyundai Creta,Four-Wheeler,SUV,Hyundai,Creta,Diesel,East,Odisha,2,0.011,0.1482,0.15,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0050,Hyundai Venue,Four-Wheeler,SUV,Hyundai,Venue,Petrol,East,Bihar,1,0.0055,0.0741,0.08,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0050,Hyundai Venue,Four-Wheeler,SUV,Hyundai,Venue,Petrol,Central,Madhya Pradesh,3,0.0166,0.1277,0.23,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0050,Hyundai Venue,Four-Wheeler,SUV,Hyundai,Venue,Petrol,East,Odisha,1,0.0055,0.0741,0.08,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0050,Hyundai Venue,Four-Wheeler,SUV,Hyundai,Venue,Petrol,South,Tamil Nadu,3,0.0166,0.1277,0.23,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0050,Hyundai Venue,Four-Wheeler,SUV,Hyundai,Venue,Petrol,East,West Bengal,2,0.011,0.1045,0.15,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0051,Hyundai Exter,Four-Wheeler,SUV,Hyundai,Exter,Petrol,North,Delhi,1,0.0055,0.0741,0.08,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0051,Hyundai Exter,Four-Wheeler,SUV,Hyundai,Exter,Petrol,West,Gujarat,3,0.0166,0.1277,0.23,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0052,Tata Motors Nexon,Four-Wheeler,SUV,Tata Motors,Nexon,Petrol,East,Bihar,2,0.011,0.1045,0.15,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0052,Tata Motors Nexon,Four-Wheeler,SUV,Tata Motors,Nexon,Petrol,North,Delhi,2,0.011,0.1045,0.15,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0052,Tata Motors Nexon,Four-Wheeler,SUV,Tata Motors,Nexon,Petrol,West,Maharashtra,4,0.0221,0.147,0.31,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0052,Tata Motors Nexon,Four-Wheeler,SUV,Tata Motors,Nexon,Petrol,East,Odisha,2,0.011,0.1045,0.15,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0052,Tata Motors Nexon,Four-Wheeler,SUV,Tata Motors,Nexon,Petrol,North,Uttar Pradesh,3,0.0166,0.1277,0.23,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0052,Tata Motors Nexon,Four-Wheeler,SUV,Tata Motors,Nexon,Petrol,East,West Bengal,1,0.0055,0.0741,0.08,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0053,Tata Motors Punch,Four-Wheeler,SUV,Tata Motors,Punch,Petrol,South,Andhra Pradesh,3,0.0166,0.1277,0.23,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0053,Tata Motors Punch,Four-Wheeler,SUV,Tata Motors,Punch,Petrol,Central,Madhya Pradesh,3,0.0166,0.1277,0.23,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0053,Tata Motors Punch,Four-Wheeler,SUV,Tata Motors,Punch,Petrol,South,Tamil Nadu,1,0.0055,0.0741,0.08,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0053,Tata Motors Punch,Four-Wheeler,SUV,Tata Motors,Punch,Petrol,North,Uttar Pradesh,3,0.0166,0.1277,0.23,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0054,Tata Motors Harrier,Four-Wheeler,SUV,Tata Motors,Harrier,Diesel,North,Haryana,4,0.0221,0.147,0.31,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0054,Tata Motors Harrier,Four-Wheeler,SUV,Tata Motors,Harrier,Diesel,East,Odisha,2,0.011,0.1045,0.15,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0054,Tata Motors Harrier,Four-Wheeler,SUV,Tata Motors,Harrier,Diesel,West,Rajasthan,2,0.011,0.1045,0.15,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0055,Tata Motors Safari,Four-Wheeler,SUV,Tata Motors,Safari,Diesel,East,Bihar,1,0.0055,0.0741,0.08,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0055,Tata Motors Safari,Four-Wheeler,SUV,Tata Motors,Safari,Diesel,North,Delhi,3,0.0166,0.1277,0.23,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0055,Tata Motors Safari,Four-Wheeler,SUV,Tata Motors,Safari,Diesel,South,Kerala,1,0.0055,0.0741,0.08,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0055,Tata Motors Safari,Four-Wheeler,SUV,Tata Motors,Safari,Diesel,East,West Bengal,4,0.0221,0.147,0.31,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0056,Mahindra XUV700,Four-Wheeler,SUV,Mahindra,XUV700,Diesel,South,Andhra Pradesh,1,0.0055,0.0741,0.08,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0056,Mahindra XUV700,Four-Wheeler,SUV,Mahindra,XUV700,Diesel,North,Delhi,3,0.0166,0.1277,0.23,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0056,Mahindra XUV700,Four-Wheeler,SUV,Mahindra,XUV700,Diesel,North,Haryana,4,0.0221,0.147,0.31,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0056,Mahindra XUV700,Four-Wheeler,SUV,Mahindra,XUV700,Diesel,West,Rajasthan,2,0.011,0.1045,0.15,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0057,Mahindra XUV300,Four-Wheeler,SUV,Mahindra,XUV300,Diesel,South,Andhra Pradesh,3,0.0166,0.1277,0.23,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0057,Mahindra XUV300,Four-Wheeler,SUV,Mahindra,XUV300,Diesel,North,Haryana,3,0.0166,0.1277,0.23,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0057,Mahindra XUV300,Four-Wheeler,SUV,Mahindra,XUV300,Diesel,South,Kerala,2,0.011,0.1045,0.15,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0057,Mahindra XUV300,Four-Wheeler,SUV,Mahindra,XUV300,Diesel,West,Maharashtra,3,0.0166,0.1277,0.23,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0057,Mahindra XUV300,Four-Wheeler,SUV,Mahindra,XUV300,Diesel,South,Tamil Nadu,2,0.011,0.1045,0.15,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0058,Mahindra Scorpio-N,Four-Wheeler,SUV,Mahindra,Scorpio-N,Diesel,South,Karnataka,4,0.0221,0.147,0.31,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0058,Mahindra Scorpio-N,Four-Wheeler,SUV,Mahindra,Scorpio-N,Diesel,Central,Madhya Pradesh,1,0.0055,0.0741,0.08,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0058,Mahindra Scorpio-N,Four-Wheeler,SUV,Mahindra,Scorpio-N,Diesel,South,Tamil Nadu,2,0.011,0.1045,0.15,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0058,Mahindra Scorpio-N,Four-Wheeler,SUV,Mahindra,Scorpio-N,Diesel,North,Uttar Pradesh,3,0.0166,0.1277,0.23,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0058,Mahindra Scorpio-N,Four-Wheeler,SUV,Mahindra,Scorpio-N,Diesel,East,West Bengal,1,0.0055,0.0741,0.08,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0059,Mahindra Thar,Four-Wheeler,SUV,Mahindra,Thar,Petrol,South,Kerala,3,0.0166,0.1277,0.23,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0059,Mahindra Thar,Four-Wheeler,SUV,Mahindra,Thar,Petrol,East,Odisha,3,0.0166,0.1277,0.23,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0059,Mahindra Thar,Four-Wheeler,SUV,Mahindra,Thar,Petrol,South,Telangana,2,0.011,0.1045,0.15,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0060,Toyota Fortuner,Four-Wheeler,SUV,Toyota,Fortuner,Diesel,South,Kerala,3,0.0166,0.1277,0.23,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0060,Toyota Fortuner,Four-Wheeler,SUV,Toyota,Fortuner,Diesel,West,Maharashtra,1,0.0055,0.0741,0.08,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0060,Toyota Fortuner,Four-Wheeler,SUV,Toyota,Fortuner,Diesel,East,Odisha,1,0.0055,0.0741,0.08,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0060,Toyota Fortuner,Four-Wheeler,SUV,Toyota,Fortuner,Diesel,South,Tamil Nadu,4,0.0221,0.147,0.31,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0060,Toyota Fortuner,Four-Wheeler,SUV,Toyota,Fortuner,Diesel,East,West Bengal,1,0.0055,0.0741,0.08,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0061,Tata Motors Nexon EV,Four-Wheeler,Electric Car,Tata Motors,Nexon EV,Electric,East,Bihar,2,0.011,0.1482,0.15,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0061,Tata Motors Nexon EV,Four-Wheeler,Electric Car,Tata Motors,Nexon EV,Electric,North,Delhi,1,0.0055,0.0741,0.08,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0061,Tata Motors Nexon EV,Four-Wheeler,Electric Car,Tata Motors,Nexon EV,Electric,North,Haryana,3,0.0166,0.1277,0.23,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0061,Tata Motors Nexon EV,Four-Wheeler,Electric Car,Tata Motors,Nexon EV,Electric,South,Kerala,2,0.011,0.1045,0.15,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0061,Tata Motors Nexon EV,Four-Wheeler,Electric Car,Tata Motors,Nexon EV,Electric,Central,Madhya Pradesh,2,0.011,0.1045,0.15,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0061,Tata Motors Nexon EV,Four-Wheeler,Electric Car,Tata Motors,Nexon EV,Electric,South,Tamil Nadu,3,0.0166,0.1277,0.23,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0062,Tata Motors Tiago EV,Four-Wheeler,Electric Car,Tata Motors,Tiago EV,Electric,East,Bihar,1,0.0055,0.0741,0.08,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0062,Tata Motors Tiago EV,Four-Wheeler,Electric Car,Tata Motors,Tiago EV,Electric,West,Gujarat,2,0.011,0.1045,0.15,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0062,Tata Motors Tiago EV,Four-Wheeler,Electric Car,Tata Motors,Tiago EV,Electric,West,Maharashtra,3,0.0166,0.1277,0.23,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0062,Tata Motors Tiago EV,Four-Wheeler,Electric Car,Tata Motors,Tiago EV,Electric,East,Odisha,3,0.0166,0.1277,0.23,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0062,Tata Motors Tiago EV,Four-Wheeler,Electric Car,Tata Motors,Tiago EV,Electric,South,Tamil Nadu,2,0.011,0.1045,0.15,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0062,Tata Motors Tiago EV,Four-Wheeler,Electric Car,Tata Motors,Tiago EV,Electric,East,West Bengal,1,0.0055,0.0741,0.08,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0063,Mahindra XUV400 EV,Four-Wheeler,Electric Car,Mahindra,XUV400 EV,Electric,East,Bihar,2,0.011,0.1482,0.15,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0063,Mahindra XUV400 EV,Four-Wheeler,Electric Car,Mahindra,XUV400 EV,Electric,West,Gujarat,2,0.011,0.1045,0.15,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0064,Hyundai Kona Electric,Four-Wheeler,Electric Car,Hyundai,Kona Electric,Electric,East,Bihar,2,0.011,0.1045,0.15,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0064,Hyundai Kona Electric,Four-Wheeler,Electric Car,Hyundai,Kona Electric,Electric,West,Gujarat,3,0.0166,0.1277,0.23,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0064,Hyundai Kona Electric,Four-Wheeler,Electric Car,Hyundai,Kona Electric,Electric,South,Karnataka,4,0.0221,0.147,0.31,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0064,Hyundai Kona Electric,Four-Wheeler,Electric Car,Hyundai,Kona Electric,Electric,South,Kerala,2,0.011,0.1045,0.15,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0064,Hyundai Kona Electric,Four-Wheeler,Electric Car,Hyundai,Kona Electric,Electric,East,Odisha,2,0.011,0.1045,0.15,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0065,Maruti Suzuki e Vitara,Four-Wheeler,Electric Car,Maruti Suzuki,e Vitara,Electric,East,Bihar,1,0.0055,0.0741,0.08,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0065,Maruti Suzuki e Vitara,Four-Wheeler,Electric Car,Maruti Suzuki,e Vitara,Electric,South,Kerala,1,0.0055,0.0741,0.08,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0065,Maruti Suzuki e Vitara,Four-Wheeler,Electric Car,Maruti Suzuki,e Vitara,Electric,East,Odisha,2,0.011,0.1045,0.15,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0065,Maruti Suzuki e Vitara,Four-Wheeler,Electric Car,Maruti Suzuki,e Vitara,Electric,South,Telangana,1,0.0055,0.0741,0.08,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0065,Maruti Suzuki e Vitara,Four-Wheeler,Electric Car,Maruti Suzuki,e Vitara,Electric,East,West Bengal,4,0.0221,0.147,0.31,1,2,2,3,False,0,Low Stock
+2025-12-31,VEH0002,Hero HF Deluxe,Two-Wheeler,Motorcycle,Hero,HF Deluxe,Petrol,North,Delhi,4,0.0221,0.1807,0.31,2,3,3,4,False,0,Low Stock
+2025-12-31,VEH0002,Hero HF Deluxe,Two-Wheeler,Motorcycle,Hero,HF Deluxe,Petrol,West,Gujarat,5,0.0276,0.1947,0.39,2,3,4,4,False,0,Low Stock
+2025-12-31,VEH0002,Hero HF Deluxe,Two-Wheeler,Motorcycle,Hero,HF Deluxe,Petrol,West,Maharashtra,5,0.0276,0.1639,0.39,2,3,4,4,False,0,Low Stock
+2025-12-31,VEH0004,Hero Xtreme 160R,Two-Wheeler,Motorcycle,Hero,Xtreme 160R,Petrol,North,Haryana,4,0.0221,0.234,0.31,2,3,3,4,False,0,Low Stock
+2025-12-31,VEH0005,Honda Shine,Two-Wheeler,Motorcycle,Honda,Shine,Petrol,South,Karnataka,6,0.0331,0.179,0.46,2,3,4,4,False,0,Low Stock
+2025-12-31,VEH0005,Honda Shine,Two-Wheeler,Motorcycle,Honda,Shine,Petrol,Central,Madhya Pradesh,4,0.0221,0.2965,0.31,2,3,3,4,False,0,Low Stock
+2025-12-31,VEH0006,Honda SP 125,Two-Wheeler,Motorcycle,Honda,SP 125,Petrol,West,Gujarat,5,0.0276,0.1639,0.39,2,3,4,4,False,0,Low Stock
+2025-12-31,VEH0006,Honda SP 125,Two-Wheeler,Motorcycle,Honda,SP 125,Petrol,Central,Madhya Pradesh,3,0.0166,0.1654,0.23,2,3,3,4,False,0,Low Stock
+2025-12-31,VEH0006,Honda SP 125,Two-Wheeler,Motorcycle,Honda,SP 125,Petrol,East,West Bengal,5,0.0276,0.1639,0.39,2,3,4,4,False,0,Low Stock
+2025-12-31,VEH0008,TVS Raider,Two-Wheeler,Motorcycle,TVS,Raider,Petrol,North,Haryana,4,0.0221,0.2091,0.31,2,3,3,4,False,0,Low Stock
+2025-12-31,VEH0008,TVS Raider,Two-Wheeler,Motorcycle,TVS,Raider,Petrol,South,Karnataka,3,0.0166,0.1654,0.23,2,3,3,4,False,0,Low Stock
+2025-12-31,VEH0008,TVS Raider,Two-Wheeler,Motorcycle,TVS,Raider,Petrol,East,Odisha,4,0.0221,0.234,0.31,2,3,3,4,False,0,Low Stock
+2025-12-31,VEH0008,TVS Raider,Two-Wheeler,Motorcycle,TVS,Raider,Petrol,West,Rajasthan,6,0.0331,0.2327,0.46,2,3,4,4,False,0,Low Stock
+2025-12-31,VEH0008,TVS Raider,Two-Wheeler,Motorcycle,TVS,Raider,Petrol,South,Telangana,3,0.0166,0.1654,0.23,2,3,3,4,False,0,Low Stock
+2025-12-31,VEH0009,TVS Apache RTR 160 4V,Two-Wheeler,Motorcycle,TVS,Apache RTR 160 4V,Petrol,South,Andhra Pradesh,6,0.0331,0.2553,0.46,2,3,4,4,False,0,Low Stock
+2025-12-31,VEH0009,TVS Apache RTR 160 4V,Two-Wheeler,Motorcycle,TVS,Apache RTR 160 4V,Petrol,South,Kerala,7,0.0387,0.3217,0.54,2,3,4,4,False,0,Low Stock
+2025-12-31,VEH0009,TVS Apache RTR 160 4V,Two-Wheeler,Motorcycle,TVS,Apache RTR 160 4V,Petrol,East,Odisha,8,0.0442,0.2309,0.62,2,3,4,4,False,0,Low Stock
+2025-12-31,VEH0009,TVS Apache RTR 160 4V,Two-Wheeler,Motorcycle,TVS,Apache RTR 160 4V,Petrol,South,Tamil Nadu,3,0.0166,0.1654,0.23,2,3,3,4,False,0,Low Stock
+2025-12-31,VEH0010,Bajaj CT100,Two-Wheeler,Motorcycle,Bajaj,CT100,Petrol,East,Bihar,6,0.0331,0.3136,0.46,2,3,4,4,False,0,Low Stock
+2025-12-31,VEH0010,Bajaj CT100,Two-Wheeler,Motorcycle,Bajaj,CT100,Petrol,North,Haryana,6,0.0331,0.2553,0.46,2,3,4,4,False,0,Low Stock
+2025-12-31,VEH0011,Bajaj Pulsar NS200,Two-Wheeler,Motorcycle,Bajaj,Pulsar NS200,Petrol,North,Delhi,3,0.0166,0.2224,0.23,2,3,3,4,False,0,Low Stock
+2025-12-31,VEH0012,Bajaj Pulsar RS200,Two-Wheeler,Motorcycle,Bajaj,Pulsar RS200,Petrol,East,Odisha,3,0.0166,0.1654,0.23,2,3,3,4,False,0,Low Stock
+2025-12-31,VEH0013,Bajaj Platina,Two-Wheeler,Motorcycle,Bajaj,Platina,Petrol,West,Gujarat,6,0.0331,0.2761,0.46,2,3,4,4,False,0,Low Stock
+2025-12-31,VEH0013,Bajaj Platina,Two-Wheeler,Motorcycle,Bajaj,Platina,Petrol,South,Kerala,4,0.0221,0.234,0.31,2,3,3,4,False,0,Low Stock
+2025-12-31,VEH0013,Bajaj Platina,Two-Wheeler,Motorcycle,Bajaj,Platina,Petrol,West,Maharashtra,6,0.0331,0.2327,0.46,2,3,4,4,False,0,Low Stock
+2025-12-31,VEH0013,Bajaj Platina,Two-Wheeler,Motorcycle,Bajaj,Platina,Petrol,North,Uttar Pradesh,5,0.0276,0.2666,0.39,2,3,4,4,False,0,Low Stock
+2025-12-31,VEH0013,Bajaj Platina,Two-Wheeler,Motorcycle,Bajaj,Platina,Petrol,East,West Bengal,7,0.0387,0.2435,0.54,2,3,4,4,False,0,Low Stock
+2025-12-31,VEH0014,Royal Enfield Classic 350,Two-Wheeler,Motorcycle,Royal Enfield,Classic 350,Petrol,North,Haryana,3,0.0166,0.1654,0.23,2,3,3,4,False,0,Low Stock
+2025-12-31,VEH0014,Royal Enfield Classic 350,Two-Wheeler,Motorcycle,Royal Enfield,Classic 350,Petrol,East,Odisha,3,0.0166,0.1654,0.23,2,3,3,4,False,0,Low Stock
+2025-12-31,VEH0015,Royal Enfield Meteor 350,Two-Wheeler,Motorcycle,Royal Enfield,Meteor 350,Petrol,South,Kerala,4,0.0221,0.1807,0.31,2,3,3,4,False,0,Low Stock
+2025-12-31,VEH0015,Royal Enfield Meteor 350,Two-Wheeler,Motorcycle,Royal Enfield,Meteor 350,Petrol,South,Tamil Nadu,4,0.0221,0.1807,0.31,2,3,3,4,False,0,Low Stock
+2025-12-31,VEH0016,Royal Enfield Hunter 350,Two-Wheeler,Motorcycle,Royal Enfield,Hunter 350,Petrol,South,Telangana,3,0.0166,0.2224,0.23,2,3,3,4,False,0,Low Stock
+2025-12-31,VEH0017,Royal Enfield Himalayan 450,Two-Wheeler,Motorcycle,Royal Enfield,Himalayan 450,Petrol,South,Kerala,5,0.0276,0.1639,0.39,2,3,4,4,False,0,Low Stock
+2025-12-31,VEH0017,Royal Enfield Himalayan 450,Two-Wheeler,Motorcycle,Royal Enfield,Himalayan 450,Petrol,Central,Madhya Pradesh,6,0.0331,0.2553,0.46,2,3,4,4,False,0,Low Stock
+2025-12-31,VEH0017,Royal Enfield Himalayan 450,Two-Wheeler,Motorcycle,Royal Enfield,Himalayan 450,Petrol,South,Tamil Nadu,8,0.0442,0.294,0.62,2,3,4,4,False,0,Low Stock
+2025-12-31,VEH0017,Royal Enfield Himalayan 450,Two-Wheeler,Motorcycle,Royal Enfield,Himalayan 450,Petrol,South,Telangana,4,0.0221,0.1807,0.31,2,3,3,4,False,0,Low Stock
+2025-12-31,VEH0017,Royal Enfield Himalayan 450,Two-Wheeler,Motorcycle,Royal Enfield,Himalayan 450,Petrol,North,Uttar Pradesh,7,0.0387,0.2652,0.54,2,3,4,4,False,0,Low Stock
+2025-12-31,VEH0018,Suzuki Gixxer,Two-Wheeler,Motorcycle,Suzuki,Gixxer,Petrol,North,Delhi,4,0.0221,0.1807,0.31,2,3,3,4,False,0,Low Stock
+2025-12-31,VEH0018,Suzuki Gixxer,Two-Wheeler,Motorcycle,Suzuki,Gixxer,Petrol,West,Gujarat,3,0.0166,0.1654,0.23,2,3,3,4,False,0,Low Stock
+2025-12-31,VEH0018,Suzuki Gixxer,Two-Wheeler,Motorcycle,Suzuki,Gixxer,Petrol,South,Telangana,3,0.0166,0.1654,0.23,2,3,3,4,False,0,Low Stock
+2025-12-31,VEH0019,Hero Destini 125,Two-Wheeler,Scooter,Hero,Destini 125,Petrol,North,Haryana,4,0.0221,0.2965,0.31,2,3,3,4,False,0,Low Stock
+2025-12-31,VEH0019,Hero Destini 125,Two-Wheeler,Scooter,Hero,Destini 125,Petrol,West,Maharashtra,4,0.0221,0.1807,0.31,2,3,3,4,False,0,Low Stock
+2025-12-31,VEH0019,Hero Destini 125,Two-Wheeler,Scooter,Hero,Destini 125,Petrol,East,Odisha,4,0.0221,0.1807,0.31,2,3,3,4,False,0,Low Stock
+2025-12-31,VEH0019,Hero Destini 125,Two-Wheeler,Scooter,Hero,Destini 125,Petrol,South,Telangana,3,0.0166,0.1654,0.23,2,3,3,4,False,0,Low Stock
+2025-12-31,VEH0020,Honda Activa 6G,Two-Wheeler,Scooter,Honda,Activa 6G,Petrol,West,Gujarat,6,0.0331,0.179,0.46,2,3,4,4,False,0,Low Stock
+2025-12-31,VEH0021,Honda Dio,Two-Wheeler,Scooter,Honda,Dio,Petrol,East,Bihar,4,0.0221,0.1807,0.31,2,3,3,4,False,0,Low Stock
+2025-12-31,VEH0021,Honda Dio,Two-Wheeler,Scooter,Honda,Dio,Petrol,North,Haryana,3,0.0166,0.1654,0.23,2,3,3,4,False,0,Low Stock
+2025-12-31,VEH0021,Honda Dio,Two-Wheeler,Scooter,Honda,Dio,Petrol,East,Odisha,5,0.0276,0.1639,0.39,2,3,4,4,False,0,Low Stock
+2025-12-31,VEH0022,Honda Aviator,Two-Wheeler,Scooter,Honda,Aviator,Petrol,East,Bihar,4,0.0221,0.1807,0.31,2,3,3,4,False,0,Low Stock
+2025-12-31,VEH0022,Honda Aviator,Two-Wheeler,Scooter,Honda,Aviator,Petrol,South,Karnataka,3,0.0166,0.1654,0.23,2,3,3,4,False,0,Low Stock
+2025-12-31,VEH0022,Honda Aviator,Two-Wheeler,Scooter,Honda,Aviator,Petrol,Central,Madhya Pradesh,4,0.0221,0.1807,0.31,2,3,3,4,False,0,Low Stock
+2025-12-31,VEH0022,Honda Aviator,Two-Wheeler,Scooter,Honda,Aviator,Petrol,South,Tamil Nadu,5,0.0276,0.1947,0.39,2,3,4,4,False,0,Low Stock
+2025-12-31,VEH0024,TVS NTorq 125,Two-Wheeler,Scooter,TVS,NTorq 125,Petrol,North,Delhi,4,0.0221,0.234,0.31,2,3,3,4,False,0,Low Stock
+2025-12-31,VEH0024,TVS NTorq 125,Two-Wheeler,Scooter,TVS,NTorq 125,Petrol,West,Gujarat,6,0.0331,0.2327,0.46,2,3,4,4,False,0,Low Stock
+2025-12-31,VEH0024,TVS NTorq 125,Two-Wheeler,Scooter,TVS,NTorq 125,Petrol,South,Kerala,7,0.0387,0.2196,0.54,2,3,4,4,False,0,Low Stock
+2025-12-31,VEH0024,TVS NTorq 125,Two-Wheeler,Scooter,TVS,NTorq 125,Petrol,South,Tamil Nadu,6,0.0331,0.2327,0.46,2,3,4,4,False,0,Low Stock
+2025-12-31,VEH0026,Suzuki Burgman Street,Two-Wheeler,Scooter,Suzuki,Burgman Street,Petrol,Central,Madhya Pradesh,4,0.0221,0.234,0.31,2,3,3,4,False,0,Low Stock
+2025-12-31,VEH0026,Suzuki Burgman Street,Two-Wheeler,Scooter,Suzuki,Burgman Street,Petrol,East,Odisha,8,0.0442,0.2537,0.62,2,3,4,4,False,0,Low Stock
+2025-12-31,VEH0026,Suzuki Burgman Street,Two-Wheeler,Scooter,Suzuki,Burgman Street,Petrol,South,Tamil Nadu,6,0.0331,0.3136,0.46,2,3,4,4,False,0,Low Stock
+2025-12-31,VEH0027,Revolt RV400,Two-Wheeler,Electric Motorcycle,Revolt,RV400,Electric,South,Kerala,5,0.0276,0.2213,0.39,2,3,4,4,False,0,Low Stock
+2025-12-31,VEH0027,Revolt RV400,Two-Wheeler,Electric Motorcycle,Revolt,RV400,Electric,Central,Madhya Pradesh,4,0.0221,0.1807,0.31,2,3,3,4,False,0,Low Stock
+2025-12-31,VEH0027,Revolt RV400,Two-Wheeler,Electric Motorcycle,Revolt,RV400,Electric,East,Odisha,5,0.0276,0.1639,0.39,2,3,4,4,False,0,Low Stock
+2025-12-31,VEH0028,Oben Rorr,Two-Wheeler,Electric Motorcycle,Oben,Rorr,Electric,North,Haryana,4,0.0221,0.1807,0.31,2,3,3,4,False,0,Low Stock
+2025-12-31,VEH0028,Oben Rorr,Two-Wheeler,Electric Motorcycle,Oben,Rorr,Electric,South,Kerala,4,0.0221,0.1807,0.31,2,3,3,4,False,0,Low Stock
+2025-12-31,VEH0028,Oben Rorr,Two-Wheeler,Electric Motorcycle,Oben,Rorr,Electric,Central,Madhya Pradesh,3,0.0166,0.1654,0.23,2,3,3,4,False,0,Low Stock
+2025-12-31,VEH0029,Ather 450X,Two-Wheeler,Electric Scooter,Ather,450X,Electric,West,Gujarat,7,0.0387,0.2196,0.54,2,3,4,4,False,0,Low Stock
+2025-12-31,VEH0031,Ola Electric S1 Pro,Two-Wheeler,Electric Scooter,Ola Electric,S1 Pro,Electric,South,Telangana,6,0.0331,0.2553,0.46,2,3,4,4,False,0,Low Stock
+2025-12-31,VEH0032,Ola Electric S1 Air,Two-Wheeler,Electric Scooter,Ola Electric,S1 Air,Electric,South,Andhra Pradesh,4,0.0221,0.1807,0.31,2,3,3,4,False,0,Low Stock
+2025-12-31,VEH0032,Ola Electric S1 Air,Two-Wheeler,Electric Scooter,Ola Electric,S1 Air,Electric,North,Delhi,4,0.0221,0.1807,0.31,2,3,3,4,False,0,Low Stock
+2025-12-31,VEH0032,Ola Electric S1 Air,Two-Wheeler,Electric Scooter,Ola Electric,S1 Air,Electric,North,Uttar Pradesh,8,0.0442,0.294,0.62,2,3,4,4,False,0,Low Stock
+2025-12-31,VEH0032,Ola Electric S1 Air,Two-Wheeler,Electric Scooter,Ola Electric,S1 Air,Electric,East,West Bengal,4,0.0221,0.1807,0.31,2,3,3,4,False,0,Low Stock
+2025-12-31,VEH0033,TVS iQube,Two-Wheeler,Electric Scooter,TVS,iQube,Electric,North,Haryana,4,0.0221,0.1807,0.31,2,3,3,4,False,0,Low Stock
+2025-12-31,VEH0033,TVS iQube,Two-Wheeler,Electric Scooter,TVS,iQube,Electric,South,Karnataka,5,0.0276,0.1639,0.39,2,3,4,4,False,0,Low Stock
+2025-12-31,VEH0033,TVS iQube,Two-Wheeler,Electric Scooter,TVS,iQube,Electric,South,Kerala,4,0.0221,0.1807,0.31,2,3,3,4,False,0,Low Stock
+2025-12-31,VEH0033,TVS iQube,Two-Wheeler,Electric Scooter,TVS,iQube,Electric,South,Tamil Nadu,3,0.0166,0.1654,0.23,2,3,3,4,False,0,Low Stock
+2025-12-31,VEH0034,Hero Vida V1,Two-Wheeler,Electric Scooter,Hero,Vida V1,Electric,East,Bihar,4,0.0221,0.1807,0.31,2,3,3,4,False,0,Low Stock
+2025-12-31,VEH0034,Hero Vida V1,Two-Wheeler,Electric Scooter,Hero,Vida V1,Electric,East,Odisha,8,0.0442,0.2309,0.62,2,3,4,4,False,0,Low Stock
+2025-12-31,VEH0035,Maruti Suzuki Swift,Four-Wheeler,Hatchback,Maruti Suzuki,Swift,Petrol,West,Gujarat,7,0.0387,0.2196,0.54,2,3,4,4,False,0,Low Stock
+2025-12-31,VEH0035,Maruti Suzuki Swift,Four-Wheeler,Hatchback,Maruti Suzuki,Swift,Petrol,Central,Madhya Pradesh,3,0.0166,0.1654,0.23,2,3,3,4,False,0,Low Stock
+2025-12-31,VEH0035,Maruti Suzuki Swift,Four-Wheeler,Hatchback,Maruti Suzuki,Swift,Petrol,South,Tamil Nadu,5,0.0276,0.1639,0.39,2,3,4,4,False,0,Low Stock
+2025-12-31,VEH0037,Maruti Suzuki Baleno,Four-Wheeler,Hatchback,Maruti Suzuki,Baleno,Petrol,North,Uttar Pradesh,4,0.0221,0.1807,0.31,2,3,3,4,False,0,Low Stock
+2025-12-31,VEH0039,Hyundai i20,Four-Wheeler,Hatchback,Hyundai,i20,Petrol,West,Maharashtra,6,0.0331,0.179,0.46,2,3,4,4,False,0,Low Stock
+2025-12-31,VEH0039,Hyundai i20,Four-Wheeler,Hatchback,Hyundai,i20,Petrol,North,Uttar Pradesh,3,0.0166,0.1654,0.23,2,3,3,4,False,0,Low Stock
+2025-12-31,VEH0040,Hyundai Grand i10 Nios,Four-Wheeler,Hatchback,Hyundai,Grand i10 Nios,Petrol,East,Bihar,4,0.0221,0.1807,0.31,2,3,3,4,False,0,Low Stock
+2025-12-31,VEH0042,Tata Motors Altroz,Four-Wheeler,Hatchback,Tata Motors,Altroz,Petrol,South,Andhra Pradesh,4,0.0221,0.1807,0.31,2,3,3,4,False,0,Low Stock
+2025-12-31,VEH0044,Hyundai Verna,Four-Wheeler,Sedan,Hyundai,Verna,Petrol,North,Delhi,7,0.0387,0.2435,0.54,2,3,4,4,False,0,Low Stock
+2025-12-31,VEH0044,Hyundai Verna,Four-Wheeler,Sedan,Hyundai,Verna,Petrol,West,Gujarat,5,0.0276,0.1947,0.39,2,3,4,4,False,0,Low Stock
+2025-12-31,VEH0045,Honda City,Four-Wheeler,Sedan,Honda,City,Petrol,North,Haryana,4,0.0221,0.1807,0.31,2,3,3,4,False,0,Low Stock
+2025-12-31,VEH0045,Honda City,Four-Wheeler,Sedan,Honda,City,Petrol,West,Maharashtra,5,0.0276,0.1947,0.39,2,3,4,4,False,0,Low Stock
+2025-12-31,VEH0045,Honda City,Four-Wheeler,Sedan,Honda,City,Petrol,North,Uttar Pradesh,3,0.0166,0.1654,0.23,2,3,3,4,False,0,Low Stock
+2025-12-31,VEH0046,Tata Motors Tigor,Four-Wheeler,Sedan,Tata Motors,Tigor,Petrol,South,Karnataka,5,0.0276,0.1947,0.39,2,3,4,4,False,0,Low Stock
+2025-12-31,VEH0047,Maruti Suzuki Dzire,Four-Wheeler,Sedan,Maruti Suzuki,Dzire,Petrol,North,Delhi,4,0.0221,0.1807,0.31,2,3,3,4,False,0,Low Stock
+2025-12-31,VEH0047,Maruti Suzuki Dzire,Four-Wheeler,Sedan,Maruti Suzuki,Dzire,Petrol,West,Maharashtra,5,0.0276,0.1639,0.39,2,3,4,4,False,0,Low Stock
+2025-12-31,VEH0048,Maruti Suzuki Brezza,Four-Wheeler,SUV,Maruti Suzuki,Brezza,Petrol,East,Bihar,6,0.0331,0.2327,0.46,2,3,4,4,False,0,Low Stock
+2025-12-31,VEH0049,Hyundai Creta,Four-Wheeler,SUV,Hyundai,Creta,Diesel,North,Delhi,7,0.0387,0.2435,0.54,2,3,4,4,False,0,Low Stock
+2025-12-31,VEH0049,Hyundai Creta,Four-Wheeler,SUV,Hyundai,Creta,Diesel,South,Telangana,3,0.0166,0.1654,0.23,2,3,3,4,False,0,Low Stock
+2025-12-31,VEH0050,Hyundai Venue,Four-Wheeler,SUV,Hyundai,Venue,Petrol,North,Delhi,4,0.0221,0.234,0.31,2,3,3,4,False,0,Low Stock
+2025-12-31,VEH0050,Hyundai Venue,Four-Wheeler,SUV,Hyundai,Venue,Petrol,South,Karnataka,5,0.0276,0.2213,0.39,2,3,4,4,False,0,Low Stock
+2025-12-31,VEH0050,Hyundai Venue,Four-Wheeler,SUV,Hyundai,Venue,Petrol,South,Kerala,3,0.0166,0.1654,0.23,2,3,3,4,False,0,Low Stock
+2025-12-31,VEH0052,Tata Motors Nexon,Four-Wheeler,SUV,Tata Motors,Nexon,Petrol,Central,Madhya Pradesh,8,0.0442,0.2309,0.62,2,3,4,4,False,0,Low Stock
+2025-12-31,VEH0052,Tata Motors Nexon,Four-Wheeler,SUV,Tata Motors,Nexon,Petrol,South,Telangana,6,0.0331,0.179,0.46,2,3,4,4,False,0,Low Stock
+2025-12-31,VEH0053,Tata Motors Punch,Four-Wheeler,SUV,Tata Motors,Punch,Petrol,North,Delhi,4,0.0221,0.1807,0.31,2,3,3,4,False,0,Low Stock
+2025-12-31,VEH0053,Tata Motors Punch,Four-Wheeler,SUV,Tata Motors,Punch,Petrol,East,Odisha,4,0.0221,0.1807,0.31,2,3,3,4,False,0,Low Stock
+2025-12-31,VEH0054,Tata Motors Harrier,Four-Wheeler,SUV,Tata Motors,Harrier,Diesel,West,Maharashtra,5,0.0276,0.1639,0.39,2,3,4,4,False,0,Low Stock
+2025-12-31,VEH0054,Tata Motors Harrier,Four-Wheeler,SUV,Tata Motors,Harrier,Diesel,North,Uttar Pradesh,5,0.0276,0.1639,0.39,2,3,4,4,False,0,Low Stock
+2025-12-31,VEH0055,Tata Motors Safari,Four-Wheeler,SUV,Tata Motors,Safari,Diesel,West,Maharashtra,4,0.0221,0.1807,0.31,2,3,3,4,False,0,Low Stock
+2025-12-31,VEH0055,Tata Motors Safari,Four-Wheeler,SUV,Tata Motors,Safari,Diesel,South,Tamil Nadu,6,0.0331,0.2076,0.46,2,3,4,4,False,0,Low Stock
+2025-12-31,VEH0055,Tata Motors Safari,Four-Wheeler,SUV,Tata Motors,Safari,Diesel,North,Uttar Pradesh,4,0.0221,0.1807,0.31,2,3,3,4,False,0,Low Stock
+2025-12-31,VEH0056,Mahindra XUV700,Four-Wheeler,SUV,Mahindra,XUV700,Diesel,South,Telangana,5,0.0276,0.245,0.39,2,3,4,4,False,0,Low Stock
+2025-12-31,VEH0056,Mahindra XUV700,Four-Wheeler,SUV,Mahindra,XUV700,Diesel,East,West Bengal,4,0.0221,0.234,0.31,2,3,3,4,False,0,Low Stock
+2025-12-31,VEH0059,Mahindra Thar,Four-Wheeler,SUV,Mahindra,Thar,Petrol,West,Gujarat,7,0.0387,0.2196,0.54,2,3,4,4,False,0,Low Stock
+2025-12-31,VEH0059,Mahindra Thar,Four-Wheeler,SUV,Mahindra,Thar,Petrol,North,Haryana,4,0.0221,0.1807,0.31,2,3,3,4,False,0,Low Stock
+2025-12-31,VEH0059,Mahindra Thar,Four-Wheeler,SUV,Mahindra,Thar,Petrol,Central,Madhya Pradesh,5,0.0276,0.1639,0.39,2,3,4,4,False,0,Low Stock
+2025-12-31,VEH0063,Mahindra XUV400 EV,Four-Wheeler,Electric Car,Mahindra,XUV400 EV,Electric,South,Andhra Pradesh,3,0.0166,0.1654,0.23,2,3,3,4,False,0,Low Stock
+2025-12-31,VEH0063,Mahindra XUV400 EV,Four-Wheeler,Electric Car,Mahindra,XUV400 EV,Electric,Central,Madhya Pradesh,5,0.0276,0.1639,0.39,2,3,4,4,False,0,Low Stock
+2025-12-31,VEH0063,Mahindra XUV400 EV,Four-Wheeler,Electric Car,Mahindra,XUV400 EV,Electric,South,Telangana,3,0.0166,0.1654,0.23,2,3,3,4,False,0,Low Stock
+2025-12-31,VEH0063,Mahindra XUV400 EV,Four-Wheeler,Electric Car,Mahindra,XUV400 EV,Electric,East,West Bengal,3,0.0166,0.1654,0.23,2,3,3,4,False,0,Low Stock
+2025-12-31,VEH0064,Hyundai Kona Electric,Four-Wheeler,Electric Car,Hyundai,Kona Electric,Electric,West,Maharashtra,5,0.0276,0.1639,0.39,2,3,4,4,False,0,Low Stock
+2025-12-31,VEH0064,Hyundai Kona Electric,Four-Wheeler,Electric Car,Hyundai,Kona Electric,Electric,North,Uttar Pradesh,4,0.0221,0.1807,0.31,2,3,3,4,False,0,Low Stock
+2025-12-31,VEH0065,Maruti Suzuki e Vitara,Four-Wheeler,Electric Car,Maruti Suzuki,e Vitara,Electric,Central,Madhya Pradesh,3,0.0166,0.1654,0.23,2,3,3,4,False,0,Low Stock
+2025-12-31,VEH0003,Hero Passion Pro,Two-Wheeler,Motorcycle,Hero,Passion Pro,Petrol,South,Karnataka,9,0.0497,0.337,0.7,3,4,6,6,False,0,Low Stock
+2025-12-31,VEH0006,Honda SP 125,Two-Wheeler,Motorcycle,Honda,SP 125,Petrol,West,Maharashtra,9,0.0497,0.4109,0.7,3,4,6,6,False,0,Low Stock
+2025-12-31,VEH0008,TVS Raider,Two-Wheeler,Motorcycle,TVS,Raider,Petrol,North,Delhi,10,0.0552,0.3599,0.77,3,4,6,6,False,0,Low Stock
+2025-12-31,VEH0014,Royal Enfield Classic 350,Two-Wheeler,Motorcycle,Royal Enfield,Classic 350,Petrol,South,Karnataka,8,0.0442,0.3295,0.62,3,4,5,6,False,0,Low Stock
+2025-12-31,VEH0020,Honda Activa 6G,Two-Wheeler,Scooter,Honda,Activa 6G,Petrol,East,West Bengal,6,0.0331,0.3308,0.46,3,4,5,6,False,0,Low Stock
+2025-12-31,VEH0028,Oben Rorr,Two-Wheeler,Electric Motorcycle,Oben,Rorr,Electric,West,Maharashtra,8,0.0442,0.3295,0.62,3,4,5,6,False,0,Low Stock
+2025-12-31,VEH0031,Ola Electric S1 Pro,Two-Wheeler,Electric Scooter,Ola Electric,S1 Pro,Electric,East,Bihar,8,0.0442,0.3908,0.62,3,4,5,6,False,0,Low Stock
+2025-12-31,VEH0052,Tata Motors Nexon,Four-Wheeler,SUV,Tata Motors,Nexon,Petrol,North,Haryana,13,0.0718,0.2979,1.01,2,4,6,6,False,0,Low Stock
+2025-12-31,VEH0058,Mahindra Scorpio-N,Four-Wheeler,SUV,Mahindra,Scorpio-N,Diesel,West,Maharashtra,13,0.0718,0.3159,1.01,2,4,6,6,False,0,Low Stock
+2025-12-31,VEH0002,Hero HF Deluxe,Two-Wheeler,Motorcycle,Hero,HF Deluxe,Petrol,East,Bihar,13,0.0718,0.3938,1.01,3,5,7,7,False,0,Low Stock
+2025-12-31,VEH0031,Ola Electric S1 Pro,Two-Wheeler,Electric Scooter,Ola Electric,S1 Pro,Electric,North,Uttar Pradesh,16,0.0884,0.3532,1.24,3,5,7,7,False,0,Low Stock
+2025-12-31,VEH0002,Hero HF Deluxe,Two-Wheeler,Motorcycle,Hero,HF Deluxe,Petrol,East,West Bengal,13,0.0718,0.4934,1.01,4,6,8,8,False,0,Low Stock
+2025-12-31,VEH0007,Honda Unicorn,Two-Wheeler,Motorcycle,Honda,Unicorn,Petrol,South,Telangana,0,0.0,0.0,0.0,0,0,0,0,False,0,No Recent Demand
+2025-12-31,VEH0014,Royal Enfield Classic 350,Two-Wheeler,Motorcycle,Royal Enfield,Classic 350,Petrol,North,Delhi,0,0.0,0.0,0.0,0,0,0,0,False,0,No Recent Demand
+2025-12-31,VEH0021,Honda Dio,Two-Wheeler,Scooter,Honda,Dio,Petrol,North,Uttar Pradesh,0,0.0,0.0,0.0,0,0,0,0,False,0,No Recent Demand
+2025-12-31,VEH0044,Hyundai Verna,Four-Wheeler,Sedan,Hyundai,Verna,Petrol,South,Kerala,0,0.0,0.0,0.0,0,0,0,0,False,0,No Recent Demand
+2025-12-31,VEH0047,Maruti Suzuki Dzire,Four-Wheeler,Sedan,Maruti Suzuki,Dzire,Petrol,West,Rajasthan,0,0.0,0.0,0.0,0,0,0,0,False,0,No Recent Demand
+2025-12-31,VEH0048,Maruti Suzuki Brezza,Four-Wheeler,SUV,Maruti Suzuki,Brezza,Petrol,East,West Bengal,0,0.0,0.0,0.0,0,0,0,0,False,0,No Recent Demand
+2025-12-31,VEH0051,Hyundai Exter,Four-Wheeler,SUV,Hyundai,Exter,Petrol,South,Kerala,0,0.0,0.0,0.0,0,0,0,0,False,0,No Recent Demand
+2025-12-31,VEH0051,Hyundai Exter,Four-Wheeler,SUV,Hyundai,Exter,Petrol,East,Odisha,0,0.0,0.0,0.0,0,0,0,0,False,0,No Recent Demand
+2025-12-31,VEH0054,Tata Motors Harrier,Four-Wheeler,SUV,Tata Motors,Harrier,Diesel,South,Andhra Pradesh,0,0.0,0.0,0.0,0,0,0,0,False,0,No Recent Demand
+2025-12-31,VEH0057,Mahindra XUV300,Four-Wheeler,SUV,Mahindra,XUV300,Diesel,South,Telangana,0,0.0,0.0,0.0,0,0,0,0,False,0,No Recent Demand
+2025-12-31,VEH0059,Mahindra Thar,Four-Wheeler,SUV,Mahindra,Thar,Petrol,East,Bihar,0,0.0,0.0,0.0,0,0,0,0,False,0,No Recent Demand
+2025-12-31,VEH0060,Toyota Fortuner,Four-Wheeler,SUV,Toyota,Fortuner,Diesel,Central,Madhya Pradesh,0,0.0,0.0,0.0,0,0,0,0,False,0,No Recent Demand
+2025-12-31,VEH0064,Hyundai Kona Electric,Four-Wheeler,Electric Car,Hyundai,Kona Electric,Electric,East,West Bengal,0,0.0,0.0,0.0,0,0,0,0,False,0,No Recent Demand
+2025-12-31,VEH0004,Hero Xtreme 160R,Two-Wheeler,Motorcycle,Hero,Xtreme 160R,Petrol,West,Rajasthan,0,0.0,0.0,0.0,0,0,0,1,False,0,No Recent Demand
+2025-12-31,VEH0007,Honda Unicorn,Two-Wheeler,Motorcycle,Honda,Unicorn,Petrol,North,Delhi,0,0.0,0.0,0.0,0,0,0,1,False,0,No Recent Demand
+2025-12-31,VEH0012,Bajaj Pulsar RS200,Two-Wheeler,Motorcycle,Bajaj,Pulsar RS200,Petrol,South,Kerala,0,0.0,0.0,0.0,0,0,0,1,False,0,No Recent Demand
+2025-12-31,VEH0018,Suzuki Gixxer,Two-Wheeler,Motorcycle,Suzuki,Gixxer,Petrol,South,Tamil Nadu,0,0.0,0.0,0.0,0,0,0,1,False,0,No Recent Demand
+2025-12-31,VEH0025,Suzuki Access 125,Two-Wheeler,Scooter,Suzuki,Access 125,Petrol,North,Delhi,0,0.0,0.0,0.0,0,0,0,1,False,0,No Recent Demand
+2025-12-31,VEH0041,Tata Motors Tiago,Four-Wheeler,Hatchback,Tata Motors,Tiago,Petrol,East,Bihar,0,0.0,0.0,0.0,0,0,0,1,False,0,No Recent Demand
+2025-12-31,VEH0043,Toyota Glanza,Four-Wheeler,Hatchback,Toyota,Glanza,Petrol,North,Delhi,0,0.0,0.0,0.0,0,0,0,1,False,0,No Recent Demand
+2025-12-31,VEH0046,Tata Motors Tigor,Four-Wheeler,Sedan,Tata Motors,Tigor,Petrol,North,Haryana,0,0.0,0.0,0.0,0,0,0,1,False,0,No Recent Demand
+2025-12-31,VEH0048,Maruti Suzuki Brezza,Four-Wheeler,SUV,Maruti Suzuki,Brezza,Petrol,North,Delhi,0,0.0,0.0,0.0,0,0,0,1,False,0,No Recent Demand
+2025-12-31,VEH0051,Hyundai Exter,Four-Wheeler,SUV,Hyundai,Exter,Petrol,South,Tamil Nadu,0,0.0,0.0,0.0,0,0,0,1,False,0,No Recent Demand
+2025-12-31,VEH0051,Hyundai Exter,Four-Wheeler,SUV,Hyundai,Exter,Petrol,East,West Bengal,0,0.0,0.0,0.0,0,0,0,1,False,0,No Recent Demand
+2025-12-31,VEH0055,Tata Motors Safari,Four-Wheeler,SUV,Tata Motors,Safari,Diesel,North,Haryana,0,0.0,0.0,0.0,0,0,0,1,False,0,No Recent Demand
+2025-12-31,VEH0055,Tata Motors Safari,Four-Wheeler,SUV,Tata Motors,Safari,Diesel,Central,Madhya Pradesh,0,0.0,0.0,0.0,0,0,0,1,False,0,No Recent Demand
+2025-12-31,VEH0057,Mahindra XUV300,Four-Wheeler,SUV,Mahindra,XUV300,Diesel,East,Bihar,0,0.0,0.0,0.0,0,0,0,1,False,0,No Recent Demand
+2025-12-31,VEH0057,Mahindra XUV300,Four-Wheeler,SUV,Mahindra,XUV300,Diesel,East,Odisha,0,0.0,0.0,0.0,0,0,0,1,False,0,No Recent Demand
+2025-12-31,VEH0004,Hero Xtreme 160R,Two-Wheeler,Motorcycle,Hero,Xtreme 160R,Petrol,South,Kerala,0,0.0,0.0,0.0,0,0,0,2,False,0,No Recent Demand
+2025-12-31,VEH0017,Royal Enfield Himalayan 450,Two-Wheeler,Motorcycle,Royal Enfield,Himalayan 450,Petrol,East,West Bengal,0,0.0,0.0,0.0,0,0,0,2,False,0,No Recent Demand
+2025-12-31,VEH0018,Suzuki Gixxer,Two-Wheeler,Motorcycle,Suzuki,Gixxer,Petrol,West,Maharashtra,0,0.0,0.0,0.0,0,0,0,2,False,0,No Recent Demand
+2025-12-31,VEH0021,Honda Dio,Two-Wheeler,Scooter,Honda,Dio,Petrol,East,West Bengal,0,0.0,0.0,0.0,0,0,0,2,False,0,No Recent Demand
+2025-12-31,VEH0026,Suzuki Burgman Street,Two-Wheeler,Scooter,Suzuki,Burgman Street,Petrol,East,West Bengal,0,0.0,0.0,0.0,0,0,0,2,False,0,No Recent Demand
+2025-12-31,VEH0035,Maruti Suzuki Swift,Four-Wheeler,Hatchback,Maruti Suzuki,Swift,Petrol,East,Bihar,0,0.0,0.0,0.0,0,0,0,2,False,0,No Recent Demand
+2025-12-31,VEH0036,Maruti Suzuki Wagon R,Four-Wheeler,Hatchback,Maruti Suzuki,Wagon R,CNG,East,Bihar,0,0.0,0.0,0.0,0,0,0,2,False,0,No Recent Demand
+2025-12-31,VEH0042,Tata Motors Altroz,Four-Wheeler,Hatchback,Tata Motors,Altroz,Petrol,Central,Madhya Pradesh,0,0.0,0.0,0.0,0,0,0,2,False,0,No Recent Demand
+2025-12-31,VEH0046,Tata Motors Tigor,Four-Wheeler,Sedan,Tata Motors,Tigor,Petrol,West,Gujarat,0,0.0,0.0,0.0,0,0,0,2,False,0,No Recent Demand
+2025-12-31,VEH0058,Mahindra Scorpio-N,Four-Wheeler,SUV,Mahindra,Scorpio-N,Diesel,South,Andhra Pradesh,0,0.0,0.0,0.0,0,0,0,2,False,0,No Recent Demand
+2025-12-31,VEH0058,Mahindra Scorpio-N,Four-Wheeler,SUV,Mahindra,Scorpio-N,Diesel,West,Rajasthan,0,0.0,0.0,0.0,0,0,0,2,False,0,No Recent Demand
+2025-12-31,VEH0061,Tata Motors Nexon EV,Four-Wheeler,Electric Car,Tata Motors,Nexon EV,Electric,South,Telangana,0,0.0,0.0,0.0,0,0,0,2,False,0,No Recent Demand
+2025-12-31,VEH0018,Suzuki Gixxer,Two-Wheeler,Motorcycle,Suzuki,Gixxer,Petrol,North,Haryana,0,0.0,0.0,0.0,0,0,0,3,False,0,No Recent Demand
+2025-12-31,VEH0018,Suzuki Gixxer,Two-Wheeler,Motorcycle,Suzuki,Gixxer,Petrol,South,Karnataka,0,0.0,0.0,0.0,0,0,0,3,False,0,No Recent Demand
+2025-12-31,VEH0018,Suzuki Gixxer,Two-Wheeler,Motorcycle,Suzuki,Gixxer,Petrol,South,Kerala,0,0.0,0.0,0.0,0,0,0,3,False,0,No Recent Demand
+2025-12-31,VEH0021,Honda Dio,Two-Wheeler,Scooter,Honda,Dio,Petrol,South,Telangana,0,0.0,0.0,0.0,0,0,0,3,False,0,No Recent Demand
+2025-12-31,VEH0038,Maruti Suzuki Alto K10,Four-Wheeler,Hatchback,Maruti Suzuki,Alto K10,Petrol,North,Uttar Pradesh,0,0.0,0.0,0.0,0,0,0,3,False,0,No Recent Demand
+2025-12-31,VEH0040,Hyundai Grand i10 Nios,Four-Wheeler,Hatchback,Hyundai,Grand i10 Nios,Petrol,North,Delhi,0,0.0,0.0,0.0,0,0,0,3,False,0,No Recent Demand
+2025-12-31,VEH0041,Tata Motors Tiago,Four-Wheeler,Hatchback,Tata Motors,Tiago,Petrol,East,West Bengal,0,0.0,0.0,0.0,0,0,0,3,False,0,No Recent Demand
+2025-12-31,VEH0046,Tata Motors Tigor,Four-Wheeler,Sedan,Tata Motors,Tigor,Petrol,North,Delhi,0,0.0,0.0,0.0,0,0,0,3,False,0,No Recent Demand
+2025-12-31,VEH0053,Tata Motors Punch,Four-Wheeler,SUV,Tata Motors,Punch,Petrol,East,West Bengal,0,0.0,0.0,0.0,0,0,0,3,False,0,No Recent Demand
+2025-12-31,VEH0056,Mahindra XUV700,Four-Wheeler,SUV,Mahindra,XUV700,Diesel,East,Odisha,0,0.0,0.0,0.0,0,0,0,3,False,0,No Recent Demand
+2025-12-31,VEH0058,Mahindra Scorpio-N,Four-Wheeler,SUV,Mahindra,Scorpio-N,Diesel,East,Odisha,0,0.0,0.0,0.0,0,0,0,3,False,0,No Recent Demand
+2025-12-31,VEH0061,Tata Motors Nexon EV,Four-Wheeler,Electric Car,Tata Motors,Nexon EV,Electric,East,Odisha,0,0.0,0.0,0.0,0,0,0,3,False,0,No Recent Demand
+2025-12-31,VEH0004,Hero Xtreme 160R,Two-Wheeler,Motorcycle,Hero,Xtreme 160R,Petrol,South,Telangana,0,0.0,0.0,0.0,0,0,0,4,False,0,No Recent Demand
+2025-12-31,VEH0010,Bajaj CT100,Two-Wheeler,Motorcycle,Bajaj,CT100,Petrol,North,Delhi,0,0.0,0.0,0.0,0,0,0,4,False,0,No Recent Demand
+2025-12-31,VEH0013,Bajaj Platina,Two-Wheeler,Motorcycle,Bajaj,Platina,Petrol,North,Delhi,0,0.0,0.0,0.0,0,0,0,4,False,0,No Recent Demand
+2025-12-31,VEH0017,Royal Enfield Himalayan 450,Two-Wheeler,Motorcycle,Royal Enfield,Himalayan 450,Petrol,North,Delhi,0,0.0,0.0,0.0,0,0,0,4,False,0,No Recent Demand
+2025-12-31,VEH0017,Royal Enfield Himalayan 450,Two-Wheeler,Motorcycle,Royal Enfield,Himalayan 450,Petrol,North,Haryana,0,0.0,0.0,0.0,0,0,0,4,False,0,No Recent Demand
+2025-12-31,VEH0019,Hero Destini 125,Two-Wheeler,Scooter,Hero,Destini 125,Petrol,East,West Bengal,0,0.0,0.0,0.0,0,0,0,4,False,0,No Recent Demand
+2025-12-31,VEH0038,Maruti Suzuki Alto K10,Four-Wheeler,Hatchback,Maruti Suzuki,Alto K10,Petrol,East,Bihar,0,0.0,0.0,0.0,0,0,0,4,False,0,No Recent Demand
+2025-12-31,VEH0043,Toyota Glanza,Four-Wheeler,Hatchback,Toyota,Glanza,Petrol,East,Odisha,0,0.0,0.0,0.0,0,0,0,4,False,0,No Recent Demand
+2025-12-31,VEH0044,Hyundai Verna,Four-Wheeler,Sedan,Hyundai,Verna,Petrol,East,West Bengal,0,0.0,0.0,0.0,0,0,0,4,False,0,No Recent Demand
+2025-12-31,VEH0046,Tata Motors Tigor,Four-Wheeler,Sedan,Tata Motors,Tigor,Petrol,East,Odisha,0,0.0,0.0,0.0,0,0,0,4,False,0,No Recent Demand
+2025-12-31,VEH0046,Tata Motors Tigor,Four-Wheeler,Sedan,Tata Motors,Tigor,Petrol,West,Rajasthan,0,0.0,0.0,0.0,0,0,0,4,False,0,No Recent Demand
+2025-12-31,VEH0054,Tata Motors Harrier,Four-Wheeler,SUV,Tata Motors,Harrier,Diesel,Central,Madhya Pradesh,0,0.0,0.0,0.0,0,0,0,4,False,0,No Recent Demand
+2025-12-31,VEH0056,Mahindra XUV700,Four-Wheeler,SUV,Mahindra,XUV700,Diesel,South,Kerala,0,0.0,0.0,0.0,0,0,0,4,False,0,No Recent Demand
+2025-12-31,VEH0060,Toyota Fortuner,Four-Wheeler,SUV,Toyota,Fortuner,Diesel,South,Andhra Pradesh,0,0.0,0.0,0.0,0,0,0,4,False,0,No Recent Demand
+2025-12-31,VEH0060,Toyota Fortuner,Four-Wheeler,SUV,Toyota,Fortuner,Diesel,West,Rajasthan,0,0.0,0.0,0.0,0,0,0,4,False,0,No Recent Demand
+2025-12-31,VEH0064,Hyundai Kona Electric,Four-Wheeler,Electric Car,Hyundai,Kona Electric,Electric,West,Rajasthan,0,0.0,0.0,0.0,0,0,0,4,False,0,No Recent Demand
+2025-12-31,VEH0007,Honda Unicorn,Two-Wheeler,Motorcycle,Honda,Unicorn,Petrol,West,Rajasthan,0,0.0,0.0,0.0,0,0,0,5,False,0,No Recent Demand
+2025-12-31,VEH0008,TVS Raider,Two-Wheeler,Motorcycle,TVS,Raider,Petrol,South,Kerala,0,0.0,0.0,0.0,0,0,0,5,False,0,No Recent Demand
+2025-12-31,VEH0028,Oben Rorr,Two-Wheeler,Electric Motorcycle,Oben,Rorr,Electric,South,Telangana,0,0.0,0.0,0.0,0,0,0,5,False,0,No Recent Demand
+2025-12-31,VEH0038,Maruti Suzuki Alto K10,Four-Wheeler,Hatchback,Maruti Suzuki,Alto K10,Petrol,Central,Madhya Pradesh,0,0.0,0.0,0.0,0,0,0,5,False,0,No Recent Demand
+2025-12-31,VEH0042,Tata Motors Altroz,Four-Wheeler,Hatchback,Tata Motors,Altroz,Petrol,South,Kerala,0,0.0,0.0,0.0,0,0,0,5,False,0,No Recent Demand
+2025-12-31,VEH0044,Hyundai Verna,Four-Wheeler,Sedan,Hyundai,Verna,Petrol,East,Bihar,0,0.0,0.0,0.0,0,0,0,5,False,0,No Recent Demand
+2025-12-31,VEH0047,Maruti Suzuki Dzire,Four-Wheeler,Sedan,Maruti Suzuki,Dzire,Petrol,Central,Madhya Pradesh,0,0.0,0.0,0.0,0,0,0,5,False,0,No Recent Demand
+2025-12-31,VEH0047,Maruti Suzuki Dzire,Four-Wheeler,Sedan,Maruti Suzuki,Dzire,Petrol,East,Odisha,0,0.0,0.0,0.0,0,0,0,5,False,0,No Recent Demand
+2025-12-31,VEH0060,Toyota Fortuner,Four-Wheeler,SUV,Toyota,Fortuner,Diesel,North,Delhi,0,0.0,0.0,0.0,0,0,0,5,False,0,No Recent Demand
+2025-12-31,VEH0060,Toyota Fortuner,Four-Wheeler,SUV,Toyota,Fortuner,Diesel,North,Haryana,0,0.0,0.0,0.0,0,0,0,5,False,0,No Recent Demand
+2025-12-31,VEH0064,Hyundai Kona Electric,Four-Wheeler,Electric Car,Hyundai,Kona Electric,Electric,South,Andhra Pradesh,0,0.0,0.0,0.0,0,0,0,5,False,0,No Recent Demand
+2025-12-31,VEH0015,Royal Enfield Meteor 350,Two-Wheeler,Motorcycle,Royal Enfield,Meteor 350,Petrol,East,Odisha,6,0.0331,0.2553,0.46,2,3,4,0,True,4,Out of Stock
+2025-12-31,VEH0043,Toyota Glanza,Four-Wheeler,Hatchback,Toyota,Glanza,Petrol,Central,Madhya Pradesh,5,0.0276,0.245,0.39,2,3,4,0,True,4,Out of Stock
+2025-12-31,VEH0056,Mahindra XUV700,Four-Wheeler,SUV,Mahindra,XUV700,Diesel,West,Gujarat,8,0.0442,0.294,0.62,2,3,4,0,True,4,Out of Stock
+2025-12-31,VEH0046,Tata Motors Tigor,Four-Wheeler,Sedan,Tata Motors,Tigor,Petrol,South,Kerala,3,0.0166,0.1654,0.23,2,3,3,0,True,3,Out of Stock
+2025-12-31,VEH0059,Mahindra Thar,Four-Wheeler,SUV,Mahindra,Thar,Petrol,South,Tamil Nadu,4,0.0221,0.1807,0.31,2,3,3,0,True,3,Out of Stock
+2025-12-31,VEH0010,Bajaj CT100,Two-Wheeler,Motorcycle,Bajaj,CT100,Petrol,South,Kerala,3,0.0166,0.1277,0.23,1,2,2,0,True,2,Out of Stock
+2025-12-31,VEH0010,Bajaj CT100,Two-Wheeler,Motorcycle,Bajaj,CT100,Petrol,East,West Bengal,2,0.011,0.1045,0.15,1,2,2,0,True,2,Out of Stock
+2025-12-31,VEH0016,Royal Enfield Hunter 350,Two-Wheeler,Motorcycle,Royal Enfield,Hunter 350,Petrol,South,Andhra Pradesh,2,0.011,0.1045,0.15,1,2,2,0,True,2,Out of Stock
+2025-12-31,VEH0016,Royal Enfield Hunter 350,Two-Wheeler,Motorcycle,Royal Enfield,Hunter 350,Petrol,West,Rajasthan,2,0.011,0.1482,0.15,1,2,2,0,True,2,Out of Stock
+2025-12-31,VEH0023,TVS Jupiter,Two-Wheeler,Scooter,TVS,Jupiter,Petrol,North,Haryana,3,0.0166,0.1277,0.23,1,2,2,0,True,2,Out of Stock
+2025-12-31,VEH0027,Revolt RV400,Two-Wheeler,Electric Motorcycle,Revolt,RV400,Electric,South,Tamil Nadu,4,0.0221,0.147,0.31,1,2,2,0,True,2,Out of Stock
+2025-12-31,VEH0028,Oben Rorr,Two-Wheeler,Electric Motorcycle,Oben,Rorr,Electric,West,Rajasthan,3,0.0166,0.1277,0.23,1,2,2,0,True,2,Out of Stock
+2025-12-31,VEH0041,Tata Motors Tiago,Four-Wheeler,Hatchback,Tata Motors,Tiago,Petrol,South,Andhra Pradesh,2,0.011,0.1045,0.15,1,2,2,0,True,2,Out of Stock
+2025-12-31,VEH0041,Tata Motors Tiago,Four-Wheeler,Hatchback,Tata Motors,Tiago,Petrol,North,Delhi,2,0.011,0.1045,0.15,1,2,2,0,True,2,Out of Stock
+2025-12-31,VEH0042,Tata Motors Altroz,Four-Wheeler,Hatchback,Tata Motors,Altroz,Petrol,East,West Bengal,4,0.0221,0.147,0.31,1,2,2,0,True,2,Out of Stock
+2025-12-31,VEH0043,Toyota Glanza,Four-Wheeler,Hatchback,Toyota,Glanza,Petrol,North,Uttar Pradesh,1,0.0055,0.0741,0.08,1,2,2,0,True,2,Out of Stock
+2025-12-31,VEH0044,Hyundai Verna,Four-Wheeler,Sedan,Hyundai,Verna,Petrol,West,Rajasthan,1,0.0055,0.0741,0.08,1,2,2,0,True,2,Out of Stock
+2025-12-31,VEH0047,Maruti Suzuki Dzire,Four-Wheeler,Sedan,Maruti Suzuki,Dzire,Petrol,East,Bihar,2,0.011,0.1045,0.15,1,2,2,0,True,2,Out of Stock
+2025-12-31,VEH0051,Hyundai Exter,Four-Wheeler,SUV,Hyundai,Exter,Petrol,East,Bihar,1,0.0055,0.0741,0.08,1,2,2,0,True,2,Out of Stock
+2025-12-31,VEH0051,Hyundai Exter,Four-Wheeler,SUV,Hyundai,Exter,Petrol,North,Haryana,3,0.0166,0.1277,0.23,1,2,2,0,True,2,Out of Stock
+2025-12-31,VEH0051,Hyundai Exter,Four-Wheeler,SUV,Hyundai,Exter,Petrol,South,Telangana,3,0.0166,0.1277,0.23,1,2,2,0,True,2,Out of Stock
+2025-12-31,VEH0062,Tata Motors Tiago EV,Four-Wheeler,Electric Car,Tata Motors,Tiago EV,Electric,North,Delhi,2,0.011,0.1045,0.15,1,2,2,0,True,2,Out of Stock
+2025-12-31,VEH0003,Hero Passion Pro,Two-Wheeler,Motorcycle,Hero,Passion Pro,Petrol,South,Telangana,13,0.0718,0.4705,1.01,3,5,7,1,True,6,Reorder Suggested
+2025-12-31,VEH0026,Suzuki Burgman Street,Two-Wheeler,Scooter,Suzuki,Burgman Street,Petrol,North,Uttar Pradesh,13,0.0718,0.4338,1.01,3,5,7,1,True,6,Reorder Suggested
+2025-12-31,VEH0023,TVS Jupiter,Two-Wheeler,Scooter,TVS,Jupiter,Petrol,West,Maharashtra,18,0.0994,0.4473,1.39,3,5,8,2,True,6,Reorder Suggested
+2025-12-31,VEH0019,Hero Destini 125,Two-Wheeler,Scooter,Hero,Destini 125,Petrol,South,Tamil Nadu,12,0.0663,0.3581,0.93,3,4,6,1,True,5,Reorder Suggested
+2025-12-31,VEH0023,TVS Jupiter,Two-Wheeler,Scooter,TVS,Jupiter,Petrol,West,Gujarat,10,0.0552,0.3278,0.77,3,4,6,1,True,5,Reorder Suggested
+2025-12-31,VEH0020,Honda Activa 6G,Two-Wheeler,Scooter,Honda,Activa 6G,Petrol,Central,Madhya Pradesh,9,0.0497,0.2415,0.7,2,3,5,1,True,4,Reorder Suggested
+2025-12-31,VEH0014,Royal Enfield Classic 350,Two-Wheeler,Motorcycle,Royal Enfield,Classic 350,Petrol,West,Rajasthan,11,0.0608,0.4226,0.85,3,4,6,2,True,4,Reorder Suggested
+2025-12-31,VEH0023,TVS Jupiter,Two-Wheeler,Scooter,TVS,Jupiter,Petrol,West,Rajasthan,10,0.0552,0.4034,0.77,3,4,6,2,True,4,Reorder Suggested
+2025-12-31,VEH0032,Ola Electric S1 Air,Two-Wheeler,Electric Scooter,Ola Electric,S1 Air,Electric,East,Bihar,13,0.0718,0.333,1.01,3,5,7,3,True,4,Reorder Suggested
+2025-12-31,VEH0005,Honda Shine,Two-Wheeler,Motorcycle,Honda,Shine,Petrol,West,Gujarat,5,0.0276,0.3052,0.39,2,3,4,1,True,3,Reorder Suggested
+2025-12-31,VEH0009,TVS Apache RTR 160 4V,Two-Wheeler,Motorcycle,TVS,Apache RTR 160 4V,Petrol,North,Haryana,5,0.0276,0.245,0.39,2,3,4,1,True,3,Reorder Suggested
+2025-12-31,VEH0010,Bajaj CT100,Two-Wheeler,Motorcycle,Bajaj,CT100,Petrol,South,Tamil Nadu,6,0.0331,0.3136,0.46,2,3,4,1,True,3,Reorder Suggested
+2025-12-31,VEH0013,Bajaj Platina,Two-Wheeler,Motorcycle,Bajaj,Platina,Petrol,East,Odisha,6,0.0331,0.2553,0.46,2,3,4,1,True,3,Reorder Suggested
+2025-12-31,VEH0015,Royal Enfield Meteor 350,Two-Wheeler,Motorcycle,Royal Enfield,Meteor 350,Petrol,South,Karnataka,5,0.0276,0.3052,0.39,2,3,4,1,True,3,Reorder Suggested
+2025-12-31,VEH0019,Hero Destini 125,Two-Wheeler,Scooter,Hero,Destini 125,Petrol,South,Andhra Pradesh,5,0.0276,0.3052,0.39,2,3,4,1,True,3,Reorder Suggested
+2025-12-31,VEH0020,Honda Activa 6G,Two-Wheeler,Scooter,Honda,Activa 6G,Petrol,West,Rajasthan,6,0.0331,0.2076,0.46,2,3,4,1,True,3,Reorder Suggested
+2025-12-31,VEH0027,Revolt RV400,Two-Wheeler,Electric Motorcycle,Revolt,RV400,Electric,South,Telangana,7,0.0387,0.2196,0.54,2,3,4,1,True,3,Reorder Suggested
+2025-12-31,VEH0034,Hero Vida V1,Two-Wheeler,Electric Scooter,Hero,Vida V1,Electric,West,Rajasthan,6,0.0331,0.2076,0.46,2,3,4,1,True,3,Reorder Suggested
+2025-12-31,VEH0037,Maruti Suzuki Baleno,Four-Wheeler,Hatchback,Maruti Suzuki,Baleno,Petrol,West,Gujarat,5,0.0276,0.245,0.39,2,3,4,1,True,3,Reorder Suggested
+2025-12-31,VEH0039,Hyundai i20,Four-Wheeler,Hatchback,Hyundai,i20,Petrol,West,Gujarat,6,0.0331,0.179,0.46,2,3,4,1,True,3,Reorder Suggested
+2025-12-31,VEH0051,Hyundai Exter,Four-Wheeler,SUV,Hyundai,Exter,Petrol,West,Rajasthan,5,0.0276,0.1947,0.39,2,3,4,1,True,3,Reorder Suggested
+2025-12-31,VEH0058,Mahindra Scorpio-N,Four-Wheeler,SUV,Mahindra,Scorpio-N,Diesel,North,Haryana,8,0.0442,0.2746,0.62,2,3,4,1,True,3,Reorder Suggested
+2025-12-31,VEH0009,TVS Apache RTR 160 4V,Two-Wheeler,Motorcycle,TVS,Apache RTR 160 4V,Petrol,East,West Bengal,8,0.0442,0.3764,0.62,3,4,5,2,True,3,Reorder Suggested
+2025-12-31,VEH0029,Ather 450X,Two-Wheeler,Electric Scooter,Ather,450X,Electric,South,Telangana,9,0.0497,0.3202,0.7,2,3,5,2,True,3,Reorder Suggested
+2025-12-31,VEH0031,Ola Electric S1 Pro,Two-Wheeler,Electric Scooter,Ola Electric,S1 Pro,Electric,South,Karnataka,12,0.0663,0.3581,0.93,3,4,6,3,True,3,Reorder Suggested
+2025-12-31,VEH0003,Hero Passion Pro,Two-Wheeler,Motorcycle,Hero,Passion Pro,Petrol,North,Haryana,4,0.0221,0.1807,0.31,2,3,3,1,True,2,Reorder Suggested
+2025-12-31,VEH0003,Hero Passion Pro,Two-Wheeler,Motorcycle,Hero,Passion Pro,Petrol,Central,Madhya Pradesh,4,0.0221,0.2965,0.31,2,3,3,1,True,2,Reorder Suggested
+2025-12-31,VEH0015,Royal Enfield Meteor 350,Two-Wheeler,Motorcycle,Royal Enfield,Meteor 350,Petrol,South,Telangana,4,0.0221,0.234,0.31,2,3,3,1,True,2,Reorder Suggested
+2025-12-31,VEH0016,Royal Enfield Hunter 350,Two-Wheeler,Motorcycle,Royal Enfield,Hunter 350,Petrol,West,Maharashtra,4,0.0221,0.1807,0.31,2,3,3,1,True,2,Reorder Suggested
+2025-12-31,VEH0024,TVS NTorq 125,Two-Wheeler,Scooter,TVS,NTorq 125,Petrol,South,Telangana,4,0.0221,0.1807,0.31,2,3,3,1,True,2,Reorder Suggested
+2025-12-31,VEH0024,TVS NTorq 125,Two-Wheeler,Scooter,TVS,NTorq 125,Petrol,North,Uttar Pradesh,4,0.0221,0.1807,0.31,2,3,3,1,True,2,Reorder Suggested
+2025-12-31,VEH0058,Mahindra Scorpio-N,Four-Wheeler,SUV,Mahindra,Scorpio-N,Diesel,South,Kerala,3,0.0166,0.1654,0.23,2,3,3,1,True,2,Reorder Suggested
+2025-12-31,VEH0062,Tata Motors Tiago EV,Four-Wheeler,Electric Car,Tata Motors,Tiago EV,Electric,South,Kerala,4,0.0221,0.234,0.31,2,3,3,1,True,2,Reorder Suggested
+2025-12-31,VEH0065,Maruti Suzuki e Vitara,Four-Wheeler,Electric Car,Maruti Suzuki,e Vitara,Electric,North,Delhi,4,0.0221,0.2091,0.31,2,3,3,1,True,2,Reorder Suggested
+2025-12-31,VEH0001,Hero Splendor Plus,Two-Wheeler,Motorcycle,Hero,Splendor Plus,Petrol,North,Delhi,5,0.0276,0.1947,0.39,2,3,4,2,True,2,Reorder Suggested
+2025-12-31,VEH0019,Hero Destini 125,Two-Wheeler,Scooter,Hero,Destini 125,Petrol,West,Gujarat,6,0.0331,0.2553,0.46,2,3,4,2,True,2,Reorder Suggested
+2025-12-31,VEH0026,Suzuki Burgman Street,Two-Wheeler,Scooter,Suzuki,Burgman Street,Petrol,North,Haryana,5,0.0276,0.3052,0.39,2,3,4,2,True,2,Reorder Suggested
+2025-12-31,VEH0026,Suzuki Burgman Street,Two-Wheeler,Scooter,Suzuki,Burgman Street,Petrol,West,Rajasthan,5,0.0276,0.1947,0.39,2,3,4,2,True,2,Reorder Suggested
+2025-12-31,VEH0029,Ather 450X,Two-Wheeler,Electric Scooter,Ather,450X,Electric,South,Karnataka,7,0.0387,0.1928,0.54,2,3,4,2,True,2,Reorder Suggested
+2025-12-31,VEH0049,Hyundai Creta,Four-Wheeler,SUV,Hyundai,Creta,Diesel,West,Gujarat,6,0.0331,0.2327,0.46,2,3,4,2,True,2,Reorder Suggested
+2025-12-31,VEH0005,Honda Shine,Two-Wheeler,Motorcycle,Honda,Shine,Petrol,North,Haryana,4,0.0221,0.147,0.31,1,2,2,1,True,1,Reorder Suggested
+2025-12-31,VEH0008,TVS Raider,Two-Wheeler,Motorcycle,TVS,Raider,Petrol,North,Uttar Pradesh,2,0.011,0.1045,0.15,1,2,2,1,True,1,Reorder Suggested
+2025-12-31,VEH0010,Bajaj CT100,Two-Wheeler,Motorcycle,Bajaj,CT100,Petrol,Central,Madhya Pradesh,2,0.011,0.1482,0.15,1,2,2,1,True,1,Reorder Suggested
+2025-12-31,VEH0013,Bajaj Platina,Two-Wheeler,Motorcycle,Bajaj,Platina,Petrol,East,Bihar,2,0.011,0.1045,0.15,1,2,2,1,True,1,Reorder Suggested
+2025-12-31,VEH0015,Royal Enfield Meteor 350,Two-Wheeler,Motorcycle,Royal Enfield,Meteor 350,Petrol,North,Haryana,1,0.0055,0.0741,0.08,1,2,2,1,True,1,Reorder Suggested
+2025-12-31,VEH0016,Royal Enfield Hunter 350,Two-Wheeler,Motorcycle,Royal Enfield,Hunter 350,Petrol,Central,Madhya Pradesh,2,0.011,0.1045,0.15,1,2,2,1,True,1,Reorder Suggested
+2025-12-31,VEH0018,Suzuki Gixxer,Two-Wheeler,Motorcycle,Suzuki,Gixxer,Petrol,East,West Bengal,1,0.0055,0.0741,0.08,1,2,2,1,True,1,Reorder Suggested
+2025-12-31,VEH0027,Revolt RV400,Two-Wheeler,Electric Motorcycle,Revolt,RV400,Electric,South,Andhra Pradesh,2,0.011,0.1045,0.15,1,2,2,1,True,1,Reorder Suggested
+2025-12-31,VEH0035,Maruti Suzuki Swift,Four-Wheeler,Hatchback,Maruti Suzuki,Swift,Petrol,West,Rajasthan,1,0.0055,0.0741,0.08,1,2,2,1,True,1,Reorder Suggested
+2025-12-31,VEH0036,Maruti Suzuki Wagon R,Four-Wheeler,Hatchback,Maruti Suzuki,Wagon R,CNG,South,Karnataka,2,0.011,0.1045,0.15,1,2,2,1,True,1,Reorder Suggested
+2025-12-31,VEH0037,Maruti Suzuki Baleno,Four-Wheeler,Hatchback,Maruti Suzuki,Baleno,Petrol,East,Bihar,1,0.0055,0.0741,0.08,1,2,2,1,True,1,Reorder Suggested
+2025-12-31,VEH0038,Maruti Suzuki Alto K10,Four-Wheeler,Hatchback,Maruti Suzuki,Alto K10,Petrol,South,Andhra Pradesh,1,0.0055,0.0741,0.08,1,2,2,1,True,1,Reorder Suggested
+2025-12-31,VEH0040,Hyundai Grand i10 Nios,Four-Wheeler,Hatchback,Hyundai,Grand i10 Nios,Petrol,South,Karnataka,4,0.0221,0.147,0.31,1,2,2,1,True,1,Reorder Suggested
+2025-12-31,VEH0040,Hyundai Grand i10 Nios,Four-Wheeler,Hatchback,Hyundai,Grand i10 Nios,Petrol,West,Maharashtra,2,0.011,0.1045,0.15,1,2,2,1,True,1,Reorder Suggested
+2025-12-31,VEH0041,Tata Motors Tiago,Four-Wheeler,Hatchback,Tata Motors,Tiago,Petrol,West,Gujarat,1,0.0055,0.0741,0.08,1,2,2,1,True,1,Reorder Suggested
+2025-12-31,VEH0041,Tata Motors Tiago,Four-Wheeler,Hatchback,Tata Motors,Tiago,Petrol,East,Odisha,2,0.011,0.1045,0.15,1,2,2,1,True,1,Reorder Suggested
+2025-12-31,VEH0047,Maruti Suzuki Dzire,Four-Wheeler,Sedan,Maruti Suzuki,Dzire,Petrol,West,Gujarat,3,0.0166,0.1277,0.23,1,2,2,1,True,1,Reorder Suggested
+2025-12-31,VEH0048,Maruti Suzuki Brezza,Four-Wheeler,SUV,Maruti Suzuki,Brezza,Petrol,West,Rajasthan,3,0.0166,0.1277,0.23,1,2,2,1,True,1,Reorder Suggested
+2025-12-31,VEH0053,Tata Motors Punch,Four-Wheeler,SUV,Tata Motors,Punch,Petrol,South,Kerala,3,0.0166,0.1277,0.23,1,2,2,1,True,1,Reorder Suggested
+2025-12-31,VEH0059,Mahindra Thar,Four-Wheeler,SUV,Mahindra,Thar,Petrol,North,Delhi,3,0.0166,0.1277,0.23,1,2,2,1,True,1,Reorder Suggested
+2025-12-31,VEH0062,Tata Motors Tiago EV,Four-Wheeler,Electric Car,Tata Motors,Tiago EV,Electric,North,Uttar Pradesh,3,0.0166,0.1277,0.23,1,2,2,1,True,1,Reorder Suggested
+2025-12-31,VEH0064,Hyundai Kona Electric,Four-Wheeler,Electric Car,Hyundai,Kona Electric,Electric,Central,Madhya Pradesh,3,0.0166,0.1277,0.23,1,2,2,1,True,1,Reorder Suggested
+2025-12-31,VEH0001,Hero Splendor Plus,Two-Wheeler,Motorcycle,Hero,Splendor Plus,Petrol,North,Haryana,2,0.011,0.1045,0.15,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0003,Hero Passion Pro,Two-Wheeler,Motorcycle,Hero,Passion Pro,Petrol,South,Tamil Nadu,2,0.011,0.1045,0.15,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0003,Hero Passion Pro,Two-Wheeler,Motorcycle,Hero,Passion Pro,Petrol,East,West Bengal,1,0.0055,0.0741,0.08,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0004,Hero Xtreme 160R,Two-Wheeler,Motorcycle,Hero,Xtreme 160R,Petrol,North,Delhi,1,0.0055,0.0741,0.08,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0004,Hero Xtreme 160R,Two-Wheeler,Motorcycle,Hero,Xtreme 160R,Petrol,West,Gujarat,3,0.0166,0.1277,0.23,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0004,Hero Xtreme 160R,Two-Wheeler,Motorcycle,Hero,Xtreme 160R,Petrol,North,Uttar Pradesh,4,0.0221,0.147,0.31,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0004,Hero Xtreme 160R,Two-Wheeler,Motorcycle,Hero,Xtreme 160R,Petrol,East,West Bengal,1,0.0055,0.0741,0.08,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0006,Honda SP 125,Two-Wheeler,Motorcycle,Honda,SP 125,Petrol,East,Bihar,1,0.0055,0.0741,0.08,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0006,Honda SP 125,Two-Wheeler,Motorcycle,Honda,SP 125,Petrol,South,Tamil Nadu,3,0.0166,0.1277,0.23,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0007,Honda Unicorn,Two-Wheeler,Motorcycle,Honda,Unicorn,Petrol,South,Kerala,1,0.0055,0.0741,0.08,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0007,Honda Unicorn,Two-Wheeler,Motorcycle,Honda,Unicorn,Petrol,East,West Bengal,2,0.011,0.1045,0.15,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0008,TVS Raider,Two-Wheeler,Motorcycle,TVS,Raider,Petrol,West,Gujarat,2,0.011,0.1045,0.15,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0009,TVS Apache RTR 160 4V,Two-Wheeler,Motorcycle,TVS,Apache RTR 160 4V,Petrol,North,Uttar Pradesh,2,0.011,0.1045,0.15,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0010,Bajaj CT100,Two-Wheeler,Motorcycle,Bajaj,CT100,Petrol,South,Andhra Pradesh,2,0.011,0.1045,0.15,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0010,Bajaj CT100,Two-Wheeler,Motorcycle,Bajaj,CT100,Petrol,West,Gujarat,2,0.011,0.1045,0.15,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0010,Bajaj CT100,Two-Wheeler,Motorcycle,Bajaj,CT100,Petrol,East,Odisha,1,0.0055,0.0741,0.08,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0011,Bajaj Pulsar NS200,Two-Wheeler,Motorcycle,Bajaj,Pulsar NS200,Petrol,West,Rajasthan,1,0.0055,0.0741,0.08,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0011,Bajaj Pulsar NS200,Two-Wheeler,Motorcycle,Bajaj,Pulsar NS200,Petrol,South,Telangana,2,0.011,0.1045,0.15,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0011,Bajaj Pulsar NS200,Two-Wheeler,Motorcycle,Bajaj,Pulsar NS200,Petrol,North,Uttar Pradesh,1,0.0055,0.0741,0.08,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0012,Bajaj Pulsar RS200,Two-Wheeler,Motorcycle,Bajaj,Pulsar RS200,Petrol,South,Andhra Pradesh,1,0.0055,0.0741,0.08,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0012,Bajaj Pulsar RS200,Two-Wheeler,Motorcycle,Bajaj,Pulsar RS200,Petrol,North,Delhi,2,0.011,0.1482,0.15,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0012,Bajaj Pulsar RS200,Two-Wheeler,Motorcycle,Bajaj,Pulsar RS200,Petrol,Central,Madhya Pradesh,2,0.011,0.1045,0.15,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0012,Bajaj Pulsar RS200,Two-Wheeler,Motorcycle,Bajaj,Pulsar RS200,Petrol,West,Rajasthan,2,0.011,0.1045,0.15,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0012,Bajaj Pulsar RS200,Two-Wheeler,Motorcycle,Bajaj,Pulsar RS200,Petrol,South,Tamil Nadu,1,0.0055,0.0741,0.08,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0014,Royal Enfield Classic 350,Two-Wheeler,Motorcycle,Royal Enfield,Classic 350,Petrol,Central,Madhya Pradesh,4,0.0221,0.147,0.31,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0014,Royal Enfield Classic 350,Two-Wheeler,Motorcycle,Royal Enfield,Classic 350,Petrol,East,West Bengal,2,0.011,0.1045,0.15,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0015,Royal Enfield Meteor 350,Two-Wheeler,Motorcycle,Royal Enfield,Meteor 350,Petrol,East,Bihar,1,0.0055,0.0741,0.08,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0015,Royal Enfield Meteor 350,Two-Wheeler,Motorcycle,Royal Enfield,Meteor 350,Petrol,North,Delhi,3,0.0166,0.1277,0.23,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0016,Royal Enfield Hunter 350,Two-Wheeler,Motorcycle,Royal Enfield,Hunter 350,Petrol,East,Odisha,1,0.0055,0.0741,0.08,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0017,Royal Enfield Himalayan 450,Two-Wheeler,Motorcycle,Royal Enfield,Himalayan 450,Petrol,South,Karnataka,2,0.011,0.1045,0.15,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0018,Suzuki Gixxer,Two-Wheeler,Motorcycle,Suzuki,Gixxer,Petrol,North,Uttar Pradesh,1,0.0055,0.0741,0.08,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0019,Hero Destini 125,Two-Wheeler,Scooter,Hero,Destini 125,Petrol,East,Bihar,3,0.0166,0.1277,0.23,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0021,Honda Dio,Two-Wheeler,Scooter,Honda,Dio,Petrol,South,Andhra Pradesh,2,0.011,0.1045,0.15,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0021,Honda Dio,Two-Wheeler,Scooter,Honda,Dio,Petrol,South,Kerala,3,0.0166,0.1277,0.23,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0021,Honda Dio,Two-Wheeler,Scooter,Honda,Dio,Petrol,West,Maharashtra,3,0.0166,0.1277,0.23,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0021,Honda Dio,Two-Wheeler,Scooter,Honda,Dio,Petrol,South,Tamil Nadu,2,0.011,0.1045,0.15,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0025,Suzuki Access 125,Two-Wheeler,Scooter,Suzuki,Access 125,Petrol,North,Haryana,2,0.011,0.1045,0.15,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0025,Suzuki Access 125,Two-Wheeler,Scooter,Suzuki,Access 125,Petrol,East,Odisha,3,0.0166,0.1277,0.23,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0026,Suzuki Burgman Street,Two-Wheeler,Scooter,Suzuki,Burgman Street,Petrol,South,Andhra Pradesh,3,0.0166,0.1277,0.23,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0026,Suzuki Burgman Street,Two-Wheeler,Scooter,Suzuki,Burgman Street,Petrol,South,Karnataka,2,0.011,0.1045,0.15,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0026,Suzuki Burgman Street,Two-Wheeler,Scooter,Suzuki,Burgman Street,Petrol,South,Kerala,1,0.0055,0.0741,0.08,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0026,Suzuki Burgman Street,Two-Wheeler,Scooter,Suzuki,Burgman Street,Petrol,South,Telangana,3,0.0166,0.1277,0.23,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0027,Revolt RV400,Two-Wheeler,Electric Motorcycle,Revolt,RV400,Electric,North,Haryana,3,0.0166,0.1277,0.23,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0028,Oben Rorr,Two-Wheeler,Electric Motorcycle,Oben,Rorr,Electric,North,Delhi,3,0.0166,0.1277,0.23,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0028,Oben Rorr,Two-Wheeler,Electric Motorcycle,Oben,Rorr,Electric,South,Tamil Nadu,2,0.011,0.1045,0.15,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0029,Ather 450X,Two-Wheeler,Electric Scooter,Ather,450X,Electric,South,Kerala,1,0.0055,0.0741,0.08,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0029,Ather 450X,Two-Wheeler,Electric Scooter,Ather,450X,Electric,East,West Bengal,2,0.011,0.1045,0.15,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0030,Ather 450S,Two-Wheeler,Electric Scooter,Ather,450S,Electric,South,Kerala,2,0.011,0.1482,0.15,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0031,Ola Electric S1 Pro,Two-Wheeler,Electric Scooter,Ola Electric,S1 Pro,Electric,South,Kerala,3,0.0166,0.1277,0.23,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0033,TVS iQube,Two-Wheeler,Electric Scooter,TVS,iQube,Electric,North,Delhi,2,0.011,0.1045,0.15,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0035,Maruti Suzuki Swift,Four-Wheeler,Hatchback,Maruti Suzuki,Swift,Petrol,North,Delhi,4,0.0221,0.147,0.31,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0035,Maruti Suzuki Swift,Four-Wheeler,Hatchback,Maruti Suzuki,Swift,Petrol,North,Haryana,2,0.011,0.1045,0.15,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0035,Maruti Suzuki Swift,Four-Wheeler,Hatchback,Maruti Suzuki,Swift,Petrol,South,Kerala,1,0.0055,0.0741,0.08,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0035,Maruti Suzuki Swift,Four-Wheeler,Hatchback,Maruti Suzuki,Swift,Petrol,West,Maharashtra,4,0.0221,0.147,0.31,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0036,Maruti Suzuki Wagon R,Four-Wheeler,Hatchback,Maruti Suzuki,Wagon R,CNG,West,Gujarat,2,0.011,0.1045,0.15,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0037,Maruti Suzuki Baleno,Four-Wheeler,Hatchback,Maruti Suzuki,Baleno,Petrol,South,Andhra Pradesh,1,0.0055,0.0741,0.08,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0037,Maruti Suzuki Baleno,Four-Wheeler,Hatchback,Maruti Suzuki,Baleno,Petrol,South,Kerala,2,0.011,0.1045,0.15,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0037,Maruti Suzuki Baleno,Four-Wheeler,Hatchback,Maruti Suzuki,Baleno,Petrol,Central,Madhya Pradesh,3,0.0166,0.1277,0.23,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0037,Maruti Suzuki Baleno,Four-Wheeler,Hatchback,Maruti Suzuki,Baleno,Petrol,East,Odisha,1,0.0055,0.0741,0.08,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0037,Maruti Suzuki Baleno,Four-Wheeler,Hatchback,Maruti Suzuki,Baleno,Petrol,South,Telangana,2,0.011,0.1045,0.15,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0037,Maruti Suzuki Baleno,Four-Wheeler,Hatchback,Maruti Suzuki,Baleno,Petrol,East,West Bengal,1,0.0055,0.0741,0.08,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0038,Maruti Suzuki Alto K10,Four-Wheeler,Hatchback,Maruti Suzuki,Alto K10,Petrol,South,Kerala,2,0.011,0.1045,0.15,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0038,Maruti Suzuki Alto K10,Four-Wheeler,Hatchback,Maruti Suzuki,Alto K10,Petrol,East,West Bengal,4,0.0221,0.147,0.31,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0039,Hyundai i20,Four-Wheeler,Hatchback,Hyundai,i20,Petrol,North,Delhi,2,0.011,0.1045,0.15,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0039,Hyundai i20,Four-Wheeler,Hatchback,Hyundai,i20,Petrol,South,Kerala,1,0.0055,0.0741,0.08,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0039,Hyundai i20,Four-Wheeler,Hatchback,Hyundai,i20,Petrol,West,Rajasthan,1,0.0055,0.0741,0.08,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0039,Hyundai i20,Four-Wheeler,Hatchback,Hyundai,i20,Petrol,South,Tamil Nadu,4,0.0221,0.147,0.31,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0039,Hyundai i20,Four-Wheeler,Hatchback,Hyundai,i20,Petrol,South,Telangana,2,0.011,0.1482,0.15,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0040,Hyundai Grand i10 Nios,Four-Wheeler,Hatchback,Hyundai,Grand i10 Nios,Petrol,East,Odisha,1,0.0055,0.0741,0.08,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0040,Hyundai Grand i10 Nios,Four-Wheeler,Hatchback,Hyundai,Grand i10 Nios,Petrol,East,West Bengal,1,0.0055,0.0741,0.08,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0041,Tata Motors Tiago,Four-Wheeler,Hatchback,Tata Motors,Tiago,Petrol,South,Kerala,2,0.011,0.1045,0.15,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0042,Tata Motors Altroz,Four-Wheeler,Hatchback,Tata Motors,Altroz,Petrol,East,Bihar,4,0.0221,0.147,0.31,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0042,Tata Motors Altroz,Four-Wheeler,Hatchback,Tata Motors,Altroz,Petrol,North,Haryana,1,0.0055,0.0741,0.08,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0042,Tata Motors Altroz,Four-Wheeler,Hatchback,Tata Motors,Altroz,Petrol,East,Odisha,1,0.0055,0.0741,0.08,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0042,Tata Motors Altroz,Four-Wheeler,Hatchback,Tata Motors,Altroz,Petrol,West,Rajasthan,2,0.011,0.1045,0.15,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0042,Tata Motors Altroz,Four-Wheeler,Hatchback,Tata Motors,Altroz,Petrol,South,Tamil Nadu,3,0.0166,0.1277,0.23,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0043,Toyota Glanza,Four-Wheeler,Hatchback,Toyota,Glanza,Petrol,East,Bihar,2,0.011,0.1482,0.15,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0043,Toyota Glanza,Four-Wheeler,Hatchback,Toyota,Glanza,Petrol,North,Haryana,2,0.011,0.1045,0.15,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0043,Toyota Glanza,Four-Wheeler,Hatchback,Toyota,Glanza,Petrol,West,Maharashtra,4,0.0221,0.147,0.31,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0043,Toyota Glanza,Four-Wheeler,Hatchback,Toyota,Glanza,Petrol,West,Rajasthan,2,0.011,0.1045,0.15,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0043,Toyota Glanza,Four-Wheeler,Hatchback,Toyota,Glanza,Petrol,East,West Bengal,2,0.011,0.1045,0.15,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0044,Hyundai Verna,Four-Wheeler,Sedan,Hyundai,Verna,Petrol,South,Karnataka,1,0.0055,0.0741,0.08,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0044,Hyundai Verna,Four-Wheeler,Sedan,Hyundai,Verna,Petrol,Central,Madhya Pradesh,1,0.0055,0.0741,0.08,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0044,Hyundai Verna,Four-Wheeler,Sedan,Hyundai,Verna,Petrol,West,Maharashtra,3,0.0166,0.1277,0.23,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0045,Honda City,Four-Wheeler,Sedan,Honda,City,Petrol,South,Andhra Pradesh,3,0.0166,0.1277,0.23,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0045,Honda City,Four-Wheeler,Sedan,Honda,City,Petrol,West,Gujarat,1,0.0055,0.0741,0.08,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0045,Honda City,Four-Wheeler,Sedan,Honda,City,Petrol,South,Kerala,3,0.0166,0.1277,0.23,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0045,Honda City,Four-Wheeler,Sedan,Honda,City,Petrol,Central,Madhya Pradesh,2,0.011,0.1045,0.15,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0045,Honda City,Four-Wheeler,Sedan,Honda,City,Petrol,East,Odisha,1,0.0055,0.0741,0.08,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0045,Honda City,Four-Wheeler,Sedan,Honda,City,Petrol,East,West Bengal,1,0.0055,0.0741,0.08,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0046,Tata Motors Tigor,Four-Wheeler,Sedan,Tata Motors,Tigor,Petrol,West,Maharashtra,4,0.0221,0.147,0.31,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0046,Tata Motors Tigor,Four-Wheeler,Sedan,Tata Motors,Tigor,Petrol,South,Tamil Nadu,3,0.0166,0.1277,0.23,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0046,Tata Motors Tigor,Four-Wheeler,Sedan,Tata Motors,Tigor,Petrol,North,Uttar Pradesh,3,0.0166,0.1277,0.23,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0047,Maruti Suzuki Dzire,Four-Wheeler,Sedan,Maruti Suzuki,Dzire,Petrol,South,Tamil Nadu,2,0.011,0.1045,0.15,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0047,Maruti Suzuki Dzire,Four-Wheeler,Sedan,Maruti Suzuki,Dzire,Petrol,East,West Bengal,1,0.0055,0.0741,0.08,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0048,Maruti Suzuki Brezza,Four-Wheeler,SUV,Maruti Suzuki,Brezza,Petrol,Central,Madhya Pradesh,1,0.0055,0.0741,0.08,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0048,Maruti Suzuki Brezza,Four-Wheeler,SUV,Maruti Suzuki,Brezza,Petrol,East,Odisha,1,0.0055,0.0741,0.08,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0048,Maruti Suzuki Brezza,Four-Wheeler,SUV,Maruti Suzuki,Brezza,Petrol,North,Uttar Pradesh,4,0.0221,0.147,0.31,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0049,Hyundai Creta,Four-Wheeler,SUV,Hyundai,Creta,Diesel,East,Bihar,1,0.0055,0.0741,0.08,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0049,Hyundai Creta,Four-Wheeler,SUV,Hyundai,Creta,Diesel,East,West Bengal,1,0.0055,0.0741,0.08,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0050,Hyundai Venue,Four-Wheeler,SUV,Hyundai,Venue,Petrol,South,Andhra Pradesh,2,0.011,0.1045,0.15,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0050,Hyundai Venue,Four-Wheeler,SUV,Hyundai,Venue,Petrol,West,Rajasthan,2,0.011,0.1045,0.15,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0051,Hyundai Exter,Four-Wheeler,SUV,Hyundai,Exter,Petrol,South,Andhra Pradesh,1,0.0055,0.0741,0.08,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0051,Hyundai Exter,Four-Wheeler,SUV,Hyundai,Exter,Petrol,South,Karnataka,2,0.011,0.1045,0.15,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0052,Tata Motors Nexon,Four-Wheeler,SUV,Tata Motors,Nexon,Petrol,South,Andhra Pradesh,2,0.011,0.1045,0.15,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0052,Tata Motors Nexon,Four-Wheeler,SUV,Tata Motors,Nexon,Petrol,West,Gujarat,4,0.0221,0.147,0.31,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0052,Tata Motors Nexon,Four-Wheeler,SUV,Tata Motors,Nexon,Petrol,West,Rajasthan,1,0.0055,0.0741,0.08,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0053,Tata Motors Punch,Four-Wheeler,SUV,Tata Motors,Punch,Petrol,East,Bihar,2,0.011,0.1045,0.15,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0053,Tata Motors Punch,Four-Wheeler,SUV,Tata Motors,Punch,Petrol,West,Gujarat,3,0.0166,0.1277,0.23,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0053,Tata Motors Punch,Four-Wheeler,SUV,Tata Motors,Punch,Petrol,West,Rajasthan,2,0.011,0.1045,0.15,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0054,Tata Motors Harrier,Four-Wheeler,SUV,Tata Motors,Harrier,Diesel,East,Bihar,2,0.011,0.1045,0.15,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0054,Tata Motors Harrier,Four-Wheeler,SUV,Tata Motors,Harrier,Diesel,North,Delhi,4,0.0221,0.147,0.31,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0054,Tata Motors Harrier,Four-Wheeler,SUV,Tata Motors,Harrier,Diesel,South,Karnataka,4,0.0221,0.147,0.31,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0054,Tata Motors Harrier,Four-Wheeler,SUV,Tata Motors,Harrier,Diesel,South,Tamil Nadu,1,0.0055,0.0741,0.08,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0054,Tata Motors Harrier,Four-Wheeler,SUV,Tata Motors,Harrier,Diesel,East,West Bengal,2,0.011,0.1045,0.15,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0055,Tata Motors Safari,Four-Wheeler,SUV,Tata Motors,Safari,Diesel,South,Andhra Pradesh,3,0.0166,0.1277,0.23,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0055,Tata Motors Safari,Four-Wheeler,SUV,Tata Motors,Safari,Diesel,East,Odisha,2,0.011,0.1045,0.15,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0055,Tata Motors Safari,Four-Wheeler,SUV,Tata Motors,Safari,Diesel,West,Rajasthan,1,0.0055,0.0741,0.08,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0055,Tata Motors Safari,Four-Wheeler,SUV,Tata Motors,Safari,Diesel,South,Telangana,2,0.011,0.1045,0.15,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0057,Mahindra XUV300,Four-Wheeler,SUV,Mahindra,XUV300,Diesel,North,Delhi,3,0.0166,0.1277,0.23,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0057,Mahindra XUV300,Four-Wheeler,SUV,Mahindra,XUV300,Diesel,Central,Madhya Pradesh,4,0.0221,0.147,0.31,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0057,Mahindra XUV300,Four-Wheeler,SUV,Mahindra,XUV300,Diesel,West,Rajasthan,3,0.0166,0.1277,0.23,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0058,Mahindra Scorpio-N,Four-Wheeler,SUV,Mahindra,Scorpio-N,Diesel,East,Bihar,1,0.0055,0.0741,0.08,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0058,Mahindra Scorpio-N,Four-Wheeler,SUV,Mahindra,Scorpio-N,Diesel,North,Delhi,1,0.0055,0.0741,0.08,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0059,Mahindra Thar,Four-Wheeler,SUV,Mahindra,Thar,Petrol,South,Andhra Pradesh,1,0.0055,0.0741,0.08,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0059,Mahindra Thar,Four-Wheeler,SUV,Mahindra,Thar,Petrol,North,Uttar Pradesh,4,0.0221,0.147,0.31,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0060,Toyota Fortuner,Four-Wheeler,SUV,Toyota,Fortuner,Diesel,East,Bihar,3,0.0166,0.1277,0.23,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0060,Toyota Fortuner,Four-Wheeler,SUV,Toyota,Fortuner,Diesel,West,Gujarat,2,0.011,0.1045,0.15,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0060,Toyota Fortuner,Four-Wheeler,SUV,Toyota,Fortuner,Diesel,South,Karnataka,4,0.0221,0.147,0.31,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0060,Toyota Fortuner,Four-Wheeler,SUV,Toyota,Fortuner,Diesel,South,Telangana,1,0.0055,0.0741,0.08,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0060,Toyota Fortuner,Four-Wheeler,SUV,Toyota,Fortuner,Diesel,North,Uttar Pradesh,2,0.011,0.1045,0.15,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0061,Tata Motors Nexon EV,Four-Wheeler,Electric Car,Tata Motors,Nexon EV,Electric,South,Andhra Pradesh,4,0.0221,0.147,0.31,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0061,Tata Motors Nexon EV,Four-Wheeler,Electric Car,Tata Motors,Nexon EV,Electric,East,West Bengal,1,0.0055,0.0741,0.08,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0062,Tata Motors Tiago EV,Four-Wheeler,Electric Car,Tata Motors,Tiago EV,Electric,South,Andhra Pradesh,2,0.011,0.1045,0.15,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0062,Tata Motors Tiago EV,Four-Wheeler,Electric Car,Tata Motors,Tiago EV,Electric,North,Haryana,3,0.0166,0.1277,0.23,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0062,Tata Motors Tiago EV,Four-Wheeler,Electric Car,Tata Motors,Tiago EV,Electric,Central,Madhya Pradesh,2,0.011,0.1045,0.15,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0062,Tata Motors Tiago EV,Four-Wheeler,Electric Car,Tata Motors,Tiago EV,Electric,West,Rajasthan,1,0.0055,0.0741,0.08,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0062,Tata Motors Tiago EV,Four-Wheeler,Electric Car,Tata Motors,Tiago EV,Electric,South,Telangana,4,0.0221,0.147,0.31,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0063,Mahindra XUV400 EV,Four-Wheeler,Electric Car,Mahindra,XUV400 EV,Electric,North,Delhi,1,0.0055,0.0741,0.08,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0063,Mahindra XUV400 EV,Four-Wheeler,Electric Car,Mahindra,XUV400 EV,Electric,North,Haryana,2,0.011,0.1045,0.15,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0063,Mahindra XUV400 EV,Four-Wheeler,Electric Car,Mahindra,XUV400 EV,Electric,West,Rajasthan,1,0.0055,0.0741,0.08,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0064,Hyundai Kona Electric,Four-Wheeler,Electric Car,Hyundai,Kona Electric,Electric,North,Delhi,2,0.011,0.1045,0.15,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0064,Hyundai Kona Electric,Four-Wheeler,Electric Car,Hyundai,Kona Electric,Electric,North,Haryana,3,0.0166,0.1277,0.23,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0064,Hyundai Kona Electric,Four-Wheeler,Electric Car,Hyundai,Kona Electric,Electric,South,Tamil Nadu,2,0.011,0.1045,0.15,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0064,Hyundai Kona Electric,Four-Wheeler,Electric Car,Hyundai,Kona Electric,Electric,South,Telangana,4,0.0221,0.147,0.31,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0065,Maruti Suzuki e Vitara,Four-Wheeler,Electric Car,Maruti Suzuki,e Vitara,Electric,South,Andhra Pradesh,3,0.0166,0.1277,0.23,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0065,Maruti Suzuki e Vitara,Four-Wheeler,Electric Car,Maruti Suzuki,e Vitara,Electric,South,Tamil Nadu,3,0.0166,0.1277,0.23,1,2,2,2,True,0,Reorder Suggested
+2025-12-31,VEH0002,Hero HF Deluxe,Two-Wheeler,Motorcycle,Hero,HF Deluxe,Petrol,West,Rajasthan,4,0.0221,0.1807,0.31,2,3,3,3,True,0,Reorder Suggested
+2025-12-31,VEH0004,Hero Xtreme 160R,Two-Wheeler,Motorcycle,Hero,Xtreme 160R,Petrol,South,Andhra Pradesh,4,0.0221,0.234,0.31,2,3,3,3,True,0,Reorder Suggested
+2025-12-31,VEH0004,Hero Xtreme 160R,Two-Wheeler,Motorcycle,Hero,Xtreme 160R,Petrol,East,Odisha,3,0.0166,0.1654,0.23,2,3,3,3,True,0,Reorder Suggested
+2025-12-31,VEH0006,Honda SP 125,Two-Wheeler,Motorcycle,Honda,SP 125,Petrol,South,Andhra Pradesh,4,0.0221,0.1807,0.31,2,3,3,3,True,0,Reorder Suggested
+2025-12-31,VEH0006,Honda SP 125,Two-Wheeler,Motorcycle,Honda,SP 125,Petrol,North,Haryana,4,0.0221,0.234,0.31,2,3,3,3,True,0,Reorder Suggested
+2025-12-31,VEH0007,Honda Unicorn,Two-Wheeler,Motorcycle,Honda,Unicorn,Petrol,South,Tamil Nadu,4,0.0221,0.1807,0.31,2,3,3,3,True,0,Reorder Suggested
+2025-12-31,VEH0008,TVS Raider,Two-Wheeler,Motorcycle,TVS,Raider,Petrol,West,Maharashtra,3,0.0166,0.1654,0.23,2,3,3,3,True,0,Reorder Suggested
+2025-12-31,VEH0010,Bajaj CT100,Two-Wheeler,Motorcycle,Bajaj,CT100,Petrol,South,Telangana,3,0.0166,0.1654,0.23,2,3,3,3,True,0,Reorder Suggested
+2025-12-31,VEH0013,Bajaj Platina,Two-Wheeler,Motorcycle,Bajaj,Platina,Petrol,South,Andhra Pradesh,3,0.0166,0.1654,0.23,2,3,3,3,True,0,Reorder Suggested
+2025-12-31,VEH0016,Royal Enfield Hunter 350,Two-Wheeler,Motorcycle,Royal Enfield,Hunter 350,Petrol,South,Karnataka,4,0.0221,0.1807,0.31,2,3,3,3,True,0,Reorder Suggested
+2025-12-31,VEH0017,Royal Enfield Himalayan 450,Two-Wheeler,Motorcycle,Royal Enfield,Himalayan 450,Petrol,West,Gujarat,3,0.0166,0.2224,0.23,2,3,3,3,True,0,Reorder Suggested
+2025-12-31,VEH0017,Royal Enfield Himalayan 450,Two-Wheeler,Motorcycle,Royal Enfield,Himalayan 450,Petrol,West,Rajasthan,4,0.0221,0.2091,0.31,2,3,3,3,True,0,Reorder Suggested
+2025-12-31,VEH0019,Hero Destini 125,Two-Wheeler,Scooter,Hero,Destini 125,Petrol,South,Kerala,3,0.0166,0.2224,0.23,2,3,3,3,True,0,Reorder Suggested
+2025-12-31,VEH0026,Suzuki Burgman Street,Two-Wheeler,Scooter,Suzuki,Burgman Street,Petrol,West,Maharashtra,4,0.0221,0.234,0.31,2,3,3,3,True,0,Reorder Suggested
+2025-12-31,VEH0029,Ather 450X,Two-Wheeler,Electric Scooter,Ather,450X,Electric,North,Haryana,3,0.0166,0.1654,0.23,2,3,3,3,True,0,Reorder Suggested
+2025-12-31,VEH0029,Ather 450X,Two-Wheeler,Electric Scooter,Ather,450X,Electric,East,Odisha,4,0.0221,0.234,0.31,2,3,3,3,True,0,Reorder Suggested
+2025-12-31,VEH0030,Ather 450S,Two-Wheeler,Electric Scooter,Ather,450S,Electric,North,Haryana,4,0.0221,0.1807,0.31,2,3,3,3,True,0,Reorder Suggested
+2025-12-31,VEH0032,Ola Electric S1 Air,Two-Wheeler,Electric Scooter,Ola Electric,S1 Air,Electric,South,Karnataka,3,0.0166,0.2224,0.23,2,3,3,3,True,0,Reorder Suggested
+2025-12-31,VEH0033,TVS iQube,Two-Wheeler,Electric Scooter,TVS,iQube,Electric,East,West Bengal,3,0.0166,0.2224,0.23,2,3,3,3,True,0,Reorder Suggested
+2025-12-31,VEH0034,Hero Vida V1,Two-Wheeler,Electric Scooter,Hero,Vida V1,Electric,South,Andhra Pradesh,3,0.0166,0.1654,0.23,2,3,3,3,True,0,Reorder Suggested
+2025-12-31,VEH0036,Maruti Suzuki Wagon R,Four-Wheeler,Hatchback,Maruti Suzuki,Wagon R,CNG,East,West Bengal,4,0.0221,0.2091,0.31,2,3,3,3,True,0,Reorder Suggested
+2025-12-31,VEH0038,Maruti Suzuki Alto K10,Four-Wheeler,Hatchback,Maruti Suzuki,Alto K10,Petrol,North,Haryana,3,0.0166,0.2224,0.23,2,3,3,3,True,0,Reorder Suggested
+2025-12-31,VEH0041,Tata Motors Tiago,Four-Wheeler,Hatchback,Tata Motors,Tiago,Petrol,North,Uttar Pradesh,3,0.0166,0.1654,0.23,2,3,3,3,True,0,Reorder Suggested
+2025-12-31,VEH0042,Tata Motors Altroz,Four-Wheeler,Hatchback,Tata Motors,Altroz,Petrol,North,Delhi,3,0.0166,0.1654,0.23,2,3,3,3,True,0,Reorder Suggested
+2025-12-31,VEH0044,Hyundai Verna,Four-Wheeler,Sedan,Hyundai,Verna,Petrol,South,Tamil Nadu,3,0.0166,0.1654,0.23,2,3,3,3,True,0,Reorder Suggested
+2025-12-31,VEH0048,Maruti Suzuki Brezza,Four-Wheeler,SUV,Maruti Suzuki,Brezza,Petrol,South,Kerala,3,0.0166,0.1654,0.23,2,3,3,3,True,0,Reorder Suggested
+2025-12-31,VEH0051,Hyundai Exter,Four-Wheeler,SUV,Hyundai,Exter,Petrol,Central,Madhya Pradesh,3,0.0166,0.1654,0.23,2,3,3,3,True,0,Reorder Suggested
+2025-12-31,VEH0055,Tata Motors Safari,Four-Wheeler,SUV,Tata Motors,Safari,Diesel,South,Karnataka,4,0.0221,0.1807,0.31,2,3,3,3,True,0,Reorder Suggested
+2025-12-31,VEH0063,Mahindra XUV400 EV,Four-Wheeler,Electric Car,Mahindra,XUV400 EV,Electric,West,Maharashtra,4,0.0221,0.1807,0.31,2,3,3,3,True,0,Reorder Suggested
+2025-12-31,VEH0063,Mahindra XUV400 EV,Four-Wheeler,Electric Car,Mahindra,XUV400 EV,Electric,East,Odisha,3,0.0166,0.1654,0.23,2,3,3,3,True,0,Reorder Suggested
+2025-12-31,VEH0065,Maruti Suzuki e Vitara,Four-Wheeler,Electric Car,Maruti Suzuki,e Vitara,Electric,North,Haryana,4,0.0221,0.1807,0.31,2,3,3,3,True,0,Reorder Suggested

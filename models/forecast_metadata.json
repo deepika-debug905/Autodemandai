@@ -1,0 +1,83 @@
+{
+  "target": "monthly_units_sold",
+  "frequency": "MS",
+  "best_model": "Linear Regression",
+  "test_months": 12,
+  "forecast_months": 6,
+  "feature_columns": [
+    "months_since_start",
+    "year",
+    "month",
+    "quarter",
+    "month_sin",
+    "month_cos",
+    "days_in_month"
+  ],
+  "trained_through": "2025-12-01",
+  "test_metrics": [
+    {
+      "Model": "Seasonal Naive",
+      "MAE": 109.0,
+      "RMSE": 124.1692,
+      "MAPE": 15.0178,
+      "Zero_Actual_Months": 0,
+      "Nonzero_Actual_Months": 12
+    },
+    {
+      "Model": "Linear Regression",
+      "MAE": 70.1667,
+      "RMSE": 91.9656,
+      "MAPE": 8.9564,
+      "Zero_Actual_Months": 0,
+      "Nonzero_Actual_Months": 12
+    },
+    {
+      "Model": "Random Forest",
+      "MAE": 118.4167,
+      "RMSE": 134.129,
+      "MAPE": 16.1531,
+      "Zero_Actual_Months": 0,
+      "Nonzero_Actual_Months": 12
+    }
+  ],
+  "future_predictions": [
+    {
+      "Period": "2026-01",
+      "Month_Start": "2026-01-01 00:00:00",
+      "Predicted_Units": 749,
+      "Model": "Linear Regression"
+    },
+    {
+      "Period": "2026-02",
+      "Month_Start": "2026-02-01 00:00:00",
+      "Predicted_Units": 663,
+      "Model": "Linear Regression"
+    },
+    {
+      "Period": "2026-03",
+      "Month_Start": "2026-03-01 00:00:00",
+      "Predicted_Units": 740,
+      "Model": "Linear Regression"
+    },
+    {
+      "Period": "2026-04",
+      "Month_Start": "2026-04-01 00:00:00",
+      "Predicted_Units": 699,
+      "Model": "Linear Regression"
+    },
+    {
+      "Period": "2026-05",
+      "Month_Start": "2026-05-01 00:00:00",
+      "Predicted_Units": 670,
+      "Model": "Linear Regression"
+    },
+    {
+      "Period": "2026-06",
+      "Month_Start": "2026-06-01 00:00:00",
+      "Predicted_Units": 583,
+      "Model": "Linear Regression"
+    }
+  ],
+  "bundle_path": "models\\demand_forecast_overall.joblib",
+  "monthly_demand_path": "data\\processed\\monthly_demand_overall.csv"
+}
